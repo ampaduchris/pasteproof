@@ -31,6 +31,8 @@ jobs:
         run: uv sync --locked
       - name: Tests
         run: uv run --locked pytest -q --tb=short
+      - name: Requirement traceability
+        run: uv run --locked python scripts/trace.py --report-only
 
   gitleaks:
     runs-on: ubuntu-24.04
