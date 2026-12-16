@@ -156,3 +156,47 @@ def test_waterfall_floor_is_the_axis_minimum():
     spec = ss.one("waterfall")
     ss.content(spec)["axis_min"] = 10_000
     reject(spec, "is below the axis minimum 10000")
+
+
+def _key_paths(value, prefix=()):
+    if isinstance(value, dict):
+        for k, v in value.items():
+            yield prefix + (k,)
+            yield from _key_paths(v, prefix + (k,))
+    elif isinstance(value, list):
+        for i, v in enumerate(value):
+            yield from _key_paths(v, prefix + (i,))
+
+
+def build_error(spec, out) -> str | None:
+    try:
+        build(to_plain(check(spec), ss.EXAMPLES), str(out))
+    except Exception as e:  # noqa: BLE001 - any failure is the finding
+        return f"{type(e).__name__}: {str(e)[:60]}"
+    return None
+
+
+@pytest.mark.req("REQ-014")
+@pytest.mark.parametrize("archetype", ARCHETYPES)
+def test_a_key_the_schema_calls_optional_can_really_be_absent(archetype, tmp_path):
+    """Drop each key of the example at every depth, one at a time. If the schema still accepts the spec, the
+    builder must still build it. A failure means the schema calls a key optional that the code needs."""
+    base = ss.one(archetype)
+    seen, failures = set(), []
+    for path in _key_paths(ss.content(base)):
+        shape = tuple("*" if isinstance(p, int) else p for p in path)
+        if shape in seen:
+            continue
+        seen.add(shape)
+        trial = copy.deepcopy(base)
+        node = ss.content(trial)
+        for step in path[:-1]:
+            node = node[step]
+        del node[path[-1]]
+        if not accepts(trial):
+            continue
+        error = build_error(trial, tmp_path / "x.pptx")
+        if error:
+            failures.append((".".join(map(str, path)), error))
+    assert failures == []
+    assert seen, "the example has no keys; the test would prove nothing"
