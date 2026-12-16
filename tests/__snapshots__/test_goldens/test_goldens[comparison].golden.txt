@@ -1,0 +1,4058 @@
+archetype: comparison
+sample: showcase-v2.json slide 14
+parts: 38
+
+=== [Content_Types].xml (sha256 9338507eec2294fa0356b8369994650fbaf1753adc015330b14e061d2929684a, 3258 bytes)
+
+=== _rels/.rels (sha256 694cc89ebda975bfb74644f943f86114504d64d5a6b2e420304f58ba494f0e11, 737 bytes)
+
+=== docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
+
+=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+
+=== docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
+
+=== ppt/_rels/presentation.xml.rels (sha256 874aafcfc8d9e9ab6008796f849ac59bb28b92a1e068e0d75524450af46702fe, 1137 bytes)
+
+=== ppt/presProps.xml (sha256 b42af61236cda9ea4d781f60908296da476489b2828df32fc9625d996808087b, 649 bytes)
+
+=== ppt/presentation.xml (sha256 9d3408c6a2536d311147a4cbb8d3b7fb79d904b1803f93e4568df4e77cb6ca3e, 3253 bytes)
+
+=== ppt/printerSettings/printerSettings1.bin (sha256 d7768f87e07d29634782e448ece1cddd05a52b9499254222b1190bc8f6dc579e, 9395 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout1.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout10.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout11.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout2.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout3.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout4.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout5.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout6.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout7.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout8.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout9.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/slideLayout1.xml (sha256 611e006e6efdbf62f5310cc4f6a69e475aab68ffe1efebc9d46cf8f3f80065ab, 4331 bytes)
+
+=== ppt/slideLayouts/slideLayout10.xml (sha256 692f4d58568fb4c12bf246414bd002e1f4869428f5e3c19b32a70b7cad3f74e4, 2995 bytes)
+
+=== ppt/slideLayouts/slideLayout11.xml (sha256 e4a13fe0a892ef280ca73b2f5daa13bca563c7b8889652d2f76f0334063e7f48, 3219 bytes)
+
+=== ppt/slideLayouts/slideLayout2.xml (sha256 03cea4a0400f644698be2e80df5d8635fe59218990f9cfd89d39815a3bdabc39, 2940 bytes)
+
+=== ppt/slideLayouts/slideLayout3.xml (sha256 941a82af05b8b19a7fdb7397a7029d991ca543710ca1acc9ba1116e998e7d04d, 4414 bytes)
+
+=== ppt/slideLayouts/slideLayout4.xml (sha256 531f9fb6375ae2b7543ad5548880a858dbec254a4d60561576024dbe62425774, 4686 bytes)
+
+=== ppt/slideLayouts/slideLayout5.xml (sha256 d5792ca07d3053f51ed0919f04c22305abe9efa061feeb6903af4327ad0847e5, 7196 bytes)
+
+=== ppt/slideLayouts/slideLayout6.xml (sha256 0ce293c85a8bb5bc90289678ae3d7a6dc3973f8d99c43d70d07f2ee19af9b3e3, 2206 bytes)
+
+=== ppt/slideLayouts/slideLayout7.xml (sha256 f5e3ca797acdca1c9b59326fd96a6509519b7c4655058fdbc9780b77ba932961, 1869 bytes)
+
+=== ppt/slideLayouts/slideLayout8.xml (sha256 4288ce7948bb56abd99961dcdd0d26c8dd97011f0bd42a8a8b727370df1cf880, 4776 bytes)
+
+=== ppt/slideLayouts/slideLayout9.xml (sha256 a42197eb8f4fd67e9f9e1933802fbc9f2b8ffef30f6a7d0d044bb961b79c1195, 4631 bytes)
+
+=== ppt/slideMasters/_rels/slideMaster1.xml.rels (sha256 52e5efa51d86e5426d78ad9b143b863e71d00c269f6494e759cf0b3adc900116, 1990 bytes)
+
+=== ppt/slideMasters/slideMaster1.xml (sha256 78ef8551fcc35fb2bf62d8021f8f2ca848c4661277b77d171a1a6d9fe4876171, 11960 bytes)
+
+=== ppt/slides/_rels/slide1.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout7.xml"/>
+</Relationships>
+
+=== ppt/slides/slide1.xml (full)
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:cSld>
+    <p:bg>
+      <p:bgPr>
+        <a:solidFill>
+          <a:srgbClr val="FFFFFF"/>
+        </a:solidFill>
+        <a:effectLst/>
+      </p:bgPr>
+    </p:bg>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr/>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="2" name="Tracker"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="292608"/>
+            <a:ext cx="7772400" cy="201168"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Positioning</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="3" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="530352"/>
+            <a:ext cx="11185855" cy="841248"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="90000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="0B1F3A"/>
+                </a:solidFill>
+                <a:latin typeface="Georgia"/>
+                <a:ea typeface="Georgia"/>
+                <a:cs typeface="Georgia"/>
+              </a:rPr>
+              <a:t>Northwind is the only vendor that combines agent workflows with enterprise-grade governance today</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:latin typeface="Georgia"/>
+              <a:ea typeface="Georgia"/>
+              <a:cs typeface="Georgia"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Source"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="6163056"/>
+            <a:ext cx="10454335" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Note: Vendor names are fictional placeholders</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="5" name="PageNo"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="11140135" y="6473952"/>
+            <a:ext cx="548640" cy="182880"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="r" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:fld id="{SLIDENUM-1}" type="slidenum">
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="737373"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>1</a:t>
+            </a:fld>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="737373"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="6" name="Comparison"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noGrp="1"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr/>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="502920" y="1536192"/>
+          <a:ext cx="11185852" cy="3218688"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/table">
+            <a:tbl>
+              <a:tblPr firstRow="0" bandRow="0"/>
+              <a:tblGrid>
+                <a:gridCol w="3657600"/>
+                <a:gridCol w="1882063"/>
+                <a:gridCol w="1882063"/>
+                <a:gridCol w="1882063"/>
+                <a:gridCol w="1882063"/>
+              </a:tblGrid>
+              <a:tr h="384048">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="b" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="0B1F3A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="0B1F3A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="b">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="b" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="FFFFFF"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Northwind</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="FFFFFF"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="b">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="b" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="0B1F3A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Contoso Code</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="0B1F3A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="b">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="b" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="0B1F3A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Fabrikam AI</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="0B1F3A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="b">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="b" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="0B1F3A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Open source</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="0B1F3A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="b">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+              <a:tr h="566928">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Agentic multi-file edits</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="E7F0FD"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="12700" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="0B1F3A"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+              <a:tr h="566928">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>SSO and audit logs</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="E7F0FD"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+              <a:tr h="566928">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Self-hosted deployment</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="E7F0FD"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+              <a:tr h="566928">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Policy controls per repository</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="E7F0FD"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t/>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+              <a:tr h="566928">
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>Price per seat, USD per month</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="1" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>39</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:solidFill>
+                      <a:srgbClr val="E7F0FD"/>
+                    </a:solidFill>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>29</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>25</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+                <a:tc>
+                  <a:txBody>
+                    <a:bodyPr wrap="square" lIns="54864" tIns="36576" rIns="54864" bIns="36576" rtlCol="0" anchor="ctr" anchorCtr="0">
+                      <a:noAutofit/>
+                    </a:bodyPr>
+                    <a:lstStyle/>
+                    <a:p>
+                      <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                        <a:lnSpc>
+                          <a:spcPct val="100000"/>
+                        </a:lnSpc>
+                        <a:spcBef>
+                          <a:spcPts val="0"/>
+                        </a:spcBef>
+                        <a:spcAft>
+                          <a:spcPts val="0"/>
+                        </a:spcAft>
+                        <a:buNone/>
+                      </a:pPr>
+                      <a:r>
+                        <a:rPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                          <a:solidFill>
+                            <a:srgbClr val="1A1A1A"/>
+                          </a:solidFill>
+                          <a:latin typeface="Arial"/>
+                          <a:ea typeface="Arial"/>
+                          <a:cs typeface="Arial"/>
+                        </a:rPr>
+                        <a:t>0</a:t>
+                      </a:r>
+                      <a:endParaRPr lang="en-GB" sz="1050" b="0" i="0" dirty="0">
+                        <a:solidFill>
+                          <a:srgbClr val="1A1A1A"/>
+                        </a:solidFill>
+                        <a:latin typeface="Arial"/>
+                        <a:ea typeface="Arial"/>
+                        <a:cs typeface="Arial"/>
+                      </a:endParaRPr>
+                    </a:p>
+                  </a:txBody>
+                  <a:tcPr marL="54864" marR="54864" marT="36576" marB="36576" anchor="ctr">
+                    <a:lnL w="0">
+                      <a:noFill/>
+                    </a:lnL>
+                    <a:lnR w="0">
+                      <a:noFill/>
+                    </a:lnR>
+                    <a:lnT w="0">
+                      <a:noFill/>
+                    </a:lnT>
+                    <a:lnB w="6350" cap="flat" cmpd="sng" algn="ctr">
+                      <a:solidFill>
+                        <a:srgbClr val="D6D9DE"/>
+                      </a:solidFill>
+                      <a:prstDash val="solid"/>
+                      <a:round/>
+                      <a:headEnd type="none" w="med" len="med"/>
+                      <a:tailEnd type="none" w="med" len="med"/>
+                    </a:lnB>
+                    <a:noFill/>
+                  </a:tcPr>
+                </a:tc>
+              </a:tr>
+            </a:tbl>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="7" name="Comparison_Marks"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="4991823" y="2093976"/>
+            <a:ext cx="5865648" cy="1920240"/>
+            <a:chOff x="4991823" y="2093976"/>
+            <a:chExt cx="5865648" cy="1920240"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="8" name="Comparison_Mark_R1C1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="4991823" y="2093976"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="9" name="Comparison_Mark_R1C2"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="6873887" y="2093976"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="5000" y="12000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="19000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="10" name="Comparison_Mark_R1C3"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8755951" y="2093976"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="11" name="Comparison_Mark_R1C4"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="10638015" y="2093976"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="5000" y="12000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="19000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="12" name="Comparison_Mark_R2C1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="4991823" y="2660904"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="13" name="Comparison_Mark_R2C2"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="6873887" y="2660904"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="14" name="Comparison_Mark_R2C3"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8755951" y="2660904"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="15" name="Comparison_Mark_R2C4"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="10638015" y="2660904"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="16" name="Comparison_Mark_R3C1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="4991823" y="3227832"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="17" name="Comparison_Mark_R3C2"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="6873887" y="3227832"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="18" name="Comparison_Mark_R3C3"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8755951" y="3227832"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19" name="Comparison_Mark_R3C4"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="10638015" y="3227832"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="20" name="Comparison_Mark_R4C1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="4991823" y="3794760"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="21" name="Comparison_Mark_R4C2"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="6873887" y="3794760"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="5000" y="12000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="19000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22" name="Comparison_Mark_R4C3"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8755951" y="3794760"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="23" name="Comparison_Mark_R4C4"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="10638015" y="3794760"/>
+              <a:ext cx="219456" cy="219456"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="18288" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="24" name="Comparison_Legend"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="502920" y="4901184"/>
+            <a:ext cx="2351278" cy="201168"/>
+            <a:chOff x="502920" y="4901184"/>
+            <a:chExt cx="2351278" cy="201168"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="25" name="Comparison_Legend_Icon1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="502920" y="4919472"/>
+              <a:ext cx="164592" cy="164592"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="20000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="9000" y="17000"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="4000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="13716" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="26" name="Comparison_Legend_Label1"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="722376" y="4901184"/>
+              <a:ext cx="295910" cy="201168"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Full</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="27" name="Comparison_Legend_Icon2"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="1292606" y="4919472"/>
+              <a:ext cx="164592" cy="164592"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="5000" y="12000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="19000" y="12000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="13716" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="28" name="Comparison_Legend_Label2"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="1512062" y="4901184"/>
+              <a:ext cx="452120" cy="201168"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Partial</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="29" name="Comparison_Legend_Icon3"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="2238502" y="4919472"/>
+              <a:ext cx="164592" cy="164592"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst/>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="18000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="6000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+                <a:path w="24000" h="24000" fill="none">
+                  <a:moveTo>
+                    <a:pt x="6000" y="6000"/>
+                  </a:moveTo>
+                  <a:lnTo>
+                    <a:pt x="18000" y="18000"/>
+                  </a:lnTo>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:noFill/>
+            <a:ln w="13716" cap="rnd">
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:round/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t/>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="30" name="Comparison_Legend_Label3"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="2457958" y="4901184"/>
+              <a:ext cx="396240" cy="201168"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>None</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+</p:sld>
+
+=== ppt/tableStyles.xml (sha256 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103, 182 bytes)
+
+=== ppt/theme/theme1.xml (sha256 fed867f0eb657257d4d6356685a2f57abf8dd5a890f5d8df1b6a17d5a766699c, 7615 bytes)
+
+=== ppt/viewProps.xml (sha256 f2e3578e8a2a2607ca7f850d99f2cbe5f22806084c8e519bb754388ed7ebdb69, 898 bytes)

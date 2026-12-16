@@ -1,0 +1,2786 @@
+archetype: dot_plot
+sample: showcase-v2.json slide 4
+parts: 38
+
+=== [Content_Types].xml (sha256 9338507eec2294fa0356b8369994650fbaf1753adc015330b14e061d2929684a, 3258 bytes)
+
+=== _rels/.rels (sha256 694cc89ebda975bfb74644f943f86114504d64d5a6b2e420304f58ba494f0e11, 737 bytes)
+
+=== docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
+
+=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+
+=== docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
+
+=== ppt/_rels/presentation.xml.rels (sha256 874aafcfc8d9e9ab6008796f849ac59bb28b92a1e068e0d75524450af46702fe, 1137 bytes)
+
+=== ppt/presProps.xml (sha256 b42af61236cda9ea4d781f60908296da476489b2828df32fc9625d996808087b, 649 bytes)
+
+=== ppt/presentation.xml (sha256 9d3408c6a2536d311147a4cbb8d3b7fb79d904b1803f93e4568df4e77cb6ca3e, 3253 bytes)
+
+=== ppt/printerSettings/printerSettings1.bin (sha256 d7768f87e07d29634782e448ece1cddd05a52b9499254222b1190bc8f6dc579e, 9395 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout1.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout10.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout11.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout2.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout3.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout4.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout5.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout6.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout7.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout8.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout9.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/slideLayout1.xml (sha256 611e006e6efdbf62f5310cc4f6a69e475aab68ffe1efebc9d46cf8f3f80065ab, 4331 bytes)
+
+=== ppt/slideLayouts/slideLayout10.xml (sha256 692f4d58568fb4c12bf246414bd002e1f4869428f5e3c19b32a70b7cad3f74e4, 2995 bytes)
+
+=== ppt/slideLayouts/slideLayout11.xml (sha256 e4a13fe0a892ef280ca73b2f5daa13bca563c7b8889652d2f76f0334063e7f48, 3219 bytes)
+
+=== ppt/slideLayouts/slideLayout2.xml (sha256 03cea4a0400f644698be2e80df5d8635fe59218990f9cfd89d39815a3bdabc39, 2940 bytes)
+
+=== ppt/slideLayouts/slideLayout3.xml (sha256 941a82af05b8b19a7fdb7397a7029d991ca543710ca1acc9ba1116e998e7d04d, 4414 bytes)
+
+=== ppt/slideLayouts/slideLayout4.xml (sha256 531f9fb6375ae2b7543ad5548880a858dbec254a4d60561576024dbe62425774, 4686 bytes)
+
+=== ppt/slideLayouts/slideLayout5.xml (sha256 d5792ca07d3053f51ed0919f04c22305abe9efa061feeb6903af4327ad0847e5, 7196 bytes)
+
+=== ppt/slideLayouts/slideLayout6.xml (sha256 0ce293c85a8bb5bc90289678ae3d7a6dc3973f8d99c43d70d07f2ee19af9b3e3, 2206 bytes)
+
+=== ppt/slideLayouts/slideLayout7.xml (sha256 f5e3ca797acdca1c9b59326fd96a6509519b7c4655058fdbc9780b77ba932961, 1869 bytes)
+
+=== ppt/slideLayouts/slideLayout8.xml (sha256 4288ce7948bb56abd99961dcdd0d26c8dd97011f0bd42a8a8b727370df1cf880, 4776 bytes)
+
+=== ppt/slideLayouts/slideLayout9.xml (sha256 a42197eb8f4fd67e9f9e1933802fbc9f2b8ffef30f6a7d0d044bb961b79c1195, 4631 bytes)
+
+=== ppt/slideMasters/_rels/slideMaster1.xml.rels (sha256 52e5efa51d86e5426d78ad9b143b863e71d00c269f6494e759cf0b3adc900116, 1990 bytes)
+
+=== ppt/slideMasters/slideMaster1.xml (sha256 78ef8551fcc35fb2bf62d8021f8f2ca848c4661277b77d171a1a6d9fe4876171, 11960 bytes)
+
+=== ppt/slides/_rels/slide1.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout7.xml"/>
+</Relationships>
+
+=== ppt/slides/slide1.xml (full)
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:cSld>
+    <p:bg>
+      <p:bgPr>
+        <a:solidFill>
+          <a:srgbClr val="FFFFFF"/>
+        </a:solidFill>
+        <a:effectLst/>
+      </p:bgPr>
+    </p:bg>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr/>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="2" name="Tracker"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="292608"/>
+            <a:ext cx="7772400" cy="201168"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Productivity</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10954969" y="265176"/>
+            <a:ext cx="733806" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="530352"/>
+            <a:ext cx="11185855" cy="841248"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="90000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="0B1F3A"/>
+                </a:solidFill>
+                <a:latin typeface="Georgia"/>
+                <a:ea typeface="Georgia"/>
+                <a:cs typeface="Georgia"/>
+              </a:rPr>
+              <a:t>Teams with agent workflows cut cycle time in every task type, most in test writing and migrations</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:latin typeface="Georgia"/>
+              <a:ea typeface="Georgia"/>
+              <a:cs typeface="Georgia"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="5" name="Source"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="6163056"/>
+            <a:ext cx="10454335" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Source: Illustrative benchmark across 60 teams</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="6" name="PageNo"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="11140135" y="6473952"/>
+            <a:ext cx="548640" cy="182880"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="r" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:fld id="{SLIDENUM-1}" type="slidenum">
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="737373"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>1</a:t>
+            </a:fld>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="737373"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="7" name="DotPlot_MedianCycleTimePerTask"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="502920" y="1536192"/>
+            <a:ext cx="7528255" cy="3721607"/>
+            <a:chOff x="502920" y="1536192"/>
+            <a:chExt cx="7528255" cy="3721607"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="8" name="DotPlot_MedianCycleTimePerTask_Header"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="502920" y="1536192"/>
+              <a:ext cx="7528255" cy="274320"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Median cycle time per task</a:t>
+              </a:r>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>, hours</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="9" name="DotPlot_MedianCycleTimePerTask_Legend"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="2165350" y="1965960"/>
+              <a:ext cx="2291079" cy="201168"/>
+              <a:chOff x="2165350" y="1965960"/>
+              <a:chExt cx="2291079" cy="201168"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="10" name="DotPlot_MedianCycleTimePerTask_Legend_Dot1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="2002536"/>
+                <a:ext cx="128016" cy="128016"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="11" name="DotPlot_MedianCycleTimePerTask_Legend_Label1"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2348230" y="1965960"/>
+                <a:ext cx="886460" cy="201168"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Before agents</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="12" name="DotPlot_MedianCycleTimePerTask_Legend_Dot2"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3509010" y="2002536"/>
+                <a:ext cx="128016" cy="128016"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="13" name="DotPlot_MedianCycleTimePerTask_Legend_Label2"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3691889" y="1965960"/>
+                <a:ext cx="764540" cy="201168"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>With agents</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="14" name="DotPlot_MedianCycleTimePerTask_Row1"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="2240279"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="2240279"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="15" name="DotPlot_MedianCycleTimePerTask_Row1_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="2240279"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Test writing</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="16" name="DotPlot_MedianCycleTimePerTask_Row1_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="2491739"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="17" name="DotPlot_MedianCycleTimePerTask_Row1_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2916547" y="2491739"/>
+                <a:ext cx="1573939" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="0B5BD3"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="18" name="DotPlot_MedianCycleTimePerTask_Row1_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="4399046" y="2400299"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19" name="DotPlot_MedianCycleTimePerTask_Row1_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2825107" y="2400299"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="20" name="DotPlot_MedianCycleTimePerTask_Row1_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2501003" y="2382011"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>2.1</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="21" name="DotPlot_MedianCycleTimePerTask_Row2"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="2743200"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="2743200"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="22" name="DotPlot_MedianCycleTimePerTask_Row2_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="2743200"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Framework migration</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="23" name="DotPlot_MedianCycleTimePerTask_Row2_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="2994660"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="24" name="DotPlot_MedianCycleTimePerTask_Row2_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="4383172" y="2994660"/>
+                <a:ext cx="2790164" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="0B5BD3"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="25" name="DotPlot_MedianCycleTimePerTask_Row2_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7081896" y="2903220"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="26" name="DotPlot_MedianCycleTimePerTask_Row2_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="4291732" y="2903220"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="27" name="DotPlot_MedianCycleTimePerTask_Row2_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3967628" y="2884932"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>6.2</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="28" name="DotPlot_MedianCycleTimePerTask_Row3"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="3246120"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="3246120"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="29" name="DotPlot_MedianCycleTimePerTask_Row3_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="3246120"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Bug fix</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="30" name="DotPlot_MedianCycleTimePerTask_Row3_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="3497579"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="31" name="DotPlot_MedianCycleTimePerTask_Row3_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3381575" y="3497579"/>
+                <a:ext cx="643884" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="A6A6A6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="32" name="DotPlot_MedianCycleTimePerTask_Row3_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3934019" y="3406139"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="33" name="DotPlot_MedianCycleTimePerTask_Row3_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3290135" y="3406139"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="34" name="DotPlot_MedianCycleTimePerTask_Row3_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2966031" y="3387851"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>3.4</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="35" name="DotPlot_MedianCycleTimePerTask_Row4"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="3749039"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="3749039"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="36" name="DotPlot_MedianCycleTimePerTask_Row4_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="3749039"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>New feature</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="37" name="DotPlot_MedianCycleTimePerTask_Row4_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="4000500"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="38" name="DotPlot_MedianCycleTimePerTask_Row4_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="5348998" y="4000500"/>
+                <a:ext cx="1037369" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="A6A6A6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="39" name="DotPlot_MedianCycleTimePerTask_Row4_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="6294927" y="3909060"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="40" name="DotPlot_MedianCycleTimePerTask_Row4_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="5257558" y="3909060"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="41" name="DotPlot_MedianCycleTimePerTask_Row4_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="4933454" y="3890772"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>8.9</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="42" name="DotPlot_MedianCycleTimePerTask_Row5"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="4251960"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="4251960"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="43" name="DotPlot_MedianCycleTimePerTask_Row5_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="4251960"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Code review</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="44" name="DotPlot_MedianCycleTimePerTask_Row5_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="4503420"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="45" name="DotPlot_MedianCycleTimePerTask_Row5_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3059633" y="4503420"/>
+                <a:ext cx="214628" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="A6A6A6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="46" name="DotPlot_MedianCycleTimePerTask_Row5_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3182821" y="4411980"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="47" name="DotPlot_MedianCycleTimePerTask_Row5_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2968193" y="4411980"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="48" name="DotPlot_MedianCycleTimePerTask_Row5_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2644089" y="4393692"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>2.5</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="49" name="DotPlot_MedianCycleTimePerTask_Row6"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="4754879"/>
+              <a:ext cx="7071055" cy="502920"/>
+              <a:chOff x="502920" y="4754879"/>
+              <a:chExt cx="7071055" cy="502920"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="50" name="DotPlot_MedianCycleTimePerTask_Row6_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="4754879"/>
+                <a:ext cx="1525270" cy="502920"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Documentation</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="51" name="DotPlot_MedianCycleTimePerTask_Row6_Guide"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2165350" y="5006340"/>
+                <a:ext cx="5408625" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="6350" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="F3F4F6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:cxnSp>
+            <p:nvCxnSpPr>
+              <p:cNvPr id="52" name="DotPlot_MedianCycleTimePerTask_Row6_Link"/>
+              <p:cNvCxnSpPr/>
+              <p:nvPr/>
+            </p:nvCxnSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2594605" y="5006340"/>
+                <a:ext cx="429256" cy="0"/>
+              </a:xfrm>
+              <a:prstGeom prst="line">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:ln w="25400" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="A6A6A6"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+          </p:cxnSp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="53" name="DotPlot_MedianCycleTimePerTask_Row6_Start"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2932421" y="4914900"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="54" name="DotPlot_MedianCycleTimePerTask_Row6_End"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2503165" y="4914900"/>
+                <a:ext cx="182880" cy="182880"/>
+              </a:xfrm>
+              <a:prstGeom prst="ellipse">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:ln w="9525" cap="flat">
+                <a:solidFill>
+                  <a:srgbClr val="FFFFFF"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+                <a:miter lim="800000"/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="73152" tIns="45720" rIns="73152" bIns="45720" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t/>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="55" name="DotPlot_MedianCycleTimePerTask_Row6_Value"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="2179061" y="4896612"/>
+                <a:ext cx="269240" cy="219456"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="r" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>1.2</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+      </p:grpSp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="56" name="Takeaways"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="8396935" y="1536192"/>
+            <a:ext cx="3291840" cy="4517135"/>
+            <a:chOff x="8396935" y="1536192"/>
+            <a:chExt cx="3291840" cy="4517135"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:cxnSp>
+          <p:nvCxnSpPr>
+            <p:cNvPr id="57" name="Takeaways_Rule"/>
+            <p:cNvCxnSpPr/>
+            <p:nvPr/>
+          </p:nvCxnSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8396935" y="1536192"/>
+              <a:ext cx="3291840" cy="0"/>
+            </a:xfrm>
+            <a:prstGeom prst="line">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:ln w="9525" cap="flat">
+              <a:solidFill>
+                <a:srgbClr val="333333"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+              <a:miter lim="800000"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:cxnSp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="58" name="Takeaways_Text"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="8396935" y="1664207"/>
+              <a:ext cx="3291840" cy="4389120"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="155448" indent="-155448">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="600"/>
+                </a:spcAft>
+                <a:buClr>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:buClr>
+                <a:buSzPct val="100000"/>
+                <a:buFont typeface="Arial"/>
+                <a:buChar char="•"/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Repetitive, well-specified tasks gain most</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="155448" indent="-155448">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buClr>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:buClr>
+                <a:buSzPct val="100000"/>
+                <a:buFont typeface="Arial"/>
+                <a:buChar char="•"/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Review time barely moves: the new bottleneck</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+</p:sld>
+
+=== ppt/tableStyles.xml (sha256 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103, 182 bytes)
+
+=== ppt/theme/theme1.xml (sha256 fed867f0eb657257d4d6356685a2f57abf8dd5a890f5d8df1b6a17d5a766699c, 7615 bytes)
+
+=== ppt/viewProps.xml (sha256 f2e3578e8a2a2607ca7f850d99f2cbe5f22806084c8e519bb754388ed7ebdb69, 898 bytes)

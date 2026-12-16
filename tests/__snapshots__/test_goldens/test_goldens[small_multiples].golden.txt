@@ -1,0 +1,3216 @@
+archetype: small_multiples
+sample: showcase-v2.json slide 7
+parts: 62
+
+=== [Content_Types].xml (sha256 a74afc9c2f9bd9c274fe73b6cc97f2599b880b747990fed895854e9099d7c016, 4365 bytes)
+
+=== _rels/.rels (sha256 694cc89ebda975bfb74644f943f86114504d64d5a6b2e420304f58ba494f0e11, 737 bytes)
+
+=== docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
+
+=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+
+=== docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
+
+=== ppt/_rels/presentation.xml.rels (sha256 874aafcfc8d9e9ab6008796f849ac59bb28b92a1e068e0d75524450af46702fe, 1137 bytes)
+
+=== ppt/charts/_rels/chart1.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet1.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart2.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet2.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart3.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet3.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart4.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet4.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart5.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet5.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart6.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet6.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart7.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet7.xlsx"/>
+</Relationships>
+
+=== ppt/charts/_rels/chart8.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/package" Target="../embeddings/Microsoft_Excel_Sheet8.xlsx"/>
+</Relationships>
+
+=== ppt/charts/chart1.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>US</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="0B5BD3"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.42</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.48</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.55</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.61</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart2.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>UK</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.35</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.4</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.46</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.5</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart3.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>EU</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.22</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.27</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.33</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.38</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart4.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>India</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.3</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.37</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.45</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.52</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart5.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>Japan</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.15</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.18</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.22</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.26</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart6.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>Brazil</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.18</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.22</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.27</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.31</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart7.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>Canada</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.33</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.38</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.43</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.47</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/charts/chart8.xml (full)
+<c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <c:date1904 val="0"/>
+  <c:roundedCorners val="0"/>
+  <c:chart>
+    <c:autoTitleDeleted val="1"/>
+    <c:plotArea>
+      <c:layout>
+        <c:manualLayout>
+          <c:layoutTarget val="inner"/>
+          <c:xMode val="edge"/>
+          <c:yMode val="edge"/>
+          <c:x val="0.01788"/>
+          <c:y val="0.01980"/>
+          <c:w val="0.96423"/>
+          <c:h val="0.84653"/>
+        </c:manualLayout>
+      </c:layout>
+      <c:lineChart>
+        <c:grouping val="standard"/>
+        <c:varyColors val="0"/>
+        <c:ser>
+          <c:idx val="0"/>
+          <c:order val="0"/>
+          <c:tx>
+            <c:strRef>
+              <c:f>Sheet1!$B$1</c:f>
+              <c:strCache>
+                <c:ptCount val="1"/>
+                <c:pt idx="0">
+                  <c:v>Australia</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:tx>
+          <c:spPr>
+            <a:ln w="28575">
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+            </a:ln>
+          </c:spPr>
+          <c:marker>
+            <c:symbol val="circle"/>
+            <c:size val="6"/>
+            <c:spPr>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:solidFill>
+                  <a:srgbClr val="BCC3CC"/>
+                </a:solidFill>
+              </a:ln>
+            </c:spPr>
+          </c:marker>
+          <c:dLbls>
+            <c:numFmt formatCode="0%" sourceLinked="0"/>
+            <c:txPr>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr>
+                  <a:defRPr sz="900" b="0" i="0">
+                    <a:solidFill>
+                      <a:srgbClr val="BCC3CC"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                  </a:defRPr>
+                </a:pPr>
+              </a:p>
+            </c:txPr>
+            <c:dLblPos val="t"/>
+            <c:showLegendKey val="0"/>
+            <c:showVal val="1"/>
+            <c:showCatName val="0"/>
+            <c:showSerName val="0"/>
+            <c:showPercent val="0"/>
+            <c:showBubbleSize val="0"/>
+            <c:showLeaderLines val="1"/>
+          </c:dLbls>
+          <c:cat>
+            <c:strRef>
+              <c:f>Sheet1!$A$2:$A$5</c:f>
+              <c:strCache>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>Q3 25</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>Q4 25</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>Q1 26</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>Q2 26</c:v>
+                </c:pt>
+              </c:strCache>
+            </c:strRef>
+          </c:cat>
+          <c:val>
+            <c:numRef>
+              <c:f>Sheet1!$B$2:$B$5</c:f>
+              <c:numCache>
+                <c:formatCode>0%</c:formatCode>
+                <c:ptCount val="4"/>
+                <c:pt idx="0">
+                  <c:v>0.29</c:v>
+                </c:pt>
+                <c:pt idx="1">
+                  <c:v>0.33</c:v>
+                </c:pt>
+                <c:pt idx="2">
+                  <c:v>0.38</c:v>
+                </c:pt>
+                <c:pt idx="3">
+                  <c:v>0.42</c:v>
+                </c:pt>
+              </c:numCache>
+            </c:numRef>
+          </c:val>
+          <c:smooth val="0"/>
+        </c:ser>
+        <c:marker val="1"/>
+        <c:smooth val="0"/>
+        <c:axId val="2118791784"/>
+        <c:axId val="2140495176"/>
+      </c:lineChart>
+      <c:catAx>
+        <c:axId val="2118791784"/>
+        <c:scaling>
+          <c:orientation val="minMax"/>
+        </c:scaling>
+        <c:delete val="0"/>
+        <c:axPos val="b"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="low"/>
+        <c:spPr>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:srgbClr val="D6D9DE"/>
+            </a:solidFill>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2140495176"/>
+        <c:crosses val="autoZero"/>
+        <c:auto val="1"/>
+        <c:lblAlgn val="ctr"/>
+        <c:lblOffset val="100"/>
+        <c:noMultiLvlLbl val="0"/>
+      </c:catAx>
+      <c:valAx>
+        <c:axId val="2140495176"/>
+        <c:scaling>
+          <c:max val="0.6405"/>
+          <c:min val="0.0"/>
+        </c:scaling>
+        <c:delete/>
+        <c:axPos val="l"/>
+        <c:numFmt formatCode="0%" sourceLinked="0"/>
+        <c:majorTickMark val="none"/>
+        <c:minorTickMark val="none"/>
+        <c:tickLblPos val="nextTo"/>
+        <c:spPr>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+        </c:spPr>
+        <c:txPr>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr>
+              <a:defRPr sz="900" b="0" i="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+              </a:defRPr>
+            </a:pPr>
+          </a:p>
+        </c:txPr>
+        <c:crossAx val="2118791784"/>
+        <c:crosses val="autoZero"/>
+      </c:valAx>
+      <c:spPr>
+        <a:noFill/>
+        <a:ln>
+          <a:noFill/>
+        </a:ln>
+      </c:spPr>
+    </c:plotArea>
+    <c:plotVisOnly val="1"/>
+    <c:dispBlanksAs val="gap"/>
+    <c:showDLblsOverMax val="0"/>
+  </c:chart>
+  <c:spPr>
+    <a:noFill/>
+    <a:ln>
+      <a:noFill/>
+    </a:ln>
+  </c:spPr>
+  <c:txPr>
+    <a:bodyPr/>
+    <a:lstStyle/>
+    <a:p>
+      <a:pPr>
+        <a:defRPr sz="900" b="0" i="0">
+          <a:solidFill>
+            <a:srgbClr val="1A1A1A"/>
+          </a:solidFill>
+          <a:latin typeface="Arial"/>
+        </a:defRPr>
+      </a:pPr>
+      <a:endParaRPr lang="en-US"/>
+    </a:p>
+  </c:txPr>
+  <c:externalData r:id="rId1">
+    <c:autoUpdate val="0"/>
+  </c:externalData>
+</c:chartSpace>
+
+=== ppt/embeddings/Microsoft_Excel_Sheet1.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=3470de8d0807b33713628f2c0a2507828ca6e822428882e76451e3e9ab95736e
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=14fd3c32dea7123f0d11ef452adfc14ad02e34f509c373272ab03050ef11f16e
+
+=== ppt/embeddings/Microsoft_Excel_Sheet2.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=a1d935cdcc0df3937b0062428c7cb758db11c312bf022d3cfe98487fdef7cc54
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=478e050c4afa1406da6ca41b49af2b1f1e875c53e8b81546da45ccbec0dc9fdd
+
+=== ppt/embeddings/Microsoft_Excel_Sheet3.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=ad12ba608cb3b8a581b01d43366ddb8e796e31fe4b9e97159f1964f5904b7513
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=4a38bcb84fe03bd0a399d4736b6762c4835f600e466a7ffa65bca2e774b053ca
+
+=== ppt/embeddings/Microsoft_Excel_Sheet4.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=3e84559803d5b90f9c1f4676425d35c38d745da85c4ef865d2e9097a726c2377
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=d01d8b48f42a55ece965a880f94055ae4aabf18a60e7eb6edffca31338819c2d
+
+=== ppt/embeddings/Microsoft_Excel_Sheet5.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=549a6b17fc8f758a8bf09338ad5e3974621771061ffcaf7e7f1db93b7fd0e1fd
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=45d565c5c350188c526430099bba39788f66549091a9a6411e031008434b8844
+
+=== ppt/embeddings/Microsoft_Excel_Sheet6.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=d6c5da52e197d81f9d313f8b023cd530234ebe8a444883850397d55cf4c43363
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=6069a488e8b3537490a06c91fea07651914ecd97b11d2082d2c5e7d81a2fab36
+
+=== ppt/embeddings/Microsoft_Excel_Sheet7.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=e36a0836d01f1609616cb6afc150fe744adf59a6006f4e8849268ba12d0ada3a
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=4ce863ea65c2d9efd963395319d9742cbd30ebe4cfffbf1f5119fdfe298c2413
+
+=== ppt/embeddings/Microsoft_Excel_Sheet8.xlsx (workbook parts)
+[Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
+_rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
+docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
+docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
+xl/sharedStrings.xml sha256=364ce494cdb64b2dfc8cc156ef61c0780b8fffb574368a8024eac72f0b1e7ac8
+xl/styles.xml sha256=df77a36ecf1d4ab4d566f6891380da33a52803a602c12afdc8afd8d908e24395
+xl/theme/theme1.xml sha256=75104b2164c20dab2578383d827deac3a7eec077c3f7c99a4099a551fdebb134
+xl/workbook.xml sha256=43fb8fd7534fe4fc258a970c5e5b32929ddf426ea1b4d15c54d2c96e3e0a5822
+xl/worksheets/sheet1.xml sha256=a7dca8a3fe4dc421e578432d79b2bb969135276e076217e44bd77f488f76a7a2
+
+=== ppt/presProps.xml (sha256 b42af61236cda9ea4d781f60908296da476489b2828df32fc9625d996808087b, 649 bytes)
+
+=== ppt/presentation.xml (sha256 9d3408c6a2536d311147a4cbb8d3b7fb79d904b1803f93e4568df4e77cb6ca3e, 3253 bytes)
+
+=== ppt/printerSettings/printerSettings1.bin (sha256 d7768f87e07d29634782e448ece1cddd05a52b9499254222b1190bc8f6dc579e, 9395 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout1.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout10.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout11.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout2.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout3.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout4.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout5.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout6.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout7.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout8.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout9.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/slideLayout1.xml (sha256 611e006e6efdbf62f5310cc4f6a69e475aab68ffe1efebc9d46cf8f3f80065ab, 4331 bytes)
+
+=== ppt/slideLayouts/slideLayout10.xml (sha256 692f4d58568fb4c12bf246414bd002e1f4869428f5e3c19b32a70b7cad3f74e4, 2995 bytes)
+
+=== ppt/slideLayouts/slideLayout11.xml (sha256 e4a13fe0a892ef280ca73b2f5daa13bca563c7b8889652d2f76f0334063e7f48, 3219 bytes)
+
+=== ppt/slideLayouts/slideLayout2.xml (sha256 03cea4a0400f644698be2e80df5d8635fe59218990f9cfd89d39815a3bdabc39, 2940 bytes)
+
+=== ppt/slideLayouts/slideLayout3.xml (sha256 941a82af05b8b19a7fdb7397a7029d991ca543710ca1acc9ba1116e998e7d04d, 4414 bytes)
+
+=== ppt/slideLayouts/slideLayout4.xml (sha256 531f9fb6375ae2b7543ad5548880a858dbec254a4d60561576024dbe62425774, 4686 bytes)
+
+=== ppt/slideLayouts/slideLayout5.xml (sha256 d5792ca07d3053f51ed0919f04c22305abe9efa061feeb6903af4327ad0847e5, 7196 bytes)
+
+=== ppt/slideLayouts/slideLayout6.xml (sha256 0ce293c85a8bb5bc90289678ae3d7a6dc3973f8d99c43d70d07f2ee19af9b3e3, 2206 bytes)
+
+=== ppt/slideLayouts/slideLayout7.xml (sha256 f5e3ca797acdca1c9b59326fd96a6509519b7c4655058fdbc9780b77ba932961, 1869 bytes)
+
+=== ppt/slideLayouts/slideLayout8.xml (sha256 4288ce7948bb56abd99961dcdd0d26c8dd97011f0bd42a8a8b727370df1cf880, 4776 bytes)
+
+=== ppt/slideLayouts/slideLayout9.xml (sha256 a42197eb8f4fd67e9f9e1933802fbc9f2b8ffef30f6a7d0d044bb961b79c1195, 4631 bytes)
+
+=== ppt/slideMasters/_rels/slideMaster1.xml.rels (sha256 52e5efa51d86e5426d78ad9b143b863e71d00c269f6494e759cf0b3adc900116, 1990 bytes)
+
+=== ppt/slideMasters/slideMaster1.xml (sha256 78ef8551fcc35fb2bf62d8021f8f2ca848c4661277b77d171a1a6d9fe4876171, 11960 bytes)
+
+=== ppt/slides/_rels/slide1.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout7.xml"/>
+  <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart1.xml"/>
+  <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart2.xml"/>
+  <Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart3.xml"/>
+  <Relationship Id="rId5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart4.xml"/>
+  <Relationship Id="rId6" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart5.xml"/>
+  <Relationship Id="rId7" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart6.xml"/>
+  <Relationship Id="rId8" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart7.xml"/>
+  <Relationship Id="rId9" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/chart" Target="../charts/chart8.xml"/>
+</Relationships>
+
+=== ppt/slides/slide1.xml (full)
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:cSld>
+    <p:bg>
+      <p:bgPr>
+        <a:solidFill>
+          <a:srgbClr val="FFFFFF"/>
+        </a:solidFill>
+        <a:effectLst/>
+      </p:bgPr>
+    </p:bg>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr/>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="2" name="Tracker"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="292608"/>
+            <a:ext cx="7772400" cy="201168"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Regions</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10954969" y="265176"/>
+            <a:ext cx="733806" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="530352"/>
+            <a:ext cx="11185855" cy="841248"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="90000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="0B1F3A"/>
+                </a:solidFill>
+                <a:latin typeface="Georgia"/>
+                <a:ea typeface="Georgia"/>
+                <a:cs typeface="Georgia"/>
+              </a:rPr>
+              <a:t>Adoption is rising in every region, but the EU lags the US by roughly four quarters</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:latin typeface="Georgia"/>
+              <a:ea typeface="Georgia"/>
+              <a:cs typeface="Georgia"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="5" name="Source"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="6163056"/>
+            <a:ext cx="10454335" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Source: Illustrative data for layout testing</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="6" name="PageNo"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="11140135" y="6473952"/>
+            <a:ext cx="548640" cy="182880"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="r" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:fld id="{SLIDENUM-1}" type="slidenum">
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="737373"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>1</a:t>
+            </a:fld>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="737373"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="7" name="SmallMultiples"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="502920" y="1536192"/>
+            <a:ext cx="11185854" cy="4517136"/>
+            <a:chOff x="502920" y="1536192"/>
+            <a:chExt cx="11185854" cy="4517136"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="8" name="Multiple_Us"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="1536192"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="502920" y="1536192"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="9" name="Multiple_Us_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="1536192"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>US</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="10" name="Multiple_Us_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="502920" y="1810512"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId2"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="11" name="Multiple_Uk"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="3379393" y="1536192"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="3379393" y="1536192"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="12" name="Multiple_Uk_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3379393" y="1536192"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>UK</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="13" name="Multiple_Uk_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="3379393" y="1810512"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId3"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="14" name="Multiple_Eu"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="6255867" y="1536192"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="6255867" y="1536192"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="15" name="Multiple_Eu_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="6255867" y="1536192"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>EU</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="16" name="Multiple_Eu_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="6255867" y="1810512"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId4"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="17" name="Multiple_India"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="9132341" y="1536192"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="9132341" y="1536192"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="18" name="Multiple_India_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9132341" y="1536192"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>India</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="19" name="Multiple_India_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="9132341" y="1810512"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId5"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="20" name="Multiple_Japan"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="3931920"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="502920" y="3931920"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="21" name="Multiple_Japan_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="3931920"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Japan</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="22" name="Multiple_Japan_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="502920" y="4206240"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId6"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="23" name="Multiple_Brazil"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="3379393" y="3931920"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="3379393" y="3931920"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="24" name="Multiple_Brazil_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="3379393" y="3931920"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Brazil</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="25" name="Multiple_Brazil_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="3379393" y="4206240"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId7"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="26" name="Multiple_Canada"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="6255867" y="3931920"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="6255867" y="3931920"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="27" name="Multiple_Canada_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="6255867" y="3931920"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Canada</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="28" name="Multiple_Canada_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="6255867" y="4206240"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId8"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="29" name="Multiple_Australia"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="9132341" y="3931920"/>
+              <a:ext cx="2556433" cy="2121408"/>
+              <a:chOff x="9132341" y="3931920"/>
+              <a:chExt cx="2556433" cy="2121408"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="30" name="Multiple_Australia_Title"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9132341" y="3931920"/>
+                <a:ext cx="2556433" cy="256032"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B1F3A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Australia</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B1F3A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:graphicFrame>
+            <p:nvGraphicFramePr>
+              <p:cNvPr id="31" name="Multiple_Australia_Plot"/>
+              <p:cNvGraphicFramePr>
+                <a:graphicFrameLocks noGrp="1"/>
+              </p:cNvGraphicFramePr>
+              <p:nvPr/>
+            </p:nvGraphicFramePr>
+            <p:xfrm>
+              <a:off x="9132341" y="4206240"/>
+              <a:ext cx="2556433" cy="1847088"/>
+            </p:xfrm>
+            <a:graphic>
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+                <c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId9"/>
+              </a:graphicData>
+            </a:graphic>
+          </p:graphicFrame>
+        </p:grpSp>
+      </p:grpSp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+</p:sld>
+
+=== ppt/tableStyles.xml (sha256 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103, 182 bytes)
+
+=== ppt/theme/theme1.xml (sha256 fed867f0eb657257d4d6356685a2f57abf8dd5a890f5d8df1b6a17d5a766699c, 7615 bytes)
+
+=== ppt/viewProps.xml (sha256 f2e3578e8a2a2607ca7f850d99f2cbe5f22806084c8e519bb754388ed7ebdb69, 898 bytes)

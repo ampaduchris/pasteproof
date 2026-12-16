@@ -1,0 +1,1818 @@
+archetype: marimekko
+sample: showcase-v2.json slide 5
+parts: 38
+
+=== [Content_Types].xml (sha256 9338507eec2294fa0356b8369994650fbaf1753adc015330b14e061d2929684a, 3258 bytes)
+
+=== _rels/.rels (sha256 694cc89ebda975bfb74644f943f86114504d64d5a6b2e420304f58ba494f0e11, 737 bytes)
+
+=== docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
+
+=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+
+=== docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
+
+=== ppt/_rels/presentation.xml.rels (sha256 874aafcfc8d9e9ab6008796f849ac59bb28b92a1e068e0d75524450af46702fe, 1137 bytes)
+
+=== ppt/presProps.xml (sha256 b42af61236cda9ea4d781f60908296da476489b2828df32fc9625d996808087b, 649 bytes)
+
+=== ppt/presentation.xml (sha256 9d3408c6a2536d311147a4cbb8d3b7fb79d904b1803f93e4568df4e77cb6ca3e, 3253 bytes)
+
+=== ppt/printerSettings/printerSettings1.bin (sha256 d7768f87e07d29634782e448ece1cddd05a52b9499254222b1190bc8f6dc579e, 9395 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout1.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout10.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout11.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout2.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout3.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout4.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout5.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout6.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout7.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout8.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/_rels/slideLayout9.xml.rels (sha256 7c1f290acd6ca3ce664fe95aaf0b129bbb3cbf2b75c8d09905a2821641981027, 310 bytes)
+
+=== ppt/slideLayouts/slideLayout1.xml (sha256 611e006e6efdbf62f5310cc4f6a69e475aab68ffe1efebc9d46cf8f3f80065ab, 4331 bytes)
+
+=== ppt/slideLayouts/slideLayout10.xml (sha256 692f4d58568fb4c12bf246414bd002e1f4869428f5e3c19b32a70b7cad3f74e4, 2995 bytes)
+
+=== ppt/slideLayouts/slideLayout11.xml (sha256 e4a13fe0a892ef280ca73b2f5daa13bca563c7b8889652d2f76f0334063e7f48, 3219 bytes)
+
+=== ppt/slideLayouts/slideLayout2.xml (sha256 03cea4a0400f644698be2e80df5d8635fe59218990f9cfd89d39815a3bdabc39, 2940 bytes)
+
+=== ppt/slideLayouts/slideLayout3.xml (sha256 941a82af05b8b19a7fdb7397a7029d991ca543710ca1acc9ba1116e998e7d04d, 4414 bytes)
+
+=== ppt/slideLayouts/slideLayout4.xml (sha256 531f9fb6375ae2b7543ad5548880a858dbec254a4d60561576024dbe62425774, 4686 bytes)
+
+=== ppt/slideLayouts/slideLayout5.xml (sha256 d5792ca07d3053f51ed0919f04c22305abe9efa061feeb6903af4327ad0847e5, 7196 bytes)
+
+=== ppt/slideLayouts/slideLayout6.xml (sha256 0ce293c85a8bb5bc90289678ae3d7a6dc3973f8d99c43d70d07f2ee19af9b3e3, 2206 bytes)
+
+=== ppt/slideLayouts/slideLayout7.xml (sha256 f5e3ca797acdca1c9b59326fd96a6509519b7c4655058fdbc9780b77ba932961, 1869 bytes)
+
+=== ppt/slideLayouts/slideLayout8.xml (sha256 4288ce7948bb56abd99961dcdd0d26c8dd97011f0bd42a8a8b727370df1cf880, 4776 bytes)
+
+=== ppt/slideLayouts/slideLayout9.xml (sha256 a42197eb8f4fd67e9f9e1933802fbc9f2b8ffef30f6a7d0d044bb961b79c1195, 4631 bytes)
+
+=== ppt/slideMasters/_rels/slideMaster1.xml.rels (sha256 52e5efa51d86e5426d78ad9b143b863e71d00c269f6494e759cf0b3adc900116, 1990 bytes)
+
+=== ppt/slideMasters/slideMaster1.xml (sha256 78ef8551fcc35fb2bf62d8021f8f2ca848c4661277b77d171a1a6d9fe4876171, 11960 bytes)
+
+=== ppt/slides/_rels/slide1.xml.rels (full)
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout7.xml"/>
+</Relationships>
+
+=== ppt/slides/slide1.xml (full)
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:cSld>
+    <p:bg>
+      <p:bgPr>
+        <a:solidFill>
+          <a:srgbClr val="FFFFFF"/>
+        </a:solidFill>
+        <a:effectLst/>
+      </p:bgPr>
+    </p:bg>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr/>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="2" name="Tracker"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="292608"/>
+            <a:ext cx="7772400" cy="201168"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Market structure</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10954969" y="265176"/>
+            <a:ext cx="733806" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="530352"/>
+            <a:ext cx="11185855" cy="841248"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="90000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="0B1F3A"/>
+                </a:solidFill>
+                <a:latin typeface="Georgia"/>
+                <a:ea typeface="Georgia"/>
+                <a:cs typeface="Georgia"/>
+              </a:rPr>
+              <a:t>Enterprise is two-thirds of the market and the leader's share there is twice its share among small businesses</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="2200" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="0B1F3A"/>
+              </a:solidFill>
+              <a:latin typeface="Georgia"/>
+              <a:ea typeface="Georgia"/>
+              <a:cs typeface="Georgia"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="5" name="Source"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="502920" y="6163056"/>
+            <a:ext cx="10454335" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="l" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Source: Illustrative data for layout testing</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="6" name="PageNo"/>
+          <p:cNvSpPr txBox="1"/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="11140135" y="6473952"/>
+            <a:ext cx="548640" cy="182880"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln>
+            <a:noFill/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="r" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:fld id="{SLIDENUM-1}" type="slidenum">
+              <a:rPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="737373"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>1</a:t>
+            </a:fld>
+            <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="737373"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="7" name="Mekko_MarketByCustomerSegmen"/>
+          <p:cNvGrpSpPr/>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr>
+          <a:xfrm>
+            <a:off x="502920" y="1536192"/>
+            <a:ext cx="11185855" cy="4517136"/>
+            <a:chOff x="502920" y="1536192"/>
+            <a:chExt cx="11185855" cy="4517136"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="8" name="Mekko_MarketByCustomerSegmen_Header"/>
+            <p:cNvSpPr txBox="1"/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr>
+            <a:xfrm>
+              <a:off x="502920" y="1536192"/>
+              <a:ext cx="11185855" cy="274320"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+              <a:noAutofit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                <a:lnSpc>
+                  <a:spcPct val="100000"/>
+                </a:lnSpc>
+                <a:spcBef>
+                  <a:spcPts val="0"/>
+                </a:spcBef>
+                <a:spcAft>
+                  <a:spcPts val="0"/>
+                </a:spcAft>
+                <a:buNone/>
+              </a:pPr>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>Market by customer segment and vendor share</a:t>
+              </a:r>
+              <a:r>
+                <a:rPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:rPr>
+                <a:t>, USD bn, 2026E</a:t>
+              </a:r>
+              <a:endParaRPr lang="en-GB" sz="1200" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="1A1A1A"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:endParaRPr>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="9" name="Mekko_MarketByCustomerSegmen_Col1"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="502920" y="1993391"/>
+              <a:ext cx="6754164" cy="4059937"/>
+              <a:chOff x="502920" y="1993391"/>
+              <a:chExt cx="6754164" cy="4059937"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="10" name="Mekko_MarketByCustomerSegmen_Col1_Seg1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="3938869"/>
+                <a:ext cx="6754164" cy="1638970"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>46%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="FFFFFF"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="11" name="Mekko_MarketByCustomerSegmen_Col1_Seg2"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="3074212"/>
+                <a:ext cx="6754164" cy="846368"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>24%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="12" name="Mekko_MarketByCustomerSegmen_Col1_Seg3"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="2641884"/>
+                <a:ext cx="6754164" cy="414040"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>12%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="13" name="Mekko_MarketByCustomerSegmen_Col1_Seg4"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="1993391"/>
+                <a:ext cx="6754164" cy="630204"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>18%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="14" name="Mekko_MarketByCustomerSegmen_Col1_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="502920" y="5650992"/>
+                <a:ext cx="6754164" cy="402336"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Enterprise</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>3.2</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="15" name="Mekko_MarketByCustomerSegmen_Col2"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="7284516" y="1993391"/>
+              <a:ext cx="2091817" cy="4059937"/>
+              <a:chOff x="7284516" y="1993391"/>
+              <a:chExt cx="2091817" cy="4059937"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="16" name="Mekko_MarketByCustomerSegmen_Col2_Seg1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7284516" y="4479279"/>
+                <a:ext cx="2091817" cy="1098560"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>31%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="FFFFFF"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="17" name="Mekko_MarketByCustomerSegmen_Col2_Seg2"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7284516" y="3506541"/>
+                <a:ext cx="2091817" cy="954450"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>27%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="18" name="Mekko_MarketByCustomerSegmen_Col2_Seg3"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7284516" y="2894076"/>
+                <a:ext cx="2091817" cy="594177"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>17%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19" name="Mekko_MarketByCustomerSegmen_Col2_Seg4"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7284516" y="1993391"/>
+                <a:ext cx="2091817" cy="882396"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>25%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="20" name="Mekko_MarketByCustomerSegmen_Col2_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="7284516" y="5650992"/>
+                <a:ext cx="2091817" cy="402336"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Mid-market</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>1.0</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="21" name="Mekko_MarketByCustomerSegmen_Col3"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="9403765" y="1993391"/>
+              <a:ext cx="1244117" cy="4059937"/>
+              <a:chOff x="9403765" y="1993391"/>
+              <a:chExt cx="1244117" cy="4059937"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="22" name="Mekko_MarketByCustomerSegmen_Col3_Seg1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9403765" y="4767498"/>
+                <a:ext cx="1244117" cy="810341"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="0B5BD3"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>23%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="FFFFFF"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="23" name="Mekko_MarketByCustomerSegmen_Col3_Seg2"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9403765" y="4010924"/>
+                <a:ext cx="1244117" cy="738286"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>21%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="24" name="Mekko_MarketByCustomerSegmen_Col3_Seg3"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9403765" y="3218322"/>
+                <a:ext cx="1244117" cy="774313"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="BCC3CC"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>22%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="25" name="Mekko_MarketByCustomerSegmen_Col3_Seg4"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9403765" y="1993391"/>
+                <a:ext cx="1244117" cy="1206642"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:solidFill>
+                <a:srgbClr val="A6A6A6"/>
+              </a:solidFill>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="18288" tIns="0" rIns="18288" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>34%</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="26" name="Mekko_MarketByCustomerSegmen_Col3_Label"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="9403765" y="5650992"/>
+                <a:ext cx="1244117" cy="402336"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="t" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="1A1A1A"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Small business</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="1A1A1A"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>0.6</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="27" name="Mekko_MarketByCustomerSegmen_SegmentLabels"/>
+            <p:cNvGrpSpPr/>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr>
+            <a:xfrm>
+              <a:off x="10766755" y="2523307"/>
+              <a:ext cx="922020" cy="2741056"/>
+              <a:chOff x="10766755" y="2523307"/>
+              <a:chExt cx="922020" cy="2741056"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="28" name="Mekko_MarketByCustomerSegmen_SegmentLabel1"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="10766755" y="5099263"/>
+                <a:ext cx="922020" cy="165100"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="0B5BD3"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Leader</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="0B5BD3"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="29" name="Mekko_MarketByCustomerSegmen_SegmentLabel2"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="10766755" y="4306661"/>
+                <a:ext cx="922020" cy="165100"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Challenger A</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="30" name="Mekko_MarketByCustomerSegmen_SegmentLabel3"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="10766755" y="3532073"/>
+                <a:ext cx="922020" cy="165100"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Challenger B</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="31" name="Mekko_MarketByCustomerSegmen_SegmentLabel4"/>
+              <p:cNvSpPr txBox="1"/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:xfrm>
+                <a:off x="10766755" y="2523307"/>
+                <a:ext cx="922020" cy="165100"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:noFill/>
+              <a:ln>
+                <a:noFill/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
+                <a:noAutofit/>
+              </a:bodyPr>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="l" rtl="0" marL="0" indent="0">
+                  <a:lnSpc>
+                    <a:spcPct val="100000"/>
+                  </a:lnSpc>
+                  <a:spcBef>
+                    <a:spcPts val="0"/>
+                  </a:spcBef>
+                  <a:spcAft>
+                    <a:spcPts val="0"/>
+                  </a:spcAft>
+                  <a:buNone/>
+                </a:pPr>
+                <a:r>
+                  <a:rPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                    <a:solidFill>
+                      <a:srgbClr val="595959"/>
+                    </a:solidFill>
+                    <a:latin typeface="Arial"/>
+                    <a:ea typeface="Arial"/>
+                    <a:cs typeface="Arial"/>
+                  </a:rPr>
+                  <a:t>Others</a:t>
+                </a:r>
+                <a:endParaRPr lang="en-GB" sz="1000" b="1" i="0" dirty="0">
+                  <a:solidFill>
+                    <a:srgbClr val="595959"/>
+                  </a:solidFill>
+                  <a:latin typeface="Arial"/>
+                  <a:ea typeface="Arial"/>
+                  <a:cs typeface="Arial"/>
+                </a:endParaRPr>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+      </p:grpSp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+</p:sld>
+
+=== ppt/tableStyles.xml (sha256 0e7ac03251337ecbaf6c8ca13619db1caeda5c90c4e3210d45d6c3f5df4de103, 182 bytes)
+
+=== ppt/theme/theme1.xml (sha256 fed867f0eb657257d4d6356685a2f57abf8dd5a890f5d8df1b6a17d5a766699c, 7615 bytes)
+
+=== ppt/viewProps.xml (sha256 f2e3578e8a2a2607ca7f850d99f2cbe5f22806084c8e519bb754388ed7ebdb69, 898 bytes)
