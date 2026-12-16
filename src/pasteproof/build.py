@@ -1,42 +1,20 @@
-#!/usr/bin/env python3
-"""Build a transfer-ready deck from a slide spec (JSON).
+"""Build a transfer-ready kit from a validated deck spec.
 
-usage:
-  python build.py spec.json --ghost             # print the ghost deck (approval gate), build nothing
-  python build.py spec.json -o deck.pptx        # build + evidence log + transfer check + content lint
-
-Outputs next to deck.pptx: deck-evidence.md (claims, sources, counter-evidence,
-confidence, speaker notes per slide).
+The functions take the plain dict that `validate.to_plain` returns. Nothing here reads files except the
+built deck; reading and validating the spec is `validate.py`, the command line is `cli.py`.
 """
 from __future__ import annotations
 
-import argparse
 import json
-import os
 import re
-import subprocess
-import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-
-from deckkit.archetypes import FRAME_FREE, REGISTRY  # noqa: E402
-from deckkit.deck import Deck  # noqa: E402
+from .deckkit.archetypes import FRAME_FREE, REGISTRY
+from .deckkit.deck import Deck
 
 DATA_ARCHETYPES = {"chart_takeaway", "waterfall", "value_bridge", "benchmark", "kpi_tiles", "market_sizing",
                    "slope", "dot_plot", "marimekko", "bubble", "small_multiples", "s_curve", "funnel", "big_number",
                    "segmentation", "maturity_heatmap"}
 WORD_CAP = {"pre-read": 170, "live": 60}  # body words, title excluded
-
-
-def load(path):
-    with open(path, encoding="utf-8") as f:
-        spec = json.load(f)
-    if "slides" not in spec:
-        sys.exit("spec needs a top-level 'slides' list")
-    spec.setdefault("deck", {})
-    spec["_base_dir"] = os.path.dirname(os.path.abspath(path))
-    return spec
 
 
 def ghost(spec) -> str:
@@ -158,13 +136,17 @@ def _count_words(shp):
     return n
 
 
+class BuildError(Exception):
+    """The builder met a spec the schema should have rejected: a gap in the schema, reported as an internal error."""
+
+
 def build(spec, out):
     deck = Deck(spec["deck"])
     deck.base_dir = spec.get("_base_dir", ".")
     for i, s in enumerate(spec["slides"], 1):
         a = s.get("archetype")
         if a not in REGISTRY:
-            sys.exit(f"slide {i}: unknown archetype {a!r}. Known: {', '.join(sorted(REGISTRY))}")
+            raise BuildError(f"slide {i}: unknown archetype {a!r}. Known: {', '.join(sorted(REGISTRY))}")
         frame = s
         if a in FRAME_FREE:  # no action title, tracker or source on these
             frame = {k: s[k] for k in ("notes", "dark", "transition", "no_page_number", "source") if k in s}
@@ -172,41 +154,6 @@ def build(spec, out):
         try:
             REGISTRY[a](deck, slide, s.get("content", {}))
         except KeyError as e:
-            sys.exit(f"slide {i} ({a}): content is missing key {e}")
+            raise BuildError(f"slide {i} ({a}): content is missing key {e}") from e
     deck.save(out)
     return deck
-
-
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("spec")
-    ap.add_argument("-o", "--out")
-    ap.add_argument("--ghost", action="store_true")
-    ap.add_argument("--no-check", action="store_true")
-    a = ap.parse_args()
-    spec = load(a.spec)
-    if a.ghost:
-        print(ghost(spec))
-        return
-    if not a.out:
-        sys.exit("give -o deck.pptx (or --ghost)")
-    deck = build(spec, a.out)
-    base = os.path.splitext(a.out)[0]
-    ev = base + "-evidence.md"
-    with open(ev, "w", encoding="utf-8") as f:
-        f.write(evidence_log(spec))
-    print(f"built {a.out} ({len(spec['slides'])} slides); evidence log {ev}")
-    for m in lint(spec, deck.prs):
-        print(m)
-    if not a.no_check:
-        author = spec["deck"].get("author")
-        cmd = [sys.executable, os.path.join(HERE, "transfer_check.py"), a.out] + (["--author", author] if author else [])
-        r = subprocess.run(cmd, capture_output=True, text=True)
-        print(r.stdout.strip())
-        q = subprocess.run([sys.executable, os.path.join(HERE, "quality_check.py"), a.out], capture_output=True, text=True)
-        print(q.stdout.strip())
-        sys.exit(r.returncode)
-
-
-if __name__ == "__main__":
-    main()

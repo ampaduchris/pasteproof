@@ -19,14 +19,10 @@ from pathlib import Path
 from lxml import etree
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS = ROOT / "skill" / "scripts"
 EXAMPLES = ROOT / "skill" / "examples"
-if str(SCRIPTS) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS))
-
-import build as build_module  # noqa: E402
-from deckkit import fit  # noqa: E402
-from deckkit.archetypes import REGISTRY  # noqa: E402
+from pasteproof import build as build_module  # noqa: E402
+from pasteproof.deckkit import fit  # noqa: E402
+from pasteproof.deckkit.archetypes import REGISTRY  # noqa: E402
 
 # The first example spec that holds the archetype supplies its sample slide.
 SAMPLE_SOURCES = ("gallery.json", "showcase-v2.json", "test-spec.json")
@@ -64,7 +60,7 @@ def build_raw(spec: dict) -> bytes:
     pinned render image. This changes the test's view of `fit`, not the code.
     """
     if not hasattr(fit, "_font"):
-        raise RuntimeError("deckkit.fit._font is gone: the goldens' font-free patch (DEV-009) "
+        raise RuntimeError("pasteproof.deckkit.fit._font is gone: the goldens' font-free patch (DEV-009) "
                            "no longer applies. Move the patch to the new measurement seam; "
                            "do not regenerate the goldens.")
     original = fit._font
