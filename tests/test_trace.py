@@ -121,6 +121,13 @@ def test_scope_row_without_must_fails(tmp_path):
     assert "scope row maps to no MUST: second thing" in r.stdout
 
 
+def test_missing_scope_table_fails(tmp_path):
+    spec = SPEC_FIXED.replace("### 13.1 Scope bullets", "### 13.9 Scope bullets")
+    r = run(tmp_path, spec, ALL, "--report-only")
+    assert r.returncode == 1
+    assert "no scope table found in section 13.1" in r.stdout
+
+
 def test_scope_range_expands(tmp_path):
     spec = SPEC_FIXED.replace("REQ-101 to 102", "REQ-103 to 104")
     r = run(tmp_path, spec, ALL, "--report-only")

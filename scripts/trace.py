@@ -6,7 +6,7 @@ Reads every table row in docs/spec.md that begins `| REQ-`, reads the
 - a MUST or MUST NOT has no test (unless --report-only);
 - a test is tagged with an id that is not in the spec (a typo would hide a gap);
 - an id appears twice in the spec;
-- a row of the scope table in section 13.1 names no MUST;
+- the scope table in section 13.1 is missing, or one of its rows names no MUST;
 - an archetype in the code's registry has no MUST row in section 12.2;
 - a row in section 12.2 names an archetype that is not in the registry;
 - a gate section (`## N. Gate k: ...`) holds no MUST.
@@ -142,6 +142,8 @@ def main(argv: list[str] | None = None) -> int:
         errors.append(f"tag for unknown requirement {rid}")
     for rid in sorted(set(spec.dupes)):
         errors.append(f"requirement {rid} appears more than once in the spec")
+    if not spec.scope:
+        errors.append("no scope table found in section 13.1")
     for text, ids in spec.scope:
         if not any(spec.levels.get(i, "").startswith("MUST") for i in ids):
             errors.append(f"scope row maps to no MUST: {text[:60]}")
