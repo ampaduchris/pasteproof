@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Visual quality gates and AI-tell lint for a built deck.
+"""Gate 3: visual quality checks for a built deck (spec section 10).
 
 Checks (all WARN level; they are judgement calls, not file defects):
-  AT  language that reads as AI-generated ("leverage", "unlock", "seamless", ...)
-  CT  text contrast below WCAG (Web Content Accessibility Guidelines) 4.5:1, or 3:1 for large text
-  CB  chart colours that become indistinguishable with red-green colour blindness (deuteranopia)
-  AL  alignment near misses: component edges 0.01 to 0.08 in apart (looks like an error)
-  WS  content area more than 65% covered (needs --render; LibreOffice required)
+  QT  wording that reads as machine-written (the wording lint, `pasteproof.wording`)
+  QC  text contrast below WCAG (Web Content Accessibility Guidelines) 4.5:1, or 3:1 for large text
+  QB  chart colours that become indistinguishable with red-green colour blindness (deuteranopia)
+  QA  alignment near misses: component edges 0.01 to 0.08 in apart (looks like an error)
+  QW  content area more than 65% covered (needs --render; LibreOffice required)
 
 usage: python quality_check.py deck.pptx [--render] [--json]
 """
@@ -21,16 +21,11 @@ import zipfile
 
 from lxml import etree
 
+from .. import wording
 from . import transfer as tc
 
-AI_TELLS = [
-    "leverage", "leveraging", "unlock", "unlocking", "seamless", "seamlessly", "robust", "cutting-edge",
-    "game-changer", "game-changing", "delve", "holistic", "synergy", "synergies", "empower", "empowering",
-    "transformative", "harness", "elevate", "streamline", "paradigm", "best-in-class", "world-class",
-    "in today's", "ever-evolving", "fast-paced", "navigate the", "tapestry", "landscape of", "it's not just",
-    "not only", "journey", "supercharge", "revolutionize", "revolutionise", "next-level", "mission-critical",
-]
 CONTENT = (0.55, 1.68, 12.233, 4.94)  # x, y, w, h in inches
+ALIGN_MIN_EMU, ALIGN_MAX_EMU = 9144, 73152  # 0.01 and 0.08 inch, both included (REQ-082)
 
 
 def lum(hexv):
@@ -125,7 +120,7 @@ def check(path, render=False):
                     ratio = contrast(c.get("val").upper(), under)
                     need = 3.0 if large else 4.5
                     if ratio < need:
-                        rep.add("WARN", sn, nm, "CT", f"text '{t.text.strip()[:30]}' contrast {ratio:.1f}:1 "
+                        rep.add("WARN", sn, nm, "QC", f"text '{t.text.strip()[:30]}' contrast {ratio:.1f}:1 "
                                                       f"(needs {need}:1) on {under}")
                         break
                 text.append(" ".join((t.text or "") for t in txb.iter(tc.q("a:t"))))
@@ -145,21 +140,21 @@ def check(path, render=False):
                         need = 3.0 if (size >= 18 or (size >= 14 and r.get("b") == "1")) else 4.5
                         ratio = contrast(c.get("val").upper(), under)
                         if ratio < need:
-                            rep.add("WARN", sn, nm, "CT", f"cell text '{t.text.strip()[:30]}' contrast {ratio:.1f}:1 "
+                            rep.add("WARN", sn, nm, "QC", f"cell text '{t.text.strip()[:30]}' contrast {ratio:.1f}:1 "
                                                           f"(needs {need}:1) on {under}")
                         text.append(t.text or "")
             low = " ".join(text).lower()
-            hits = sorted({w for w in AI_TELLS if re.search(r"\b" + re.escape(w) + r"\b", low)})
+            hits = wording.find_phrases(low)
             if hits:
-                rep.add("WARN", sn, "text", "AT", "AI-sounding wording: " + ", ".join(hits))
+                rep.add("WARN", sn, "text", "QT", "machine-sounding wording: " + ", ".join(hits))
             # alignment near misses between top-level components
             for edge, label in ((0, "left"), (1, "top")):
                 vals = [(n, b[edge]) for n, b in tops]
                 for i in range(len(vals)):
                     for j in range(i + 1, len(vals)):
                         d = abs(vals[i][1] - vals[j][1])
-                        if 0.01 < d < 0.08:
-                            rep.add("WARN", sn, f"{vals[i][0]} / {vals[j][0]}", "AL",
+                        if ALIGN_MIN_EMU <= round(d * tc.EMU) <= ALIGN_MAX_EMU:
+                            rep.add("WARN", sn, f"{vals[i][0]} / {vals[j][0]}", "QA",
                                     f"{label} edges {d:.2f} in apart: align them or separate clearly")
             # chart colours under deuteranopia
             rels = tc.rels_of(z, part)
@@ -183,11 +178,11 @@ def check(path, render=False):
                     for j in range(i + 1, len(cols)):
                         a, b = cols[i], cols[j]
                         if dist(rgb(a), rgb(b)) > 60 and dist(deuteranopia(a), deuteranopia(b)) < 30:
-                            rep.add("WARN", sn, "chart", "CB", f"{a} and {b} look alike with red-green colour "
+                            rep.add("WARN", sn, "chart", "QB", f"{a} and {b} look alike with red-green colour "
                                                                f"blindness; add labels or change one")
     if render:
         from PIL import Image
-        from render import render as do_render
+        from ..render import render as do_render
         out = os.path.join(os.path.dirname(os.path.abspath(path)), "_qc_render")
         for sn, img in enumerate(do_render(path, out, dpi=40), 1):
             im = Image.open(img).convert("RGB")
@@ -200,7 +195,7 @@ def check(path, render=False):
             px = crop.get_flattened_data() if hasattr(crop, "get_flattened_data") else crop.getdata()
             ink = sum(1 for p in px if dist(p, bgpx) > 18) / (crop.size[0] * crop.size[1])
             if ink > 0.65:
-                rep.add("WARN", sn, "content area", "WS", f"{ink * 100:.0f}% of the content area is covered; "
+                rep.add("WARN", sn, "content area", "QW", f"{ink * 100:.0f}% of the content area is covered; "
                                                          f"aim for 65% or less")
     return rep
 

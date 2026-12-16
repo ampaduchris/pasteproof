@@ -1,0 +1,39 @@
+# Phrases that read as machine-written. One per line, lower case. Lines starting with # are comments.
+# The wording lint (wording.py) matches each on word boundaries, case-insensitively.
+leverage
+leveraging
+unlock
+unlocking
+seamless
+seamlessly
+robust
+cutting-edge
+game-changer
+game-changing
+delve
+holistic
+synergy
+synergies
+empower
+empowering
+transformative
+harness
+elevate
+streamline
+paradigm
+best-in-class
+world-class
+in today's
+ever-evolving
+fast-paced
+navigate the
+tapestry
+landscape of
+it's not just
+not only
+journey
+supercharge
+revolutionize
+revolutionise
+next-level
+mission-critical

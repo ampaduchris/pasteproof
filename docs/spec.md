@@ -473,8 +473,8 @@ Every scope bullet maps to at least one MUST. All 44 archetypes have their own M
 | N1 | Gate 2, the density rule and every rendering test could not be run: LibreOffice is not installed on this machine. | Session 2.6, in the pinned image |
 | N2 | The per-archetype rules in section 12 are taken from the private catalogue's "content keys" and "practical limits", not from reading each archetype's code. Three were checked in code (the `dot_plot` sort, the waterfall colours, the nested market-sizing shapes); the rest, including layout details such as the flywheel's direction and equal column widths, were not. Where the code does not enforce a limit today, making it a schema error is a behaviour change. | Session 2.3 records current behaviour in goldens; session 2.4 lists each newly enforced limit in `docs/DEVIATIONS.md` |
 | N3 | Whether the existing examples stay inside every limit in section 12. | Session 2.4: validate the three examples against the new schema first |
-| N4 | Whether a component can be copied with its chart and workbook parts by python-pptx reliably (REQ-090, 091). | Session 2.5; if not, the chart part of T3 becomes a stated limit, not a silent skip |
-| N5 | Whether properties G2 to G5 hold for every archetype at its limits. The source documents "practical limits", which suggests some do not. | Session 2.5, under the rule in REQ-099 |
+| N4 | Whether a component can be copied with its chart and workbook parts by python-pptx reliably (REQ-090, 091). | Session 2.6, with the rest of T3. Session 2.5 did not reach it: the copy and the pixel comparison belong together. |
+| N5 | Whether properties G2 to G5 hold for every archetype at its limits. The source documents "practical limits", which suggests some do not. | Answered by session 2.5: they do not for 17 archetypes (DEV-012, section 14.4). The owner decides the new limits. |
 | N6 | The 0.5% and 0.2% pixel tolerances come from the plan and the source script. Neither has been tested for false alarms across machines. | Session 2.6 |
 | N7 | The form of a valid Claude Code plugin manifest and how it exposes a skill. | Session 2.8, from the current documentation |
 | N8 | The three example specs imported in session 2.1 (`skill/examples/`) name the owner as `author` and use company names that have not been checked against REQ-152. They are not the sample deck. | The session that writes the sample deck replaces them |
@@ -488,3 +488,12 @@ Every scope bullet maps to at least one MUST. All 44 archetypes have their own M
 | E6 | The code's registry (`REGISTRY` and `REGISTRY2` in `skill/scripts/deckkit/`) holds 44 names. Each has exactly one MUST row in section 12.2, and section 12.2 names no other archetype. Measured by `scripts/trace.py`. | Every archetype has a MUST |
 | E7 | The frame-free set in the code is `title`, `divider`, `big_number`, `quote`, `opener`. | Matches the definition of Frame in section 3 |
 | E8 | Each of sections 8, 9 and 10 holds MUST rows: Gate 1 three, Gate 2 four, Gate 3 six. Measured by `scripts/trace.py`. | Every gate has a MUST |
+
+### 14.4 Measured on 16 Dec 2026 (session 2.5, Python 3.13, python-pptx and Hypothesis as locked, no renderer)
+
+| # | Observation | Consequence in this spec |
+| --- | --- | --- |
+| E9 | Gate 1 reports exactly the expected codes for 33 fixtures that each break one rule, and nothing on the clean deck. `WB` and `MD` look for generator names, not for "a name other than the deck author"; `R1` does not test bold, italic or language (DEV-012). | Section 8 wording to be aligned with the gate by a spec session |
+| E10 | G1 to G6 were run on all 44 archetypes at the smallest and largest list lengths the schema accepts and by Hypothesis (15 examples each, derandomised). 17 archetypes fail one or more of G1, G2, G3, G5 at their limits. G4 and G6 held everywhere. Several lists have no upper limit. | N5 answered. Limits to be tightened under REQ-099 (DEV-012 lists them) |
+| E11 | The `QA` rule used strict bounds. It now includes 0.01 and 0.08 inch. | REQ-082 read as inclusive |
+| E12 | Not run: Gate 2 on a render, the density rule, the transfer test, visual regression. LibreOffice is not installed on the build machine. | N1, N4, N6 stay open for session 2.6 |
