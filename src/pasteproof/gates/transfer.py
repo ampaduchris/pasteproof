@@ -349,7 +349,7 @@ def check_slide(z, part, sn, rep, fonts, charts_seen):
 def check_chart(z, sn, nm, cpart, rep, author_expected):
     root = etree.fromstring(z.read(cpart))
     if root.find(".//" + q("a:schemeClr")) is not None:
-        rep.add("ERROR", sn, nm, "CT", "chart uses theme colours: series/labels re-colour on paste")
+        rep.add("ERROR", sn, nm, "CC", "chart uses theme colours: series/labels re-colour on paste")
     if any((t.get("typeface") or "").startswith("+m") for t in root.iter()):
         rep.add("ERROR", sn, nm, "CF", "chart uses theme fonts: text turns Aptos on paste")
     txPr = root.find(q("c:txPr"))
