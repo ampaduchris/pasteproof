@@ -15,6 +15,7 @@ Every departure from `docs/spec.md`, numbered, with the reason. Any hand edit to
 | DEV-009 | The goldens are built with the imported code's font-free width estimate, not with real Arial or Georgia metrics. REQ-093 says goldens come from the imported code unchanged. | The first push failed CI on 20 goldens: the code measures text with whichever font file the machine has, so widths differ by a few thousandths of an inch between a Mac and a Linux runner. The test support swaps `fit._font` for the code's own no-font path while building. No file under `skill/` changed. Real-font layout is covered by REQ-097 in the pinned render image (session 2.6). A guard makes the goldens fail with a message if `fit._font` is renamed or bypassed, so a refactor cannot silently undo the patch. | 2.3 |
 | DEV-010 | The imported code left `skill/scripts/` and now lives in the package: `src/pasteproof/deckkit/`, `build.py`, `render.py` and `gates/` (the three gates). `skill/` keeps `SKILL.md`, `references/`, `examples/` and `scripts/setup_fonts.py`. The skill's own commands (`python scripts/build.py`) no longer work, so the skill cannot run from its folder until session 2.8. `fit.py` still looks for `Gelasio-Variable.ttf` two folders above `deckkit/`, which is now `src/assets/fonts/`; the file is absent either way (DEV-001). | REQ-001 and the session line ask for one package. The skill folder must run from an unpacked zip with no network (REQ-008); session 2.8 builds that zip from the package. Keeping a second copy of the code in `skill/scripts/` would let the two drift. `git mv` kept the history. | 2.4 |
 | DEV-011 | The schema is stricter than the imported code, and in a few places wider than the spec. Detail below the table. | Section 14.2 N2 asks session 2.4 to list every limit that the code did not enforce and that the schema now does. N3: the three examples were validated first and all pass. | 2.4 |
+| DEV-012 | Session 2.5 tested the gates against the spec and found these differences. None is fixed except where marked. Detail below the table. | The tests read the spec, not the code. Where the two disagreed the test records which one the gate follows. | 2.5 |
 
 ### DEV-011 detail
 
@@ -65,3 +66,30 @@ Every departure from `docs/spec.md`, numbered, with the reason. Any hand edit to
 
 **Rules the code already failed on, now caught before building with the path of the field:** `hundred_day_plan` cells not matching the phases, `segmentation` values not matching the attributes, `tracker` scores not matching the columns, `comparison` values not matching the options, a negative `funnel` value, and a wrong type in `title` or `quote`.
 
+
+### DEV-012 detail
+
+**N5 answered: geometry properties G1 to G6 do not hold at the limits for 17 of 44 archetypes.** REQ-099 says to tighten the limit in the spec, not weaken the property. Session 2.5 did not tighten any limit: a new limit changes which decks the tool accepts, so it is the owner's decision (GATE 2.5-B). The findings are pinned in `tests/test_geometry_properties.py`. Measured at the smallest and largest list lengths the schema accepts, pre-read density, with the example slide's own text:
+
+| Archetype | Property that fails | Where |
+| --- | --- | --- |
+| `columns`, `custom`, `eras`, `funnel`, `kpi_tiles`, `marimekko`, `pricing_ladder`, `process` | G5, text overflow | largest list length |
+| `exec_summary` | G2, the group starts at y 1.67, 0.01 above the content area | smallest and largest |
+| `hundred_day_plan` | G2, G3 (overlaps the page number) | largest |
+| `product_frame` | G1, G2, G3 (the callouts run to 8.7 inches) | largest |
+| `raci`, `roadmap` | G2 | largest |
+| `segmentation` | G1, G2, G3 | largest |
+| `benchmark`, `stack`, `status_report` | G5 (`benchmark`, `stack`), G2 (`status_report`) | found only by the random search |
+
+Several lists have no upper limit in the schema (for example `takeaways` and `commentary` on most chart archetypes, `rows` of `raci`, `segments`, `callouts`). The search stops at 12. The spec states a body word cap per density and no per-field text maximum, so text was generated no longer, in characters, than the example's own. G4 and G6 held everywhere.
+
+**Spec text and gate behaviour that differ.** The gates follow the code in each case; the spec wording is wider.
+- `WB` and `MD`: the spec says "a name other than the deck author". The gate looks for generator names (python-pptx, openpyxl and others). A person's name in the properties is not reported.
+- `R1`: the spec lists font, size, colour, bold, italic and language. The gate checks font, size and colour.
+- `QA`: the spec says "component edges". The gate compares left and top edges only. The gate used strict bounds; it now includes 0.01 and 0.08 inch (REQ-082 "boundaries included"). This is the only gate behaviour session 2.5 changed, apart from the code renames that section 14.1 E5 asks for.
+- REQ-071: "luminance difference" is read as the luminance of the per-channel difference, which is what the code computes. For grey pixels the two readings agree.
+- REQ-084 and the gate: findings are per slide, one `QT` finding listing every phrase on the slide.
+
+**Stand-ins until later sessions.** REQ-061 and REQ-085 name the sample deck of session 2.7. Until it exists the Gate 1 test builds one deck from the three examples, which together hold all 44 archetypes (E1). Session 2.7 repoints the test. Gate 2 on a real render (REQ-072, REQ-073), the density rule (REQ-083), `--strict --render` (REQ-085) and the transfer test (REQ-090 to REQ-092, N4) need LibreOffice and wait for session 2.6. The `check theme-swap` tests use a stand-in renderer and prove the wiring, not the rendering.
+
+**Exit test of session 2.5.** "`trace.py` shows no untested MUST" was not met: 85 untested MUSTs remain (99 before). See the pull request.
