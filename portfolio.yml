@@ -1,7 +1,7 @@
 name: pasteproof
 pitch: Consulting-grade PowerPoint decks where every shape survives copy-paste into a blank file.
 stack: [python, uv, python-pptx, pydantic, typer, pytest, hypothesis, syrupy, mutmut]
-tests: 2
+tests: 4
 release: none
 released_on: none
 demo_url: none
