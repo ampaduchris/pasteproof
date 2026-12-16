@@ -12,3 +12,7 @@ All notable changes are listed here. The format follows Keep a Changelog.
 - The wording lint is its own module, `pasteproof.wording`, with its phrase list in `wording_phrases.txt`.
 - Gate 3 finding codes are now `QC`, `QB`, `QA`, `QW` and `QT`; Gate 1's chart colour rule is `CC`. The alignment rule includes gaps of exactly 0.01 and 0.08 inch.
 - Tests for Gates 1, 2 and 3, and Hypothesis geometry properties for all 44 archetypes. 17 archetypes fail a property at their limits (DEV-012).
+- Count limits tightened for 15 archetypes and the shared `takeaways` list so that the geometry properties hold (DEV-013). The `roadmap` and `kpi_tiles` example slides lost a row and a tile.
+- A fault in the schema is fixed: a `two_by_two` coordinate outside 0 to 1 and a negative `funnel` value are now rejected (DEV-014).
+- Tests for every archetype's own rule (REQ-101 to REQ-144), the chart and table rules, the frame and house style, the ghost table, the evidence log and the content lint. The spec and the code differ in ten places, listed in DEV-014.
+- The wording of the `R1`, `WB`, `MD` and `QA` rules in the spec now matches what the gates do.

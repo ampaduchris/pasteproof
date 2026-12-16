@@ -16,6 +16,8 @@ Every departure from `docs/spec.md`, numbered, with the reason. Any hand edit to
 | DEV-010 | The imported code left `skill/scripts/` and now lives in the package: `src/pasteproof/deckkit/`, `build.py`, `render.py` and `gates/` (the three gates). `skill/` keeps `SKILL.md`, `references/`, `examples/` and `scripts/setup_fonts.py`. The skill's own commands (`python scripts/build.py`) no longer work, so the skill cannot run from its folder until session 2.8. `fit.py` still looks for `Gelasio-Variable.ttf` two folders above `deckkit/`, which is now `src/assets/fonts/`; the file is absent either way (DEV-001). | REQ-001 and the session line ask for one package. The skill folder must run from an unpacked zip with no network (REQ-008); session 2.8 builds that zip from the package. Keeping a second copy of the code in `skill/scripts/` would let the two drift. `git mv` kept the history. | 2.4 |
 | DEV-011 | The schema is stricter than the imported code, and in a few places wider than the spec. Detail below the table. | Section 14.2 N2 asks session 2.4 to list every limit that the code did not enforce and that the schema now does. N3: the three examples were validated first and all pass. | 2.4 |
 | DEV-012 | Session 2.5 tested the gates against the spec and found these differences. None is fixed except where marked. Detail below the table. | The tests read the spec, not the code. Where the two disagreed the test records which one the gate follows. | 2.5 |
+| DEV-013 | Session 2.5b tightened the count limits of 15 archetypes, and of the shared `takeaways` list, so that geometry properties G1 to G6 hold (GATE 2.5-B). Two example slides and their goldens changed. Four geometry findings stay pinned. Detail below. | REQ-099 says to tighten the limit, not weaken the property. | 2.5b |
+| DEV-014 | The own-rule tests of session 2.5b found places where the spec and the code differ, and one schema fault. The tests follow the code and name each difference. One schema fault is fixed. Detail below. | The tests read the spec and the built slide. Where they disagree, the owner chooses which to change (GATE 2.5b-A). | 2.5b |
 
 ### DEV-011 detail
 
@@ -93,3 +95,61 @@ Several lists have no upper limit in the schema (for example `takeaways` and `co
 **Stand-ins until later sessions.** REQ-061 and REQ-085 name the sample deck of session 2.7. Until it exists the Gate 1 test builds one deck from the three examples, which together hold all 44 archetypes (E1). Session 2.7 repoints the test. Gate 2 on a real render (REQ-072, REQ-073), the density rule (REQ-083), `--strict --render` (REQ-085) and the transfer test (REQ-090 to REQ-092, N4) need LibreOffice and wait for session 2.6. The `check theme-swap` tests use a stand-in renderer and prove the wiring, not the rendering.
 
 **Exit test of session 2.5.** "`trace.py` shows no untested MUST" was not met: 85 untested MUSTs remain (99 before). See the pull request.
+
+### DEV-013 detail
+
+**Newly rejected, from the limits of DEV-011 (counts are inclusive).** Measured at pre-read density with the example slide's own text, then confirmed by the random search in both densities.
+
+| Archetype | Before | Now |
+| --- | --- | --- |
+| `roadmap` | up to 7 rows | up to 4 rows |
+| `kpi_tiles` | 2 to 5 tiles; no limit on commentary | 2 to 3 tiles; up to 5 commentary lines |
+| `marimekko` | 2 to 6 columns | 2 to 3 columns |
+| `stack` | 2 to 6 layers | 2 to 5 layers |
+| `dot_plot` | up to 10 rows | up to 8 rows |
+| `columns` | no limit on points per column | up to 6 points |
+| `process` | no limit on points per step | up to 6 points |
+| `hundred_day_plan` | no limit on lines per cell | up to 6 lines |
+| `pricing_ladder` | no limit on features per tier | up to 7 features |
+| `eras` | no limit on lines of an era's text | up to 9 lines |
+| `status_report` | no limit on lines of progress, next steps or decisions | up to 6 lines each |
+| `product_frame` | no limit on callouts | up to 6 callouts |
+| `raci` | no limit on activities | up to 10 activities |
+| `segmentation` | no limit on segments | up to 8 segments |
+| every archetype with a takeaway panel, except `chart_takeaway` (2 to 4) | no limit on `takeaways` | up to 7 |
+
+`roadmap` and `kpi_tiles` examples in `skill/examples/gallery.json` held 5 rows and 4 tiles, so each lost its last row or tile. The goldens of those two archetypes were regenerated, and no other golden changed. The 4-row and 3-tile limits are the numbers at which the property holds with text of the example's length. The limit on `kpi_tiles` is set by random words in the delta line, which are wider than the example's digits. The owner may decide that 4 tiles is worth a text limit instead.
+
+**Still pinned, because no count limit changes them.** Each is in `tests/test_geometry_properties.py` and fails the suite if it stops failing.
+
+| Archetype | Property | Why |
+| --- | --- | --- |
+| `exec_summary` | G2, any length | The number badge sits 0.01 inch above the content area (`y - 0.01` in `deckkit/archetypes.py`). Fixing it moves a shape and changes the golden. |
+| `custom` | G5, at 12 paragraphs in a text box | The author places and sizes every box. Gate 1 rule `OF` reports it when the deck is built. |
+| `pricing_ladder` at live density | G5, any length | The tier header overflows its block at the live type size. The search for this archetype runs at pre-read density only. |
+| `roadmap` | G5, found only by the search at 120 examples | A bar two periods wide with a three-word label. The bar's length is the author's choice. |
+
+**Reliability.** The random search gave different results depending on which test modules ran before it. The cause is not found. After the limits above it passes alone, in the full suite and with the theme-swap tests first. `PASTEPROOF_GEOMETRY_EXAMPLES=150` runs it harder.
+
+**Spec wording moved to the gates (GATE 2.5-C).** `WB`, `MD`, `R1` (section 8) and REQ-082 (`QA`) now describe what the gates do. No gate behaviour changed.
+
+### DEV-014 detail
+
+**Schema fault, fixed.** `Field(ge=, le=)` does nothing on the custom number type `Num`, which is a plain validator. DEV-011 says a `two_by_two` item with `x` or `y` outside 0 to 1 and a negative `funnel` value are rejected. Neither was: both were accepted. The test for REQ-104 found it. `schema/base.py` now has `Unit` (0 to 1) and `NonNegative`, which check the bound and write it into the JSON Schema. `deck.schema.json` is regenerated. No other `Num` carried a bound.
+
+**Spec and code differ, and the tests follow the code.** The owner decides for each whether the spec or the code changes. Nothing below changes behaviour in this session.
+
+| Requirement | Spec says | Code does |
+| --- | --- | --- |
+| REQ-031 | Frame-free slides carry none of `Tracker`, `Title`, `Source`, `PageNo` and `Sticker`, except that `big_number` may carry `Source`. | Frame-free slides carry a `PageNo` unless the slide sets `no_page_number`. All five frame-free archetypes draw a `Source` when `source` is given. |
+| REQ-034 | The title slide, the divider and the quote are Georgia at 22 pt (pre-read) and 24 pt (live). | Title slide 36 and 36 pt, divider 30 and 30 pt, quote 30 and 36 pt. The other rows of the table hold. |
+| REQ-039 | Hairlines are 0.75 pt in `live`. | 0.5 pt in both densities. The test for the live half is `xfail(strict=True)`: it fails the suite on the day the code is fixed. |
+| REQ-108 | `process` is numbered when `numbered` is set. | Numbered unless `numbered` is false. |
+| REQ-020 | The workbook's cells equal the spec's values. | They do, per category. For the three bar kinds the rows run last to first, as does the chart, so that the first category is drawn at the top. |
+| REQ-041 | A `custom` slide may place pictures named `Photo_` or `Logo_`. | `custom` has no picture component, so it cannot. The only picture in any kit is the `product_frame` screenshot. |
+| REQ-045 | The properties carry "no other personal or tool name". | The tests read "tool name" as the generator names of rules `WB` and `MD`. The kit's `app.xml` still names the application as PowerPoint and the workbook's as Excel. |
+| REQ-050 | Columns: number, tracker, title, archetype, source, evidence. | The same six columns, with the evidence before the source. |
+| REQ-054 | Each rule is reported with the slide number. | Messages carry the slide number except the deck-wide rule L6, and no message carries its rule code (`L1` to `L8`). |
+| REQ-025 | End labels write the series name and last value. | With no `number_format` the value takes the default `#,##0`, so 5.8 is written as 6. |
+
+**Not tested, and why.** REQ-036 (the render image installs Gelasio and Liberation Sans) and the `transfer` leg of REQ-100 need the renderer of session 2.6. REQ-008, REQ-009 and REQ-051 wait for the skill and plugin of session 2.8. REQ-152 and REQ-154 wait for the sample deck and gallery of session 2.7; the three imported examples still name the owner as author (N8). REQ-153 is the mutation job at release.
