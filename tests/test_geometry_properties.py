@@ -28,11 +28,9 @@ EXAMPLES = int(os.environ.get("PASTEPROOF_GEOMETRY_EXAMPLES", "15"))
 # What is left after session 2.5b tightened the limits (DEV-013). Measured at the smallest (`min`) and largest (`max`)
 # list lengths the schema accepts, pre-read density, with the example slide's own text: archetype -> {which:
 # properties that fail}. Everything not listed passes all six.
-# `exec_summary`: the number badge sits 0.01 inch above the content area for any list length; no limit can change it.
 # `custom`: the author places and sizes every box, so a text box can overflow whatever the count limits are.
 PINNED = {
     "custom": {"max": {"G5"}},
-    "exec_summary": {"min": {"G2"}, "max": {"G2"}},
 }
 # Found only by the random search (120 examples), not at the list extremes. `roadmap`: a bar of two periods with a
 # three-word label overflows its label box. The bar's length is the author's choice, as for `custom`, so no count
@@ -41,7 +39,7 @@ RANDOM_ONLY = {"roadmap"}
 FOUND = set(PINNED) | RANDOM_ONLY
 # `pricing_ladder` at live density: the tier header overflows its block at the live type size, at any list length. No
 # count limit changes that. The search for it runs at pre-read density; the live finding is pinned here (DEV-013).
-LIVE_PINNED = {"pricing_ladder": {"min": {"G5"}, "max": {"G5"}}}
+LIVE_PINNED: dict = {}
 
 
 @pytest.mark.req("REQ-099")

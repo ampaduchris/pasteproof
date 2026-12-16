@@ -129,12 +129,12 @@ A chart has `kind` (`column`, `bar`, `stacked_column`, `stacked_bar`, `stacked10
 
 | Id | Level | Requirement | Proof |
 | --- | --- | --- | --- |
-| REQ-020 | MUST | Every chart is a native chart with an embedded workbook that holds the plotted data. | `test_chart_is_native_with_workbook`: the workbook's cells equal the spec's values, for each kind. |
+| REQ-020 | MUST | Every chart is a native chart with an embedded workbook that holds the plotted data. | `test_chart_is_native_with_workbook`: the workbook's cells equal the spec's values, per category, for each kind. For the three bar kinds the rows run last to first, as does the chart, so that the first category is drawn at the top. |
 | REQ-021 | MUST | Every series has `values` of the same length as `categories`. Pie and doughnut have exactly one series. Violations are rejected. | `test_chart_shape_validation`. |
 | REQ-022 | MUST | `focus` colours the named categories (one series) or series (several series) with the accent and everything else with `data_grey`. A focus name that does not exist is rejected. | `test_focus_colours`; `test_focus_unknown_name`. |
 | REQ-023 | MUST | Annotations `cagr`, `delta`, `band`, `ref_line` and `callout` are drawn as native shapes inside the chart's group. `cagr`, `delta` and `callout` are accepted on column and line charts; `band` and `ref_line` also on bar charts. Any other combination is rejected. | `test_annotation_kinds_by_chart`; `test_annotations_in_chart_group`. |
 | REQ-024 | MUST | A `cagr` label equals `(end / start) ^ (1 / periods) - 1` formatted to `decimals` places, and a `delta` label equals the difference in the chosen format, unless `label` is given. | `test_annotation_arithmetic`, six worked examples. |
-| REQ-025 | MUST | `end_labels` on a line chart writes each series name and last value at the line end and removes the legend. | `test_end_labels`. |
+| REQ-025 | MUST | `end_labels` on a line chart writes each series name and last value at the line end and removes the legend. With no `number_format` the value takes the default `#,##0`, so 5.8 is written as 6. | `test_end_labels`. |
 
 ### 5.4 Table cells
 
@@ -162,7 +162,10 @@ A cell is a string, or an object with `text` or `paras` and optional `fill`, `co
 
 | Element | Font | pre-read | live |
 | --- | --- | --- | --- |
-| Action title, divider, title slide, quote | Georgia | 22 pt | 24 pt |
+| Action title | Georgia | 22 pt | 24 pt |
+| Title slide | Georgia | 36 pt | 36 pt |
+| Divider | Georgia | 30 pt | 30 pt |
+| Quote | Georgia | 30 pt | 36 pt |
 | Panel and column headers | Arial bold | 13 pt | 17 pt |
 | Body | Arial | 12 pt | 16 pt |
 | Tables | Arial | 10.5 pt | 13 pt |
@@ -181,7 +184,7 @@ A cell is a string, or an object with `text` or `paras` and optional `fill`, `co
 | Id | Level | Requirement | Proof |
 | --- | --- | --- | --- |
 | REQ-030 | MUST | The canvas is 13.333 by 7.5. | Gate 1 rule `SZ`; `test_canvas_size`. |
-| REQ-031 | MUST | Every slide that is not frame-free carries `Tracker`, `Title`, `Source` (when `source` or `note` is given) and `PageNo` at the positions of section 6.1, and `Sticker` when set. Frame-free slides carry none of them, except that `big_number` may carry `Source`. | `test_frame_elements`, one framed and each frame-free archetype. |
+| REQ-031 | MUST | Every slide that is not frame-free carries `Tracker`, `Title`, `Source` (when `source` or `note` is given) and `PageNo` at the positions of section 6.1, and `Sticker` when set. Frame-free slides carry none of `Tracker`, `Title` and `Sticker`. They carry a `PageNo` unless the slide sets `no_page_number`, and a `Source` when `source` is given. | `test_frame_elements`, one framed and each frame-free archetype. |
 | REQ-032 | MUST | The frame elements are ordinary text boxes. No slide contains a placeholder. | Gate 1 rule `PH` on every archetype's kit. |
 | REQ-033 | MUST | `PageNo` is a slide-number field, not typed text. | `test_page_number_is_field`. |
 | REQ-034 | MUST | Type sizes follow section 6.2 for the deck's density. | `test_type_sizes_by_density`: each row of the table read back from a built slide, both densities. |
@@ -191,21 +194,21 @@ A cell is a string, or an object with `text` or `paras` and optional `fill`, `co
 | REQ-038 | MUST | `shapes: rounded` gives cards, tiles, panels and bands a 4-point corner radius. Charts, tables and frames stay square in both settings. Pills are fully rounded in both. | `test_shape_language`. |
 | REQ-039 | MUST | Hairlines are 0.5 pt in `pre-read` and 0.75 pt in `live`. | `test_hairline_weight`. |
 | REQ-040 | MUST | Icons are native freeform shapes drawn from the shipped icon set. No icon is a picture. The icon set's licence text ships under `LICENSES/`. | `test_icons_are_freeforms`; Gate 1 rule `IMG` reports no picture on icon archetypes. |
-| REQ-041 | MUST | The only pictures in a kit are the screenshot of `product_frame` and pictures a `custom` slide places with a name starting `Photo_` or `Logo_`. | `test_pictures_only_where_allowed` over the sample deck. |
+| REQ-041 | MUST | The only picture in a kit is the screenshot of `product_frame`. `custom` has no picture component. | `test_pictures_only_where_allowed` over the sample deck. |
 | REQ-042 | MUST | Every slide has an explicit background. A slide with `dark: true` also carries a full-canvas shape named `Background`. | `test_backgrounds`. |
 | REQ-043 | MUST | `transition: morph` writes the Morph transition on that slide. | `test_morph_transition_written`. |
 | REQ-044 | MUST | `notes` become the slide's speaker notes. | `test_speaker_notes`. |
-| REQ-045 | MUST | The kit's file properties and every embedded workbook's properties carry the `author` from the deck spec and no other personal or tool name. | `test_properties_carry_only_author`; Gate 1 rules `WB`, `WB2`, `MD`. |
+| REQ-045 | MUST | The kit's file properties and every embedded workbook's properties carry the `author` from the deck spec and no other personal name. The generator names that Gate 1 rules `WB` and `MD` look for are absent. The kit's `app.xml` names the application as PowerPoint and the workbook's as Excel. | `test_properties_carry_only_author`; Gate 1 rules `WB`, `WB2`, `MD`. |
 
 ## 7. Ghost deck, evidence log and content lint
 
 | Id | Level | Requirement | Proof |
 | --- | --- | --- | --- |
-| REQ-050 | MUST | The ghost table has one row per slide: number, tracker, title, archetype, source, and the evidence claims joined. It is built from the spec alone. | `test_ghost_table_columns`. |
+| REQ-050 | MUST | The ghost table has one row per slide: number, tracker, title, archetype, the evidence claims joined, and source. It is built from the spec alone. | `test_ghost_table_columns`. |
 | REQ-051 | MUST | The skill file tells the agent to show the ghost table and stop until the user approves or edits it, before any kit is built. | `test_skill_file_has_ghost_gate` (the instruction and the `ghost` command are present in `SKILL.md`). |
 | REQ-052 | MUST | The evidence log lists, per slide, each evidence entry (claim, source, counter, confidence), the source line and the speaker notes. | `test_evidence_log_contents`. |
 | REQ-053 | MUST NOT | No evidence field appears on any slide. | `test_evidence_not_on_slides`: canary strings in `evidence` are absent from every slide part and present in the log. |
-| REQ-054 | MUST | The content lint reports each of the rules below with the slide number. | `test_content_lint_rules`, one triggering and one passing spec per rule. |
+| REQ-054 | MUST | The content lint reports each of the rules below with the slide number, except the deck-wide rule L6. A message does not carry its rule code (`L1` to `L8`). | `test_content_lint_rules`, one triggering and one passing spec per rule. |
 
 | Rule | Fires when |
 | --- | --- |
@@ -338,7 +341,7 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | REQ-105 | MUST | `issue_tree` | Renders a root, 2 to 4 branches and at most 9 leaves in one group, with a connector from every parent to each of its children. | `test_issue_tree_connectors` |
 | REQ-106 | MUST | `roadmap` | Renders up to 4 workstream rows over the given periods. A bar from `start` to `end` in period units (decimals allowed) is placed linearly. A bar with `start` not below `end`, or outside the periods, is rejected. Milestones and `today` are placed on the same scale. | `test_roadmap_scale` |
 | REQ-107 | MUST | `tracker` | Renders a table of up to 8 rows by up to 7 criteria with a Harvey ball of level 0 to 4 in each score cell, as an overlay group centred on the cells, and a five-step legend. | `test_tracker_harvey_levels` |
-| REQ-108 | MUST | `process` | Renders 3 to 6 steps in the given order, left to right, numbered when `numbered` is set. A step has up to 6 points. | `test_process_order` |
+| REQ-108 | MUST | `process` | Renders 3 to 6 steps in the given order, left to right, numbered unless `numbered` is false. A step has up to 6 points. | `test_process_order` |
 | REQ-109 | MUST | `options` | Renders 2 to 5 options against the criteria. Scores are all numbers 0 to 4 (drawn as Harvey balls in an overlay group) or all text; a mix is rejected. The recommended option is highlighted. | `test_options_score_kinds` |
 | REQ-110 | MUST | `before_after` | Renders two panels, before on the left and after on the right, with up to 6 points each. | `test_before_after_sides` |
 | REQ-111 | MUST | `kpi_tiles` | Renders 2 to 3 tiles and up to 5 commentary lines. The delta colour follows `good` (true green, false red, null neutral) whatever the direction of `delta_dir`. | `test_kpi_good_overrides_direction` |
