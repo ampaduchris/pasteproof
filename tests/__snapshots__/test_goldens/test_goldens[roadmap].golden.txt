@@ -280,9 +280,9 @@ parts: 38
         <p:grpSpPr>
           <a:xfrm>
             <a:off x="502920" y="1536192"/>
-            <a:ext cx="11185855" cy="4709160"/>
+            <a:ext cx="11185855" cy="3886200"/>
             <a:chOff x="502920" y="1536192"/>
-            <a:chExt cx="11185855" cy="4709160"/>
+            <a:chExt cx="11185855" cy="3886200"/>
           </a:xfrm>
         </p:grpSpPr>
         <p:grpSp>
@@ -294,9 +294,9 @@ parts: 38
           <p:grpSpPr>
             <a:xfrm>
               <a:off x="2807208" y="1536192"/>
-              <a:ext cx="8863279" cy="4480560"/>
+              <a:ext cx="8863279" cy="3657600"/>
               <a:chOff x="2807208" y="1536192"/>
-              <a:chExt cx="8863279" cy="4480560"/>
+              <a:chExt cx="8863279" cy="3657600"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -618,7 +618,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="4568891" y="1901952"/>
-                <a:ext cx="0" cy="4114800"/>
+                <a:ext cx="0" cy="3291840"/>
               </a:xfrm>
               <a:prstGeom prst="line">
                 <a:avLst/>
@@ -642,7 +642,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="6348862" y="1901952"/>
-                <a:ext cx="0" cy="4114800"/>
+                <a:ext cx="0" cy="3291840"/>
               </a:xfrm>
               <a:prstGeom prst="line">
                 <a:avLst/>
@@ -666,7 +666,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="8128833" y="1901952"/>
-                <a:ext cx="0" cy="4114800"/>
+                <a:ext cx="0" cy="3291840"/>
               </a:xfrm>
               <a:prstGeom prst="line">
                 <a:avLst/>
@@ -690,7 +690,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="9908804" y="1901952"/>
-                <a:ext cx="0" cy="4114800"/>
+                <a:ext cx="0" cy="3291840"/>
               </a:xfrm>
               <a:prstGeom prst="line">
                 <a:avLst/>
@@ -715,9 +715,9 @@ parts: 38
           <p:grpSpPr>
             <a:xfrm>
               <a:off x="3221705" y="1865376"/>
-              <a:ext cx="914400" cy="4379976"/>
+              <a:ext cx="914400" cy="3557016"/>
               <a:chOff x="3221705" y="1865376"/>
-              <a:chExt cx="914400" cy="4379976"/>
+              <a:chExt cx="914400" cy="3557016"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:cxnSp>
@@ -729,7 +729,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="3678905" y="1865376"/>
-                <a:ext cx="0" cy="4151376"/>
+                <a:ext cx="0" cy="3328416"/>
               </a:xfrm>
               <a:prstGeom prst="line">
                 <a:avLst/>
@@ -752,7 +752,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="3221705" y="6044184"/>
+                <a:off x="3221705" y="5221224"/>
                 <a:ext cx="914400" cy="201168"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
@@ -1956,169 +1956,6 @@ parts: 38
                 <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
                   <a:solidFill>
                     <a:srgbClr val="1A1A1A"/>
-                  </a:solidFill>
-                  <a:latin typeface="Arial"/>
-                  <a:ea typeface="Arial"/>
-                  <a:cs typeface="Arial"/>
-                </a:endParaRPr>
-              </a:p>
-            </p:txBody>
-          </p:sp>
-        </p:grpSp>
-        <p:grpSp>
-          <p:nvGrpSpPr>
-            <p:cNvPr id="43" name="Roadmap_Row5"/>
-            <p:cNvGrpSpPr/>
-            <p:nvPr/>
-          </p:nvGrpSpPr>
-          <p:grpSpPr>
-            <a:xfrm>
-              <a:off x="502920" y="5193792"/>
-              <a:ext cx="11185855" cy="822960"/>
-              <a:chOff x="502920" y="5193792"/>
-              <a:chExt cx="11185855" cy="822960"/>
-            </a:xfrm>
-          </p:grpSpPr>
-          <p:sp>
-            <p:nvSpPr>
-              <p:cNvPr id="44" name="Roadmap_Row5_Label"/>
-              <p:cNvSpPr txBox="1"/>
-              <p:nvPr/>
-            </p:nvSpPr>
-            <p:spPr>
-              <a:xfrm>
-                <a:off x="502920" y="5193792"/>
-                <a:ext cx="2148840" cy="822960"/>
-              </a:xfrm>
-              <a:prstGeom prst="rect">
-                <a:avLst/>
-              </a:prstGeom>
-              <a:noFill/>
-              <a:ln>
-                <a:noFill/>
-              </a:ln>
-              <a:effectLst/>
-            </p:spPr>
-            <p:txBody>
-              <a:bodyPr wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
-                <a:noAutofit/>
-              </a:bodyPr>
-              <a:lstStyle/>
-              <a:p>
-                <a:pPr algn="l" rtl="0" marL="0" indent="0">
-                  <a:lnSpc>
-                    <a:spcPct val="100000"/>
-                  </a:lnSpc>
-                  <a:spcBef>
-                    <a:spcPts val="0"/>
-                  </a:spcBef>
-                  <a:spcAft>
-                    <a:spcPts val="0"/>
-                  </a:spcAft>
-                  <a:buNone/>
-                </a:pPr>
-                <a:r>
-                  <a:rPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
-                    <a:solidFill>
-                      <a:srgbClr val="0B1F3A"/>
-                    </a:solidFill>
-                    <a:latin typeface="Arial"/>
-                    <a:ea typeface="Arial"/>
-                    <a:cs typeface="Arial"/>
-                  </a:rPr>
-                  <a:t>Tracking and reporting</a:t>
-                </a:r>
-                <a:endParaRPr lang="en-GB" sz="1100" b="1" i="0" dirty="0">
-                  <a:solidFill>
-                    <a:srgbClr val="0B1F3A"/>
-                  </a:solidFill>
-                  <a:latin typeface="Arial"/>
-                  <a:ea typeface="Arial"/>
-                  <a:cs typeface="Arial"/>
-                </a:endParaRPr>
-              </a:p>
-            </p:txBody>
-          </p:sp>
-          <p:cxnSp>
-            <p:nvCxnSpPr>
-              <p:cNvPr id="45" name="Roadmap_Row5_Rule"/>
-              <p:cNvCxnSpPr/>
-              <p:nvPr/>
-            </p:nvCxnSpPr>
-            <p:spPr>
-              <a:xfrm>
-                <a:off x="502920" y="6016752"/>
-                <a:ext cx="11185855" cy="0"/>
-              </a:xfrm>
-              <a:prstGeom prst="line">
-                <a:avLst/>
-              </a:prstGeom>
-              <a:ln w="6350" cap="flat">
-                <a:solidFill>
-                  <a:srgbClr val="D6D9DE"/>
-                </a:solidFill>
-                <a:prstDash val="solid"/>
-                <a:miter lim="800000"/>
-              </a:ln>
-              <a:effectLst/>
-            </p:spPr>
-          </p:cxnSp>
-          <p:sp>
-            <p:nvSpPr>
-              <p:cNvPr id="46" name="Roadmap_Row5_Bar1"/>
-              <p:cNvSpPr/>
-              <p:nvPr/>
-            </p:nvSpPr>
-            <p:spPr>
-              <a:xfrm>
-                <a:off x="3715481" y="5468112"/>
-                <a:ext cx="7758720" cy="274320"/>
-              </a:xfrm>
-              <a:prstGeom prst="roundRect">
-                <a:avLst>
-                  <a:gd name="adj" fmla="val 25000"/>
-                </a:avLst>
-              </a:prstGeom>
-              <a:solidFill>
-                <a:srgbClr val="737373"/>
-              </a:solidFill>
-              <a:ln>
-                <a:noFill/>
-              </a:ln>
-              <a:effectLst/>
-            </p:spPr>
-            <p:txBody>
-              <a:bodyPr wrap="square" lIns="73152" tIns="0" rIns="54864" bIns="0" rtlCol="0" anchor="ctr" anchorCtr="0">
-                <a:noAutofit/>
-              </a:bodyPr>
-              <a:lstStyle/>
-              <a:p>
-                <a:pPr algn="l" rtl="0" marL="0" indent="0">
-                  <a:lnSpc>
-                    <a:spcPct val="100000"/>
-                  </a:lnSpc>
-                  <a:spcBef>
-                    <a:spcPts val="0"/>
-                  </a:spcBef>
-                  <a:spcAft>
-                    <a:spcPts val="0"/>
-                  </a:spcAft>
-                  <a:buNone/>
-                </a:pPr>
-                <a:r>
-                  <a:rPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
-                    <a:solidFill>
-                      <a:srgbClr val="FFFFFF"/>
-                    </a:solidFill>
-                    <a:latin typeface="Arial"/>
-                    <a:ea typeface="Arial"/>
-                    <a:cs typeface="Arial"/>
-                  </a:rPr>
-                  <a:t>Weekly price-realisation dashboard</a:t>
-                </a:r>
-                <a:endParaRPr lang="en-GB" sz="1000" b="0" i="0" dirty="0">
-                  <a:solidFill>
-                    <a:srgbClr val="FFFFFF"/>
                   </a:solidFill>
                   <a:latin typeface="Arial"/>
                   <a:ea typeface="Arial"/>

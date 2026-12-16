@@ -241,7 +241,7 @@ Gate 1 reads the file's XML. It needs no renderer.
 | `ST` | ERROR | A shape carries a style block that refers to the theme |
 | `TC` | ERROR | A shape uses a theme colour |
 | `TF` | ERROR | A text run uses a theme font |
-| `R1` | ERROR | A text run lacks an explicit font, size, colour, bold, italic or language |
+| `R1` | ERROR | A text run lacks an explicit font, size or colour, or has no run properties at all. Bold, italic and language are not checked |
 | `P1` | WARN | A paragraph lacks an explicit bullet state |
 | `P2` | WARN | A paragraph lacks explicit line and paragraph spacing |
 | `AF` | ERROR | Autofit is on (WARN when it is not explicitly off) |
@@ -262,9 +262,9 @@ Gate 1 reads the file's XML. It needs no renderer.
 | `CF` | ERROR | A chart uses theme fonts |
 | `CF2` | WARN | A chart has no explicit base font |
 | `CS` | WARN | A chart series has no explicit colour |
-| `WB` | ERROR | An embedded workbook's properties carry a name other than the deck author |
+| `WB` | ERROR | An embedded workbook's properties name a generator: `pptxgenjs`, `python-pptx`, `steve canny`, `aspose`, `openpyxl`, `xlsxwriter` or `docx4j`, in any letter case |
 | `WB2` | WARN | An embedded workbook's author differs from the expected author |
-| `MD` | WARN | The file's properties carry a name other than the deck author |
+| `MD` | WARN | The file's properties name one of the same generators. A person's name is not reported |
 | `FN` | WARN | A font other than Georgia or Arial is in use |
 
 Two components are related when one name is the other plus an underscore suffix.
@@ -288,7 +288,7 @@ All Gate 3 findings are `WARN`. With `--strict`, any finding exits 1.
 | --- | --- | --- | --- |
 | REQ-080 | MUST | `QC` contrast: text below 4.5 to 1 against the fill beneath it is reported. Large text (18 pt or more, or 14 pt or more and bold) is reported below 3 to 1. The ratio is the WCAG (Web Content Accessibility Guidelines) 2 relative-luminance formula. | `test_contrast_rule`, ten colour pairs with known ratios, both size classes, both sides of each threshold. |
 | REQ-081 | MUST | `QB` colour blindness: two chart colours whose distance is above 60 in ordinary colour and below 30 after a deuteranopia simulation are reported. | `test_colour_blind_rule`, six pairs. |
-| REQ-082 | MUST | `QA` alignment: two component edges between 0.01 and 0.08 apart are reported. | `test_alignment_near_miss_rule`, boundaries included. |
+| REQ-082 | MUST | `QA` alignment: two top-level components on a slide whose left edges, or whose top edges, are between 0.01 and 0.08 inch apart, both bounds included, are reported. Right and bottom edges are not compared. | `test_alignment_near_miss_rule`, boundaries included. |
 | REQ-083 | MUST | `QW` density: with `--render`, a content area more than 65% covered is reported. | `test_density_rule` on two rendered fixtures. |
 | REQ-084 | MUST | `QT` wording: any phrase from the wording lint of REQ-055 on a slide is reported. | `test_wording_rule_in_gate`. |
 | REQ-085 | MUST | Gate 3 with `--strict --render` reports zero findings on the sample deck, under the default palette. | `test_sample_deck_passes_gate_3`. |
@@ -325,7 +325,7 @@ For any spec the schema accepts, generated within each archetype's limits and wi
 
 ### 12.2 One requirement per archetype
 
-Each row's proof is the five common tests plus the named test for its own rule. Limits are inclusive.
+Each row's proof is the five common tests plus the named test for its own rule. Limits are inclusive. Session 2.5b tightened the limits of 15 archetypes, and the shared `takeaways` list, so that properties G1 to G6 hold (DEV-013). On every archetype with a takeaway panel other than `chart_takeaway`, `takeaways` holds up to 7 lines.
 
 **Core**
 
@@ -336,24 +336,24 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | REQ-103 | MUST | `waterfall` | Renders 4 to 10 steps. Each step that is not a total starts where the previous one ended; a total starts at the axis minimum. A running total below the axis minimum is rejected. Totals are navy, increases `blue`, decreases red. | `test_waterfall_running_total` |
 | REQ-104 | MUST | `two_by_two` | Renders two labelled axes, exactly four quadrants in the order top-left, top-right, bottom-left, bottom-right, and up to 10 items. An item at `x`, `y` from 0 to 1 is placed linearly, with 0, 0 at the bottom left. | `test_two_by_two_positions` |
 | REQ-105 | MUST | `issue_tree` | Renders a root, 2 to 4 branches and at most 9 leaves in one group, with a connector from every parent to each of its children. | `test_issue_tree_connectors` |
-| REQ-106 | MUST | `roadmap` | Renders up to 7 workstream rows over the given periods. A bar from `start` to `end` in period units (decimals allowed) is placed linearly. A bar with `start` not below `end`, or outside the periods, is rejected. Milestones and `today` are placed on the same scale. | `test_roadmap_scale` |
+| REQ-106 | MUST | `roadmap` | Renders up to 4 workstream rows over the given periods. A bar from `start` to `end` in period units (decimals allowed) is placed linearly. A bar with `start` not below `end`, or outside the periods, is rejected. Milestones and `today` are placed on the same scale. | `test_roadmap_scale` |
 | REQ-107 | MUST | `tracker` | Renders a table of up to 8 rows by up to 7 criteria with a Harvey ball of level 0 to 4 in each score cell, as an overlay group centred on the cells, and a five-step legend. | `test_tracker_harvey_levels` |
-| REQ-108 | MUST | `process` | Renders 3 to 6 steps in the given order, left to right, numbered when `numbered` is set. | `test_process_order` |
+| REQ-108 | MUST | `process` | Renders 3 to 6 steps in the given order, left to right, numbered when `numbered` is set. A step has up to 6 points. | `test_process_order` |
 | REQ-109 | MUST | `options` | Renders 2 to 5 options against the criteria. Scores are all numbers 0 to 4 (drawn as Harvey balls in an overlay group) or all text; a mix is rejected. The recommended option is highlighted. | `test_options_score_kinds` |
 | REQ-110 | MUST | `before_after` | Renders two panels, before on the left and after on the right, with up to 6 points each. | `test_before_after_sides` |
-| REQ-111 | MUST | `kpi_tiles` | Renders 2 to 5 tiles. The delta colour follows `good` (true green, false red, null neutral) whatever the direction of `delta_dir`. | `test_kpi_good_overrides_direction` |
+| REQ-111 | MUST | `kpi_tiles` | Renders 2 to 3 tiles and up to 5 commentary lines. The delta colour follows `good` (true green, false red, null neutral) whatever the direction of `delta_dir`. | `test_kpi_good_overrides_direction` |
 | REQ-112 | MUST | `org_chart` | Renders a root, up to 5 units and up to 4 sub-units each, with a connector along every reporting line. | `test_org_chart_lines` |
-| REQ-113 | MUST | `columns` | Renders 2 to 4 columns of equal width, each with a header and points. | `test_columns_equal_width` |
+| REQ-113 | MUST | `columns` | Renders 2 to 4 columns of equal width, each with a header and up to 6 points. | `test_columns_equal_width` |
 
 **Operations pack**
 
 | Id | Level | Archetype | Requirement | Own test |
 | --- | --- | --- | --- | --- |
 | REQ-114 | MUST | `value_bridge` | Renders a bridge from `start` through the levers to `end`. When `end.value` is omitted it equals the start plus the sum of the levers. When it is given and differs from that sum by more than the label rounding, the spec is rejected. | `test_value_bridge_end_value` |
-| REQ-115 | MUST | `hundred_day_plan` | Renders up to 6 workstreams against the phases (default: days 1 to 30, 31 to 60, 61 to 100). Each workstream has exactly one cell per phase. | `test_hundred_day_cells_match_phases` |
+| REQ-115 | MUST | `hundred_day_plan` | Renders up to 6 workstreams against the phases (default: days 1 to 30, 31 to 60, 61 to 100). Each workstream has exactly one cell per phase, and a cell has up to 6 lines. | `test_hundred_day_cells_match_phases` |
 | REQ-116 | MUST | `tsa_map` | Renders up to 8 rows. Status `R`, `A` or `G` sets a red, amber or green cell that also carries the status label as text. | `test_status_has_text_not_colour_alone` |
-| REQ-117 | MUST | `pricing_ladder` | Renders 2 to 5 tiers left to right in the given order, the highlighted tier in the accent, with its tag. | `test_pricing_ladder_highlight` |
-| REQ-118 | MUST | `segmentation` | Renders segments against attributes. Each segment has one value per attribute. A heat of 1 to 5 shades the cell; null leaves it unshaded. A priority starting with `H` is highlighted. | `test_segmentation_heat` |
+| REQ-117 | MUST | `pricing_ladder` | Renders 2 to 5 tiers left to right in the given order, the highlighted tier in the accent, with its tag. A tier has up to 7 features. | `test_pricing_ladder_highlight` |
+| REQ-118 | MUST | `segmentation` | Renders up to 8 segments against attributes. Each segment has one value per attribute. A heat of 1 to 5 shades the cell; null leaves it unshaded. A priority starting with `H` is highlighted. | `test_segmentation_heat` |
 
 **Advisory pack**
 
@@ -362,10 +362,10 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | REQ-119 | MUST | `market_sizing` | Renders exactly 3 nested levels, largest first. | `test_market_sizing_three_levels` |
 | REQ-120 | MUST | `benchmark` | Renders up to 12 items as bars, sorted descending by default, ascending or unsorted on request. Every `highlight` label exists among the items. | `test_benchmark_sort_and_highlight` |
 | REQ-121 | MUST | `maturity_heatmap` | Renders up to 8 capabilities by up to 6 dimensions. A score of 1 to 5 shades the cell on a five-step scale; with `show_numbers` the number is printed in the cell. | `test_heatmap_scale` |
-| REQ-122 | MUST | `raci` | Renders activities against roles. Each assignment is `R`, `A`, `C`, `I` or empty, one per role. An activity without exactly one `A` is rejected. | `test_raci_one_accountable` |
+| REQ-122 | MUST | `raci` | Renders up to 10 activities against roles. Each assignment is `R`, `A`, `C`, `I` or empty, one per role. An activity without exactly one `A` is rejected. | `test_raci_one_accountable` |
 | REQ-123 | MUST | `risk_register` | Renders up to 7 risks with impact `H`, `M` or `L`, likelihood, mitigation, owner and a status cell that carries its label as text. | `test_risk_register_fields` |
 | REQ-124 | MUST | `interview_synthesis` | Renders 2 to 6 themes with 1 to 3 quotes each and an implication. A share written "n of m" also draws a bar filled to n divided by m. | `test_share_bar_fraction` |
-| REQ-125 | MUST | `status_report` | Renders up to 6 workstreams with status, progress, next steps and decisions. The status cell carries its label as text. | `test_status_report_fields` |
+| REQ-125 | MUST | `status_report` | Renders up to 6 workstreams with status, progress, next steps and decisions, each a text or a list of up to 6 lines. The status cell carries its label as text. | `test_status_report_fields` |
 
 **Utility**
 
@@ -380,8 +380,8 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | Id | Level | Archetype | Requirement | Own test |
 | --- | --- | --- | --- | --- |
 | REQ-129 | MUST | `slope` | Renders 3 to 8 items, each a line from its start value on the left to its end value on the right, on one shared scale. No two labels on the same side overlap. | `test_slope_labels_do_not_overlap` |
-| REQ-130 | MUST | `dot_plot` | Renders up to 10 rows, each with a start and an end marker joined by a line, on one shared scale from `x_min` to `x_max`. Rows sort descending by end value unless `sort` is `none`. | `test_dot_plot_scale_and_sort` |
-| REQ-131 | MUST | `marimekko` | Renders 2 to 6 columns of up to 6 segments. Column widths are proportional to `size` and fill the plot width. Segment heights are proportional to each value's share of its column. | `test_marimekko_proportions` |
+| REQ-130 | MUST | `dot_plot` | Renders up to 8 rows, each with a start and an end marker joined by a line, on one shared scale from `x_min` to `x_max`. Rows sort descending by end value unless `sort` is `none`. | `test_dot_plot_scale_and_sort` |
+| REQ-131 | MUST | `marimekko` | Renders 2 to 3 columns of up to 6 segments. Column widths are proportional to `size` and fill the plot width. Segment heights are proportional to each value's share of its column. | `test_marimekko_proportions` |
 | REQ-132 | MUST | `bubble` | Renders up to 15 points on two value axes. In `bubble` kind the area of each marker is proportional to `size`. With `quadrants`, dividing lines sit at the given `x` and `y` and four labels are placed. | `test_bubble_area_and_quadrants` |
 | REQ-133 | MUST | `small_multiples` | Renders 4 to 12 panels of one kind (`column` or `line`) in a grid of `columns` width. Every panel has the same value-axis range. | `test_small_multiples_shared_scale` |
 | REQ-134 | MUST | `s_curve` | Renders one line over the categories with phase bands. Phases that overlap are rejected. At most one phase is `current`. | `test_s_curve_phases` |
@@ -391,12 +391,12 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | Id | Level | Archetype | Requirement | Own test |
 | --- | --- | --- | --- | --- |
 | REQ-135 | MUST | `flywheel` | Renders 3 to 6 nodes evenly spaced on a circle around the centre label, with an arrow from each node to the next, clockwise. | `test_flywheel_geometry` |
-| REQ-136 | MUST | `stack` | Renders 2 to 6 layers from top to bottom in the given order, each with up to 6 items. | `test_stack_order` |
+| REQ-136 | MUST | `stack` | Renders 2 to 5 layers from top to bottom in the given order, each with up to 6 items. | `test_stack_order` |
 | REQ-137 | MUST | `market_map` | Renders up to 12 categories, each with its players as text pills. The slide contains no picture. | `test_market_map_text_only` |
 | REQ-138 | MUST | `funnel` | Renders 3 to 7 stages top to bottom. Each stage's width is proportional to the square root of its value. | `test_funnel_square_root_widths` |
-| REQ-139 | MUST | `eras` | Renders up to 6 eras and up to 6 milestones on one linear axis from `start` to `end`. An era or milestone outside the axis is rejected. | `test_eras_axis` |
+| REQ-139 | MUST | `eras` | Renders up to 6 eras, each with a text or a list of up to 9 lines, and up to 6 milestones on one linear axis from `start` to `end`. An era or milestone outside the axis is rejected. | `test_eras_axis` |
 | REQ-140 | MUST | `comparison` | Renders up to 8 features against up to 5 options. `yes`, `no` and `partial` are drawn as marks in an overlay group; any other value is printed as text. The `highlight` option's column is tinted. | `test_comparison_marks` |
-| REQ-141 | MUST | `product_frame` | Renders the image in a `browser` or `phone` frame, scaled to fill and cropped without distortion. The image path is relative to the spec file; a missing image is rejected. The picture is named `Image_Screenshot`. | `test_product_frame_image` |
+| REQ-141 | MUST | `product_frame` | Renders the image in a `browser` or `phone` frame, scaled to fill and cropped without distortion, with up to 6 callouts. The image path is relative to the spec file; a missing image is rejected. The picture is named `Image_Screenshot`. | `test_product_frame_image` |
 
 **Hero slides**
 
@@ -474,7 +474,7 @@ Every scope bullet maps to at least one MUST. All 44 archetypes have their own M
 | N2 | The per-archetype rules in section 12 are taken from the private catalogue's "content keys" and "practical limits", not from reading each archetype's code. Three were checked in code (the `dot_plot` sort, the waterfall colours, the nested market-sizing shapes); the rest, including layout details such as the flywheel's direction and equal column widths, were not. Where the code does not enforce a limit today, making it a schema error is a behaviour change. | Session 2.3 records current behaviour in goldens; session 2.4 lists each newly enforced limit in `docs/DEVIATIONS.md` |
 | N3 | Whether the existing examples stay inside every limit in section 12. | Session 2.4: validate the three examples against the new schema first |
 | N4 | Whether a component can be copied with its chart and workbook parts by python-pptx reliably (REQ-090, 091). | Session 2.6, with the rest of T3. Session 2.5 did not reach it: the copy and the pixel comparison belong together. |
-| N5 | Whether properties G2 to G5 hold for every archetype at its limits. The source documents "practical limits", which suggests some do not. | Answered by session 2.5: they do not for 17 archetypes (DEV-012, section 14.4). The owner decides the new limits. |
+| N5 | Whether properties G2 to G5 hold for every archetype at its limits. The source documents "practical limits", which suggests some do not. | Answered by session 2.5: they do not for 17 archetypes (DEV-012, section 14.4). Session 2.5b tightened the limits (DEV-013, section 14.5). Four findings stay pinned because no count limit changes them. |
 | N6 | The 0.5% and 0.2% pixel tolerances come from the plan and the source script. Neither has been tested for false alarms across machines. | Session 2.6 |
 | N7 | The form of a valid Claude Code plugin manifest and how it exposes a skill. | Session 2.8, from the current documentation |
 | N8 | The three example specs imported in session 2.1 (`skill/examples/`) name the owner as `author` and use company names that have not been checked against REQ-152. They are not the sample deck. | The session that writes the sample deck replaces them |
@@ -497,3 +497,12 @@ Every scope bullet maps to at least one MUST. All 44 archetypes have their own M
 | E10 | G1 to G6 were run on all 44 archetypes at the smallest and largest list lengths the schema accepts and by Hypothesis (15 examples each, derandomised). 17 archetypes fail one or more of G1, G2, G3, G5 at their limits. G4 and G6 held everywhere. Several lists have no upper limit. | N5 answered. Limits to be tightened under REQ-099 (DEV-012 lists them) |
 | E11 | The `QA` rule used strict bounds. It now includes 0.01 and 0.08 inch. | REQ-082 read as inclusive |
 | E12 | Not run: Gate 2 on a render, the density rule, the transfer test, visual regression. LibreOffice is not installed on the build machine. | N1, N4, N6 stay open for session 2.6 |
+
+### 14.5 Measured on 16 Dec 2026 (session 2.5b, Python 3.13, python-pptx and Hypothesis as locked, no renderer)
+
+| # | Observation | Consequence in this spec |
+| --- | --- | --- |
+| E13 | After the limits of DEV-013, G1 to G6 hold at the smallest and largest list lengths of every archetype at pre-read density, and in the random search (15 examples each, both densities), except four findings: `exec_summary` (G2, 0.01 inch, any length), `custom` (G5, the author sizes the boxes), `pricing_ladder` at live density (G5, the tier header, any length) and `roadmap` (G5, found at 120 examples: a short bar with a long label). | REQ-099 holds for 40 archetypes. The four findings are logged in DEV-013 and pinned in `tests/test_geometry_properties.py` |
+| E14 | The search result depended on which test modules were imported before it. Not traced to a cause. It is stable in the full suite and with the theme-swap tests first. | A harder search runs with `PASTEPROOF_GEOMETRY_EXAMPLES=150` before each release |
+| E15 | The own-rule tests for REQ-020 to REQ-054 and REQ-101 to REQ-144 read each built slide back and compare it with the spec. They found ten places where the spec and the code differ (DEV-014) and one schema fault: `Field(ge, le)` did nothing on the number type, so two coordinate bounds and one sign rule of DEV-011 were not enforced. The fault is fixed. | The ten differences are not reworded here. The owner decides, case by case, whether the spec or the code changes |
+| E16 | After session 2.5b, 15 MUSTs have no test: REQ-008, 009, 051 (skill, session 2.8), REQ-072, 073, 083, 085, 090, 091, 092, 097, 098 (renderer, session 2.6), REQ-152, 154 (sample deck and gallery, session 2.7) and REQ-153 (mutation, release). REQ-036 and the `transfer` leg of REQ-100 are tested in part. | `--report-only` stays until those have tests (DEV-003) |

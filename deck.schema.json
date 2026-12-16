@@ -230,6 +230,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -708,6 +709,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -1647,6 +1649,7 @@
           "items": {
             "type": "string"
           },
+          "maxItems": 6,
           "title": "Points",
           "type": "array"
         },
@@ -2085,10 +2088,14 @@
           "type": "string"
         },
         "x": {
+          "maximum": 1,
+          "minimum": 0,
           "title": "X",
           "type": "number"
         },
         "y": {
+          "maximum": 1,
+          "minimum": 0,
           "title": "Y",
           "type": "number"
         },
@@ -2122,6 +2129,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -2175,7 +2183,7 @@
           "items": {
             "$ref": "#/$defs/SlopeItem"
           },
-          "maxItems": 10,
+          "maxItems": 8,
           "minItems": 1,
           "title": "Items",
           "type": "array"
@@ -2290,6 +2298,7 @@
                   "items": {
                     "type": "string"
                   },
+                  "maxItems": 9,
                   "type": "array"
                 }
               ]
@@ -2567,6 +2576,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -2630,6 +2640,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -2934,7 +2945,7 @@
           "items": {
             "$ref": "#/$defs/Tile"
           },
-          "maxItems": 5,
+          "maxItems": 3,
           "minItems": 2,
           "title": "Tiles",
           "type": "array"
@@ -2945,6 +2956,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 5,
               "type": "array"
             },
             {
@@ -3265,6 +3277,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -3318,7 +3331,7 @@
           "items": {
             "$ref": "#/$defs/MekkoColumn"
           },
-          "maxItems": 6,
+          "maxItems": 3,
           "minItems": 2,
           "title": "Columns",
           "type": "array"
@@ -4184,6 +4197,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -4247,6 +4261,7 @@
               "items": {
                 "$ref": "#/$defs/pasteproof__schema__content__Callout"
               },
+              "maxItems": 6,
               "type": "array"
             },
             {
@@ -4407,6 +4422,7 @@
           "items": {
             "$ref": "#/$defs/Activity"
           },
+          "maxItems": 10,
           "minItems": 1,
           "title": "Activities",
           "type": "array"
@@ -4640,7 +4656,7 @@
           "items": {
             "$ref": "#/$defs/RoadmapRow"
           },
-          "maxItems": 7,
+          "maxItems": 4,
           "minItems": 1,
           "title": "Rows",
           "type": "array"
@@ -4727,6 +4743,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -5007,6 +5024,7 @@
           "items": {
             "$ref": "#/$defs/Segment"
           },
+          "maxItems": 8,
           "minItems": 1,
           "title": "Segments",
           "type": "array"
@@ -11432,6 +11450,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -11579,6 +11598,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -11738,7 +11758,7 @@
           "items": {
             "$ref": "#/$defs/Layer"
           },
-          "maxItems": 6,
+          "maxItems": 5,
           "minItems": 2,
           "title": "Layers",
           "type": "array"
@@ -11770,6 +11790,7 @@
           "type": "string"
         },
         "value": {
+          "minimum": 0,
           "title": "Value",
           "type": "number"
         },
@@ -11863,6 +11884,7 @@
                   "items": {
                     "type": "string"
                   },
+                  "maxItems": 6,
                   "type": "array"
                 }
               ]
@@ -11885,6 +11907,7 @@
                   "items": {
                     "type": "string"
                   },
+                  "maxItems": 6,
                   "type": "array"
                 }
               ]
@@ -11907,6 +11930,7 @@
                   "items": {
                     "type": "string"
                   },
+                  "maxItems": 6,
                   "type": "array"
                 }
               ]
@@ -11939,6 +11963,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 6,
               "type": "array"
             },
             {
@@ -12302,6 +12327,7 @@
           "items": {
             "type": "string"
           },
+          "maxItems": 7,
           "title": "Features",
           "type": "array"
         },
@@ -12704,6 +12730,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -12820,6 +12847,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -12913,6 +12941,7 @@
               "items": {
                 "type": "string"
               },
+              "maxItems": 7,
               "type": "array"
             },
             {
@@ -13059,6 +13088,7 @@
             "items": {
               "type": "string"
             },
+            "maxItems": 6,
             "type": "array"
           },
           "title": "Cells",

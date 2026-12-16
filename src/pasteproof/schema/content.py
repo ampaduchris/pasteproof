@@ -15,7 +15,7 @@ from pydantic_core import PydanticCustomError
 
 from ..deckkit.style import SLIDE_H, SLIDE_W
 from .base import (Annotation, Bool, BubbleOptions, ChartSpec, Cell, Colour, Icon, Model, Num, NumberOrText, Para,
-                   TextOrList, TextOrNumber, Align, Anchor, Takeaways, inside_canvas, one_of)
+                   TextOrList, TextOrNumber, Align, Anchor, Takeaways, inside_canvas, one_of, Unit, NonNegative)
 
 
 def fail(code: str, message: str, **ctx) -> PydanticCustomError:
@@ -122,8 +122,8 @@ class Quadrant(Model):
 
 class Dot(Model):
     label: str
-    x: Num = Field(ge=0, le=1)
-    y: Num = Field(ge=0, le=1)
+    x: Unit
+    y: Unit
     highlight: Bool | None = None
 
 
@@ -172,7 +172,7 @@ class RoadmapRow(Model):
 
 class Roadmap(Model):
     periods: list[str] = Field(min_length=1)
-    rows: list[RoadmapRow] = Field(min_length=1, max_length=7)
+    rows: list[RoadmapRow] = Field(min_length=1, max_length=4)
     today: Num | None = None
     label_width: Num | None = None
 
@@ -231,7 +231,7 @@ class Tracker(Model):
 
 class Step(Model):
     title: str
-    points: list[str] | None = None
+    points: list[str] | None = Field(default=None, max_length=6)
     highlight: Bool | None = None
 
 
@@ -295,8 +295,8 @@ class Tile(Model):
 
 
 class KpiTiles(Model):
-    tiles: list[Tile] = Field(min_length=2, max_length=5)
-    commentary: list[str] | None = None
+    tiles: list[Tile] = Field(min_length=2, max_length=3)
+    commentary: list[str] | None = Field(default=None, max_length=5)
     commentary_title: str | None = None
 
 
@@ -323,7 +323,7 @@ class OrgChart(Model):
 
 class Column(Model):
     header: str
-    points: list[str] = Field(default_factory=list)
+    points: list[str] = Field(default_factory=list, max_length=6)
     highlight: Bool | None = None
 
 
@@ -369,7 +369,7 @@ class ValueBridge(ChartFrame):
 
 class Workstream(Model):
     name: str
-    cells: list[list[str]]
+    cells: list[Annotated[list[str], Field(max_length=6)]]
 
 
 class HundredDayPlan(Model):
@@ -407,7 +407,7 @@ class Tier(Model):
     name: str
     price: str
     unit: str | None = None
-    features: list[str] = Field(default_factory=list)
+    features: list[str] = Field(default_factory=list, max_length=7)
     highlight: Bool | None = None
     tag: str | None = None
 
@@ -433,7 +433,7 @@ class Segment(Model):
 
 class Segmentation(Model):
     attributes: list[str] = Field(min_length=1)
-    segments: list[Segment] = Field(min_length=1)
+    segments: list[Segment] = Field(min_length=1, max_length=8)
     priority_header: str | None = None
     heat_labels: list[str] | None = Field(default=None, min_length=5, max_length=5)
     heat_legend: Bool | None = None
@@ -527,7 +527,7 @@ class Activity(Model):
 
 class Raci(Model):
     roles: list[str] = Field(min_length=1)
-    activities: list[Activity] = Field(min_length=1)
+    activities: list[Activity] = Field(min_length=1, max_length=10)
     label_width: Num | None = None
 
     @model_validator(mode="after")
@@ -572,13 +572,16 @@ class InterviewSynthesis(Model):
     themes: list[Theme] = Field(min_length=2, max_length=6)
 
 
+StatusText = one_of(text=str, list=Annotated[list[str], Field(max_length=6)])
+
+
 class StatusRow(Model):
     workstream: str
     status: RAG
     status_label: str | None = None
-    progress: TextOrList | None = None
-    next_steps: TextOrList | None = None
-    decisions: TextOrList | None = None
+    progress: StatusText | None = None
+    next_steps: StatusText | None = None
+    decisions: StatusText | None = None
 
 
 class StatusReport(Model):
@@ -762,7 +765,7 @@ class Slope(ChartFrame):
 
 
 class DotPlot(ChartFrame):
-    items: list[SlopeItem] = Field(min_length=1, max_length=10)
+    items: list[SlopeItem] = Field(min_length=1, max_length=8)
     start_label: str | None = None
     end_label: str | None = None
     sort: Literal["desc", "none"] | None = None
@@ -795,7 +798,7 @@ class MekkoColumn(Model):
 
 
 class Marimekko(ChartFrame):
-    columns: list[MekkoColumn] = Field(min_length=2, max_length=6)
+    columns: list[MekkoColumn] = Field(min_length=2, max_length=3)
     focus: str | None = None
     size_format: str | None = None
     colors: list[Colour] | None = None
@@ -935,7 +938,7 @@ class Layer(Model):
 
 
 class Stack(Model):
-    layers: list[Layer] = Field(min_length=2, max_length=6)
+    layers: list[Layer] = Field(min_length=2, max_length=5)
     label_width: Num | None = None
 
 
@@ -959,7 +962,7 @@ class MarketMap(Model):
 
 class Stage(Model):
     label: str
-    value: Num = Field(ge=0)
+    value: NonNegative
     note: str | None = None
     highlight: Bool | None = None
 
@@ -973,7 +976,7 @@ class Era(Model):
     label: str
     start: Num
     end: Num
-    text: TextOrList | None = None
+    text: one_of(text=str, list=Annotated[list[str], Field(max_length=9)]) | None = None
     highlight: Bool | None = None
 
 
@@ -1037,7 +1040,7 @@ class ProductFrame(TakeawayPanel):
     frame: Literal["browser", "phone"]
     image: str
     url: str | None = None
-    callouts: list[Callout] | None = None
+    callouts: list[Callout] | None = Field(default=None, max_length=6)
 
     @model_validator(mode="after")
     def _image(self, info: ValidationInfo):
