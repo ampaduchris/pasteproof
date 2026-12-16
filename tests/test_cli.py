@@ -118,6 +118,26 @@ def test_invalid_spec_builds_nothing(tmp_path):
     assert "slides[0].content.steps" in r.output
 
 
+@pytest.mark.req("REQ-010")
+def test_an_error_on_the_third_slide_stops_the_build_before_slide_one(tmp_path, monkeypatch):
+    """The builder is never called: a call would end in exit 4 (internal error), not 2."""
+    from pasteproof import build as builder
+
+    def must_not_run(*a, **k):
+        raise AssertionError("the builder ran before validation finished")
+
+    monkeypatch.setattr(builder, "build", must_not_run)
+    spec = ss.one("process")
+    spec["slides"] = [spec["slides"][0] for _ in range(3)]
+    spec["slides"][2] = json.loads(json.dumps(spec["slides"][2]))
+    spec["slides"][2]["content"]["steps"] = []
+    p = tmp_path / "three.json"
+    p.write_text(json.dumps(spec), encoding="utf-8")
+    r = run("build", p, "-o", tmp_path / "o.pptx")
+    assert r.exit_code == 2
+    assert "slides[2].content.steps" in r.output and "slides[0]" not in r.output
+
+
 @pytest.mark.req("REQ-005")
 def test_schema_command_prints_the_committed_schema():
     r = run("schema")

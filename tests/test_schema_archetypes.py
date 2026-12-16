@@ -23,6 +23,14 @@ def check(spec):
     return validate_spec(spec, base_dir=ss.EXAMPLES)
 
 
+def accepts(spec) -> bool:
+    try:
+        check(spec)
+    except SpecError:
+        return False
+    return True
+
+
 @pytest.mark.req("REQ-014")
 def test_every_archetype_has_a_content_model():
     assert sorted(SLIDE_MODELS) == ARCHETYPES
@@ -31,7 +39,7 @@ def test_every_archetype_has_a_content_model():
 @pytest.mark.req("REQ-014")
 @pytest.mark.parametrize("archetype", ARCHETYPES)
 def test_valid_example_validates(archetype):
-    check(ss.one(archetype))
+    assert check(ss.one(archetype)).slides[0].archetype == archetype
 
 
 @pytest.mark.req("REQ-014")
@@ -42,13 +50,12 @@ def test_valid_smallest_form_validates_and_builds(archetype, tmp_path):
     for key in list(ss.content(spec)):
         trial = copy.deepcopy(spec)
         del ss.content(trial)[key]
-        try:
-            check(trial)
-        except SpecError:
-            continue
-        spec = trial
+        if accepts(trial):
+            spec = trial
     plain = to_plain(check(spec), ss.EXAMPLES)
-    build(plain, str(tmp_path / "small.pptx"))
+    out = tmp_path / "small.pptx"
+    build(plain, str(out))
+    assert out.stat().st_size > 0
 
 
 @pytest.mark.req("REQ-014")
@@ -78,3 +85,74 @@ def test_invalid_missing_required_key_is_rejected(archetype):
 @pytest.mark.req("REQ-014")
 def test_breakers_cover_every_archetype():
     assert sorted(ss.BREAKERS) == ARCHETYPES
+
+
+# ---- named rules of section 12.2 that the generic breakers do not reach -----------------------------------------
+
+def reject(spec, fragment):
+    with pytest.raises(SpecError) as e:
+        check(spec)
+    assert any(fragment in f for f in e.value.findings), e.value.findings
+
+
+@pytest.mark.req("REQ-014")
+def test_benchmark_highlight_must_name_items():
+    spec = ss.one("benchmark")
+    labels = [i["label"] for i in ss.content(spec)["items"]]
+    ss.content(spec)["highlight"] = "Not an item"
+    reject(spec, "highlight 'Not an item' is not among the items")
+    ss.content(spec)["highlight"] = [labels[0], "Not an item"]
+    reject(spec, "highlight 'Not an item' is not among the items")
+    ss.content(spec)["highlight"] = labels[:2]
+    assert check(spec).slides[0].content.highlight == labels[:2]
+
+
+@pytest.mark.req("REQ-014")
+def test_marimekko_focus_must_name_a_segment():
+    spec = ss.one("marimekko")
+    ss.content(spec)["focus"] = "Nope"
+    reject(spec, "focus 'Nope' is not a segment label")
+
+
+@pytest.mark.req("REQ-014")
+def test_market_map_highlight_must_name_a_player():
+    spec = ss.one("market_map")
+    ss.content(spec)["categories"][0]["highlight"] = ["Nobody"]
+    reject(spec, "highlight 'Nobody' is not among the players")
+
+
+@pytest.mark.req("REQ-014")
+def test_comparison_highlight_must_name_an_option():
+    spec = ss.one("comparison")
+    ss.content(spec)["highlight"] = "Nobody"
+    reject(spec, "highlight 'Nobody' is not one of the options")
+
+
+@pytest.mark.req("REQ-014")
+def test_options_scores_cannot_mix_numbers_and_text():
+    spec = ss.one("options")
+    ss.content(spec)["options"][0]["scores"][0] = "text"
+    reject(spec, "a mix of numbers and text")
+
+
+@pytest.mark.req("REQ-014")
+def test_dot_plot_values_must_sit_on_the_scale():
+    spec = ss.one("dot_plot")
+    ss.content(spec).update(x_min=0, x_max=1)
+    reject(spec, "outside the scale 0 to 1")
+    ss.content(spec).update(x_min=5, x_max=1)
+    reject(spec, "x_min 5 is not below x_max 1")
+
+
+@pytest.mark.req("REQ-014")
+def test_roadmap_today_and_milestones_sit_on_the_scale():
+    spec = ss.one("roadmap")
+    ss.content(spec)["today"] = 99
+    reject(spec, "today 99 is outside 0 to")
+
+
+@pytest.mark.req("REQ-014")
+def test_waterfall_floor_is_the_axis_minimum():
+    spec = ss.one("waterfall")
+    ss.content(spec)["axis_min"] = 10_000
+    reject(spec, "is below the axis minimum 10000")

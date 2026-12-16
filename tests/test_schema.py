@@ -64,22 +64,6 @@ def test_error_path_has_no_union_noise():
     assert line.startswith("slides[0].content.components[0].x: ")
 
 
-@pytest.mark.req("REQ-010")
-def test_validation_happens_before_any_build(monkeypatch):
-    """A spec with an error on slide 3 never reaches the builder."""
-    from pasteproof import build as builder
-
-    def boom(*a, **k):
-        raise AssertionError("the builder ran")
-    monkeypatch.setattr(builder, "build", boom)
-    spec = ss.one("process")
-    spec["slides"] = spec["slides"] * 3
-    ss.content({"slides": [spec["slides"][2]]})  # same object: the three slides are shared copies
-    spec["slides"] = [copy.deepcopy(s) for s in spec["slides"]]
-    spec["slides"][2]["content"]["steps"] = []
-    assert findings(spec)
-
-
 @pytest.mark.req("REQ-012")
 @pytest.mark.parametrize("where", ["deck", "slide", "content", "nested"])
 def test_unknown_keys_rejected(where):
@@ -123,7 +107,7 @@ def test_colour_values_rejected(value):
 def test_colour_values_accepted(value):
     spec = ss.one("process")
     ss.content(spec)["color"] = value
-    check(spec)
+    assert check(spec).slides[0].content.color == value
 
 
 @pytest.mark.req("REQ-016")
@@ -222,7 +206,7 @@ def test_chart_shape_validation():
     one = chart_spec()
     one["series"] = one["series"][:1]
     one["kind"] = "pie"
-    check(with_chart(one))
+    assert check(with_chart(one))
 
 
 @pytest.mark.req("REQ-022")
@@ -237,7 +221,7 @@ def test_focus_unknown_name():
 def test_focus_names_series_when_there_are_several():
     chart = chart_spec()
     chart["focus"] = [chart["series"][0]["name"]]
-    check(with_chart(chart))
+    assert check(with_chart(chart))
     chart["focus"] = [chart["categories"][0]]
     assert findings(with_chart(chart))
 
@@ -256,7 +240,7 @@ def test_focus_names_series_when_there_are_several():
 def test_annotation_kinds_by_chart(kind, annotation, ok):
     chart = {"kind": kind, "categories": ["A", "B"], "series": [{"name": "S", "values": [1, 2]}], "annotations": [annotation]}
     if ok:
-        check(with_chart(chart))
+        assert check(with_chart(chart))
     else:
         (line,) = findings(with_chart(chart))
         assert "is not drawn on" in line
@@ -285,7 +269,7 @@ def test_framed_slides_need_tracker_and_title():
 
 def test_frame_free_slides_take_no_tracker_or_title():
     spec = ss.one("quote")
-    check(spec)
+    assert check(spec)
     spec["slides"][0]["tracker"] = "Context"
     assert "unknown key" in findings(spec)[0]
 
@@ -300,7 +284,7 @@ def test_deck_needs_title_and_author():
 def test_palette_overrides_use_known_keys_and_hex():
     spec = ss.one("quote")
     spec["deck"]["palette"] = {"accent": "112233"}
-    check(spec)
+    assert check(spec)
     spec["deck"]["palette"] = {"nope": "112233", "navy": "12"}
     assert len(findings(spec)) == 1  # the model validator reports the first bad entry
 
