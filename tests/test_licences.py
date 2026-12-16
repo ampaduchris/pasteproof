@@ -12,7 +12,7 @@ FONT_SUFFIXES = {".ttf", ".otf", ".woff", ".woff2"}
 def licence_problems(root: Path) -> list[str]:
     """Return what is wrong with the licence inventory under root; empty means complete."""
     problems = []
-    icons = root / "skill/scripts/deckkit/icons.json"
+    icons = root / "src/pasteproof/deckkit/icons.json"
     if icons.exists():
         source = json.loads(icons.read_text(encoding="utf-8"))["source"]
         if "Lucide" not in source or "ISC" not in source:
@@ -33,8 +33,9 @@ def test_licence_inventory_is_complete():
 
 @pytest.mark.req("REQ-151")
 def test_inventory_check_fails_on_missing_licence_and_font(tmp_path):
-    (tmp_path / "skill/scripts/deckkit").mkdir(parents=True)
-    (tmp_path / "skill/scripts/deckkit/icons.json").write_text('{"source": "Lucide, ISC"}', encoding="utf-8")
+    (tmp_path / "src/pasteproof/deckkit").mkdir(parents=True)
+    (tmp_path / "src/pasteproof/deckkit/icons.json").write_text('{"source": "Lucide, ISC"}', encoding="utf-8")
+    (tmp_path / "skill").mkdir()
     (tmp_path / "skill/x.ttf").write_bytes(b"")
     problems = licence_problems(tmp_path)
     assert "Lucide ISC licence text missing" in problems

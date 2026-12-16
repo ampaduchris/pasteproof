@@ -17,11 +17,8 @@ import re
 import subprocess
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-
-from deckkit.archetypes import FRAME_FREE, REGISTRY  # noqa: E402
-from deckkit.deck import Deck  # noqa: E402
+from .deckkit.archetypes import FRAME_FREE, REGISTRY
+from .deckkit.deck import Deck
 
 DATA_ARCHETYPES = {"chart_takeaway", "waterfall", "value_bridge", "benchmark", "kpi_tiles", "market_sizing",
                    "slope", "dot_plot", "marimekko", "bubble", "small_multiples", "s_curve", "funnel", "big_number",

@@ -21,8 +21,7 @@ import zipfile
 
 from lxml import etree
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import transfer_check as tc  # noqa: E402
+from . import transfer as tc
 
 AI_TELLS = [
     "leverage", "leveraging", "unlock", "unlocking", "seamless", "seamlessly", "robust", "cutting-edge",

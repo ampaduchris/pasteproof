@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Convert Lucide SVG icons (24 x 24, stroked) into compact path data for
-native PowerPoint freeform shapes (deckkit/icons.json).
+native PowerPoint freeform shapes (src/pasteproof/deckkit/icons.json).
 
 usage: python build_icons.py path/to/lucide-static/icons [out.json]
 needs: pip install svgelements
@@ -54,7 +54,7 @@ def convert(svg_path):
 
 def main():
     src = sys.argv[1]
-    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), "..", "deckkit", "icons.json")
+    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), "..", "src", "pasteproof", "deckkit", "icons.json")
     icons = {}
     for f in sorted(os.listdir(src)):
         if f.endswith(".svg"):

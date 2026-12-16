@@ -18,9 +18,7 @@ import re
 import sys
 import zipfile
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-from render import render  # noqa: E402
+from ..render import render
 
 HOSTILE = {"dk1": "FF00FF", "lt1": "FFFF00", "dk2": "00FF00", "lt2": "00FFFF", "accent1": "FF0000",
            "accent2": "00FF00", "accent3": "0000FF", "accent4": "FF00FF", "accent5": "FF8800", "accent6": "8800FF",

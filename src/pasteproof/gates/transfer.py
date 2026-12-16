@@ -20,8 +20,7 @@ import zipfile
 
 from lxml import etree
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from deckkit import fit  # noqa: E402
+from ..deckkit import fit
 
 NS = {
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
