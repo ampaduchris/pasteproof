@@ -1,0 +1,311 @@
+{
+ "deck": {
+  "title": "CRM adoption recovery",
+  "author": "Chris Ampadu",
+  "density": "live",
+  "lang": "en-GB",
+  "known_acronyms": [
+   "CEO",
+   "CCO",
+   "CRM"
+  ]
+ },
+ "slides": [
+  {
+   "archetype": "exec_summary",
+   "tracker": "Executive summary",
+   "sticker": "Illustrative",
+   "title": "CRM adoption stalled at 41% because it adds work without paying reps back; three fixes reach 80% in 12 weeks",
+   "content": {
+    "items": [
+     {
+      "headline": "Adoption peaked in week 6, then drifted down",
+      "text": "Weekly active reps fell from 52% to 41% against an 85% target."
+     },
+     {
+      "headline": "Reps see admin, not benefit",
+      "text": "14 of 18 reps enter data only because managers ask."
+     },
+     {
+      "headline": "Fix the payback, not the training",
+      "text": "Auto-logging, mobile quotes and pipeline reviews run in the CRM."
+     }
+    ]
+   },
+   "notes": "Open with the number, then the cause. The ask is on the last slide.",
+   "evidence": [
+    {
+     "claim": "Weekly active reps 41% in September",
+     "source": "CRM login data, placeholder until client extract",
+     "counter": "Login counts miss reps who only use the mobile app read-only",
+     "confidence": "Low"
+    }
+   ]
+  },
+  {
+   "archetype": "chart_takeaway",
+   "tracker": "Diagnosis",
+   "sticker": "Illustrative",
+   "title": "Weekly active reps peaked at 52% six weeks after launch and have drifted to 41%",
+   "source": "CRM login data, Mar-Sep 2026 (placeholder)",
+   "content": {
+    "chart_title": "Weekly active reps",
+    "unit": "% of licensed reps",
+    "chart": {
+     "kind": "line",
+     "categories": [
+      "Wk 2",
+      "Wk 6",
+      "Wk 10",
+      "Wk 14",
+      "Wk 18",
+      "Wk 22",
+      "Wk 26"
+     ],
+     "number_format": "0%",
+     "series": [
+      {
+       "name": "Actual",
+       "values": [
+        0.31,
+        0.52,
+        0.49,
+        0.46,
+        0.44,
+        0.42,
+        0.41
+       ],
+       "label_bold": true
+      },
+      {
+       "name": "Target",
+       "values": [
+        0.4,
+        0.6,
+        0.7,
+        0.8,
+        0.85,
+        0.85,
+        0.85
+       ],
+       "color": "grey_mid",
+       "labels": false,
+       "dash": true
+      }
+     ]
+    },
+    "takeaways": [
+     "Gap to target widens every month",
+     "Decline began when launch support ended"
+    ]
+   },
+   "evidence": [
+    {
+     "claim": "Decline began when launch support ended (week 6)",
+     "source": "Project plan; login data",
+     "counter": "Summer holidays overlap weeks 14-22",
+     "confidence": "Medium"
+    }
+   ]
+  },
+  {
+   "archetype": "interview_synthesis",
+   "tracker": "Diagnosis",
+   "title": "Reps describe the CRM as admin for management, with nothing in it that helps them sell",
+   "source": "18 rep interviews, Sep 2026",
+   "content": {
+    "themes": [
+     {
+      "title": "Double entry",
+      "share": "14/18 reps",
+      "quotes": [
+       {
+        "text": "I log every call twice.",
+        "who": "Field rep"
+       }
+      ],
+      "implication": "Auto-log from Outlook"
+     },
+     {
+      "title": "Quoting is faster offline",
+      "share": "11/18 reps",
+      "quotes": [
+       {
+        "text": "Excel quote: two minutes. CRM: ten.",
+        "who": "Account manager"
+       }
+      ],
+      "implication": "Mobile-first quote flow"
+     },
+     {
+      "title": "Managers still run Excel",
+      "share": "9/18 reps",
+      "quotes": [
+       {
+        "text": "Pipeline review is still Excel.",
+        "who": "Field rep"
+       }
+      ],
+      "implication": "Review pipeline in CRM only"
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "options",
+   "tracker": "Options",
+   "title": "Fixing payback for reps beats more training or tighter mandates on adoption, cost and speed",
+   "content": {
+    "criteria": [
+     "Adoption impact",
+     "Rep goodwill",
+     "Low cost",
+     "Speed to impact"
+    ],
+    "options": [
+     {
+      "name": "More training",
+      "scores": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "verdict": "Reject"
+     },
+     {
+      "name": "Mandate and monitor",
+      "scores": [
+       2,
+       0,
+       4,
+       4
+      ],
+      "verdict": "Reject"
+     },
+     {
+      "name": "Fix rep payback",
+      "scores": [
+       4,
+       4,
+       2,
+       2
+      ],
+      "recommended": true,
+      "verdict": "Recommend"
+     }
+    ],
+    "verdict": true
+   }
+  },
+  {
+   "archetype": "roadmap",
+   "tracker": "Plan",
+   "title": "A 12-week plan delivers the three fixes and reaches 80% weekly active reps by week 12",
+   "content": {
+    "periods": [
+     "Wk 1-3",
+     "Wk 4-6",
+     "Wk 7-9",
+     "Wk 10-12"
+    ],
+    "rows": [
+     {
+      "workstream": "Auto-logging",
+      "bars": [
+       {
+        "start": 0,
+        "end": 1.6,
+        "label": "Build"
+       }
+      ],
+      "milestones": [
+       {
+        "at": 1.6,
+        "label": "Live"
+       }
+      ]
+     },
+     {
+      "workstream": "Mobile quotes",
+      "bars": [
+       {
+        "start": 0.3,
+        "end": 2.6,
+        "label": "Build and pilot"
+       }
+      ],
+      "milestones": [
+       {
+        "at": 2.6,
+        "label": "Live"
+       }
+      ]
+     },
+     {
+      "workstream": "Pipeline reviews",
+      "bars": [
+       {
+        "start": 0,
+        "end": 1.0,
+        "label": "Retire Excel",
+        "color": "blue"
+       },
+       {
+        "start": 1.0,
+        "end": 4.0,
+        "label": "Run in CRM",
+        "color": "accent"
+       }
+      ]
+     },
+     {
+      "workstream": "Adoption tracking",
+      "bars": [
+       {
+        "start": 0,
+        "end": 4.0,
+        "label": "Weekly scorecard",
+        "color": "grey_mid"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "kpi_tiles",
+   "tracker": "Decision",
+   "sticker": "Illustrative",
+   "title": "We ask the committee to approve the three fixes, a EUR 180k budget and a review in week 12",
+   "content": {
+    "tiles": [
+     {
+      "label": "Adoption target",
+      "value": "80%",
+      "delta": "from 41% today",
+      "delta_dir": "up",
+      "good": true
+     },
+     {
+      "label": "Budget",
+      "value": "EUR 180k",
+      "note": "Integration work and pilot support"
+     },
+     {
+      "label": "Decision review",
+      "value": "Week 12",
+      "note": "Stop or scale based on scorecard"
+     }
+    ],
+    "commentary_title": "Decisions requested today",
+    "commentary": [
+     "Approve the three fixes as scoped",
+     "Release EUR 180k; EUR 60k only after the week-6 checkpoint",
+     "Name the CCO as owner of the weekly scorecard"
+    ]
+   },
+   "source": "Team estimate; budget from integration partner quote (placeholder)"
+  }
+ ]
+}
