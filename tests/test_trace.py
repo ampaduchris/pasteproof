@@ -78,6 +78,12 @@ def test_all_musts_tested_passes(tmp_path):
     assert "0 untested MUST" in r.stdout and " 0 errors" in r.stdout
 
 
+def test_tag_counts_are_exact(tmp_path):
+    r = run(tmp_path, SPEC_FIXED, ALL + ["REQ-001"])
+    assert "REQ-001  MUST     2 test(s)" in r.stdout
+    assert "REQ-060  MUST     1 test(s)" in r.stdout
+
+
 def test_untested_must_fails(tmp_path):
     r = run(tmp_path, SPEC_FIXED, ALL[:-1])
     assert r.returncode == 1
