@@ -1,0 +1,962 @@
+{
+ "deck": {
+  "title": "v2 showcase: MBB chart grammar, tech diagrams, live mode",
+  "author": "Chris Ampadu",
+  "density": "pre-read",
+  "lang": "en-GB",
+  "shapes": "square",
+  "known_acronyms": [
+   "AI",
+   "IDE",
+   "API",
+   "SDK",
+   "CI",
+   "CD",
+   "SSO",
+   "EU",
+   "US",
+   "SaaS",
+   "ARR"
+  ]
+ },
+ "slides": [
+  {
+   "archetype": "title",
+   "dark": true,
+   "content": {
+    "title": "AI coding assistants: where value will concentrate by 2030",
+    "subtitle": "Market perspective | Illustrative showcase",
+    "author": "Strategy team",
+    "date": "October 2026"
+   }
+  },
+  {
+   "archetype": "chart_takeaway",
+   "tracker": "Market",
+   "sticker": "Illustrative",
+   "title": "Spend on AI coding assistants grows 45% a year, and enterprise contracts take most of the 2026 step-up",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "chart_title": "Global spend on AI coding assistants",
+    "unit": "USD bn",
+    "chart": {
+     "kind": "column",
+     "categories": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026E"
+     ],
+     "number_format": "0.0",
+     "series": [
+      {
+       "name": "Spend",
+       "values": [
+        1.1,
+        1.9,
+        2.6,
+        3.3,
+        4.8
+       ]
+      }
+     ],
+     "focus": [
+      "2026E"
+     ],
+     "annotations": [
+      {
+       "type": "cagr",
+       "from": "2022",
+       "to": "2026E",
+       "decimals": 0
+      },
+      {
+       "type": "band",
+       "from": "2026E",
+       "to": "2026E",
+       "label": "Forecast"
+      }
+     ]
+    },
+    "takeaways": [
+     "Compound annual growth rate (CAGR) of **45%** from a small base",
+     "2026E step-up of USD 1.5bn is mostly enterprise seat expansion",
+     "Consumer and hobbyist spend has plateaued since 2024"
+    ]
+   }
+  },
+  {
+   "archetype": "chart_takeaway",
+   "tracker": "Market",
+   "sticker": "Illustrative",
+   "title": "Weekly active developers doubled at the leader while the next two players stalled after mid-2025",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "chart_title": "Weekly active developers",
+    "unit": "m",
+    "chart": {
+     "kind": "line",
+     "categories": [
+      "Q1 25",
+      "Q2 25",
+      "Q3 25",
+      "Q4 25",
+      "Q1 26",
+      "Q2 26"
+     ],
+     "number_format": "0.0",
+     "series": [
+      {
+       "name": "Leader",
+       "values": [
+        4.1,
+        4.9,
+        5.8,
+        6.6,
+        7.4,
+        8.3
+       ]
+      },
+      {
+       "name": "Challenger A",
+       "values": [
+        3.2,
+        3.6,
+        3.8,
+        3.9,
+        3.9,
+        4.0
+       ]
+      },
+      {
+       "name": "Challenger B",
+       "values": [
+        1.5,
+        2.1,
+        2.4,
+        2.5,
+        2.4,
+        2.5
+       ]
+      }
+     ],
+     "focus": [
+      "Leader"
+     ],
+     "end_labels": true,
+     "labels": false,
+     "annotations": [
+      {
+       "type": "ref_line",
+       "value": 5.0,
+       "label": "Scale threshold 5.0m"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "archetype": "slope",
+   "tracker": "Buyer priorities",
+   "sticker": "Illustrative",
+   "title": "Security and governance overtook raw code quality as the top buying criterion within a year",
+   "source": "Illustrative survey, n = 400 engineering leaders",
+   "content": {
+    "chart_title": "Share of buyers ranking criterion top three",
+    "unit": "%",
+    "left_label": "2025",
+    "right_label": "2026",
+    "number_format": "0%",
+    "items": [
+     {
+      "label": "Security and governance",
+      "start": 0.38,
+      "end": 0.71,
+      "focus": true
+     },
+     {
+      "label": "Code quality",
+      "start": 0.66,
+      "end": 0.58
+     },
+     {
+      "label": "Price per seat",
+      "start": 0.52,
+      "end": 0.44
+     },
+     {
+      "label": "IDE coverage",
+      "start": 0.41,
+      "end": 0.36
+     },
+     {
+      "label": "Agent autonomy",
+      "start": 0.18,
+      "end": 0.33
+     }
+    ],
+    "takeaways": [
+     "Governance nearly doubled in importance",
+     "Price matters less once productivity gains are measured"
+    ]
+   }
+  },
+  {
+   "archetype": "dot_plot",
+   "tracker": "Productivity",
+   "sticker": "Illustrative",
+   "title": "Teams with agent workflows cut cycle time in every task type, most in test writing and migrations",
+   "source": "Illustrative benchmark across 60 teams",
+   "content": {
+    "chart_title": "Median cycle time per task",
+    "unit": "hours",
+    "start_label": "Before agents",
+    "end_label": "With agents",
+    "number_format": "0.0",
+    "sort": "none",
+    "items": [
+     {
+      "label": "Test writing",
+      "start": 6.5,
+      "end": 2.1,
+      "focus": true
+     },
+     {
+      "label": "Framework migration",
+      "start": 14.0,
+      "end": 6.2,
+      "focus": true
+     },
+     {
+      "label": "Bug fix",
+      "start": 5.2,
+      "end": 3.4
+     },
+     {
+      "label": "New feature",
+      "start": 11.8,
+      "end": 8.9
+     },
+     {
+      "label": "Code review",
+      "start": 3.1,
+      "end": 2.5
+     },
+     {
+      "label": "Documentation",
+      "start": 2.4,
+      "end": 1.2
+     }
+    ],
+    "takeaways": [
+     "Repetitive, well-specified tasks gain most",
+     "Review time barely moves: the new bottleneck"
+    ]
+   }
+  },
+  {
+   "archetype": "marimekko",
+   "tracker": "Market structure",
+   "sticker": "Illustrative",
+   "title": "Enterprise is two-thirds of the market and the leader's share there is twice its share among small businesses",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "chart_title": "Market by customer segment and vendor share",
+    "unit": "USD bn, 2026E",
+    "size_format": "0.0",
+    "focus": "Leader",
+    "columns": [
+     {
+      "label": "Enterprise",
+      "size": 3.2,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 46
+       },
+       {
+        "label": "Challenger A",
+        "value": 24
+       },
+       {
+        "label": "Challenger B",
+        "value": 12
+       },
+       {
+        "label": "Others",
+        "value": 18
+       }
+      ]
+     },
+     {
+      "label": "Mid-market",
+      "size": 1.0,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 31
+       },
+       {
+        "label": "Challenger A",
+        "value": 27
+       },
+       {
+        "label": "Challenger B",
+        "value": 17
+       },
+       {
+        "label": "Others",
+        "value": 25
+       }
+      ]
+     },
+     {
+      "label": "Small business",
+      "size": 0.6,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 23
+       },
+       {
+        "label": "Challenger A",
+        "value": 21
+       },
+       {
+        "label": "Challenger B",
+        "value": 22
+       },
+       {
+        "label": "Others",
+        "value": 34
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "bubble",
+   "tracker": "Portfolio",
+   "sticker": "Illustrative",
+   "title": "Two adjacent use cases combine above-market growth with attractive margins and are worth entering first",
+   "source": "Illustrative data; bubble size = 2026E revenue pool",
+   "content": {
+    "chart_title": "Use cases by growth and gross margin",
+    "x_title": "Revenue growth 2026-30, % a year",
+    "y_title": "Gross margin, %",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 40,
+    "y_max": 90,
+    "points": [
+     {
+      "label": "Code review agents",
+      "x": 48,
+      "y": 78,
+      "size": 0.9,
+      "focus": true
+     },
+     {
+      "label": "Test generation",
+      "x": 41,
+      "y": 69,
+      "size": 0.7,
+      "focus": true
+     },
+     {
+      "label": "Autocomplete",
+      "x": 12,
+      "y": 62,
+      "size": 2.4
+     },
+     {
+      "label": "Chat in IDE",
+      "x": 22,
+      "y": 55,
+      "size": 1.6
+     },
+     {
+      "label": "Migration services",
+      "x": 35,
+      "y": 48,
+      "size": 0.8
+     },
+     {
+      "label": "Docs generation",
+      "x": 18,
+      "y": 81,
+      "size": 0.4
+     }
+    ],
+    "quadrants": {
+     "x": 30,
+     "y": 65,
+     "labels": [
+      {
+       "text": "Niche",
+       "highlight": false
+      },
+      {
+       "text": "Enter first",
+       "highlight": true
+      },
+      "Avoid",
+      "Volume play"
+     ]
+    },
+    "takeaways": [
+     "Review and test agents sit alone in the top-right",
+     "Autocomplete is large but commoditising"
+    ]
+   }
+  },
+  {
+   "archetype": "small_multiples",
+   "tracker": "Regions",
+   "sticker": "Illustrative",
+   "title": "Adoption is rising in every region, but the EU lags the US by roughly four quarters",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "kind": "line",
+    "categories": [
+     "Q3 25",
+     "Q4 25",
+     "Q1 26",
+     "Q2 26"
+    ],
+    "number_format": "0%",
+    "labels": true,
+    "panels": [
+     {
+      "title": "US",
+      "values": [
+       0.42,
+       0.48,
+       0.55,
+       0.61
+      ],
+      "focus": true
+     },
+     {
+      "title": "UK",
+      "values": [
+       0.35,
+       0.4,
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "title": "EU",
+      "values": [
+       0.22,
+       0.27,
+       0.33,
+       0.38
+      ]
+     },
+     {
+      "title": "India",
+      "values": [
+       0.3,
+       0.37,
+       0.45,
+       0.52
+      ]
+     },
+     {
+      "title": "Japan",
+      "values": [
+       0.15,
+       0.18,
+       0.22,
+       0.26
+      ]
+     },
+     {
+      "title": "Brazil",
+      "values": [
+       0.18,
+       0.22,
+       0.27,
+       0.31
+      ]
+     },
+     {
+      "title": "Canada",
+      "values": [
+       0.33,
+       0.38,
+       0.43,
+       0.47
+      ]
+     },
+     {
+      "title": "Australia",
+      "values": [
+       0.29,
+       0.33,
+       0.38,
+       0.42
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "s_curve",
+   "tracker": "Adoption",
+   "sticker": "Illustrative",
+   "title": "Agentic coding is leaving the early-adopter phase; the steepest part of the curve starts in 2027",
+   "source": "Illustrative diffusion model",
+   "content": {
+    "chart_title": "Share of professional developers using agents weekly",
+    "unit": "%",
+    "categories": [
+     "2023",
+     "2024",
+     "2025",
+     "2026",
+     "2027",
+     "2028",
+     "2029",
+     "2030"
+    ],
+    "values": [
+     0.02,
+     0.05,
+     0.11,
+     0.22,
+     0.4,
+     0.58,
+     0.7,
+     0.77
+    ],
+    "phases": [
+     {
+      "label": "Early adopters",
+      "from": "2023",
+      "to": "2025"
+     },
+     {
+      "label": "Early majority",
+      "from": "2026",
+      "to": "2027",
+      "current": true
+     },
+     {
+      "label": "Late majority",
+      "from": "2028",
+      "to": "2030"
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "flywheel",
+   "tracker": "Strategy",
+   "title": "The leader's advantage compounds through a usage-data flywheel that challengers cannot copy quickly",
+   "content": {
+    "center": "Usage-data flywheel",
+    "nodes": [
+     {
+      "title": "More developers",
+      "text": "Free tier and IDE reach",
+      "icon": "users"
+     },
+     {
+      "title": "More usage data",
+      "text": "Accepted and rejected edits",
+      "icon": "database"
+     },
+     {
+      "title": "Better models",
+      "text": "Tuned on real workflows",
+      "icon": "brain-circuit",
+      "highlight": true
+     },
+     {
+      "title": "Higher acceptance",
+      "text": "Fewer edits per suggestion",
+      "icon": "circle-check"
+     },
+     {
+      "title": "Enterprise wins",
+      "text": "Proof of productivity",
+      "icon": "building-2"
+     }
+    ],
+    "takeaways": [
+     "Each turn lowers the cost of the next customer",
+     "Challengers need a data source the leader lacks"
+    ]
+   }
+  },
+  {
+   "archetype": "stack",
+   "tracker": "Architecture",
+   "title": "Value migrates up the stack: the orchestration layer captures margin that the model layer competes away",
+   "content": {
+    "layers": [
+     {
+      "name": "Workflow apps",
+      "text": "Review, testing, migration",
+      "icon": "layout-dashboard",
+      "items": [
+       "Code review",
+       "Test generation",
+       "Migrations",
+       "Incident fixes"
+      ]
+     },
+     {
+      "name": "Orchestration",
+      "text": "Agents, context, policy",
+      "icon": "workflow",
+      "highlight": true,
+      "items": [
+       "Agent runtime",
+       "Context retrieval",
+       "Policy and audit",
+       "Evaluation"
+      ]
+     },
+     {
+      "name": "Models",
+      "text": "Frontier and open",
+      "icon": "cpu",
+      "items": [
+       "Frontier APIs",
+       "Open-weight models",
+       "Fine-tuned small models"
+      ]
+     },
+     {
+      "name": "Infrastructure",
+      "text": "Compute and data",
+      "icon": "server",
+      "items": [
+       "GPU (graphics processor) cloud",
+       "Vector stores",
+       "CI runners"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "market_map",
+   "tracker": "Landscape",
+   "title": "More than 30 vendors compete across six categories, but only three operate in more than two of them",
+   "note": "Vendor names are fictional placeholders",
+   "content": {
+    "categories": [
+     {
+      "name": "IDE assistants",
+      "players": [
+       "Northwind",
+       "Contoso Code",
+       "Fabrikam AI",
+       "Tailspin",
+       "Litware"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Review agents",
+      "players": [
+       "Northwind",
+       "Proseware",
+       "Adatum",
+       "Wingtip"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Test generation",
+      "players": [
+       "Contoso Code",
+       "Lucerne",
+       "Woodgrove",
+       "Fourth Coffee"
+      ]
+     },
+     {
+      "name": "Migration",
+      "players": [
+       "Alpine Ski",
+       "Margie",
+       "Trey Research"
+      ]
+     },
+     {
+      "name": "Orchestration",
+      "players": [
+       "Northwind",
+       "Relecloud",
+       "Coho",
+       "Humongous",
+       "Datum"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Evaluation",
+      "players": [
+       "Graphic Design Inst.",
+       "Blue Yonder",
+       "Fabrikam AI"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "funnel",
+   "tracker": "Go-to-market",
+   "sticker": "Illustrative",
+   "title": "Free-to-paid conversion is healthy; the leak is after the pilot, where 58% of teams never reach security review",
+   "source": "Illustrative pipeline data, H1 2026",
+   "content": {
+    "number_format": "#,##0",
+    "stages": [
+     {
+      "label": "Free sign-ups",
+      "value": 48000
+     },
+     {
+      "label": "Active teams",
+      "value": 9600
+     },
+     {
+      "label": "Paid pilots",
+      "value": 1150
+     },
+     {
+      "label": "Security review",
+      "value": 480,
+      "highlight": true,
+      "note": "42% of pilots reach review"
+     },
+     {
+      "label": "Enterprise contracts",
+      "value": 310
+     }
+    ],
+    "takeaways": [
+     "Fix security review first: largest drop in absolute value",
+     "Pre-approved SSO and audit logs shorten review"
+    ]
+   }
+  },
+  {
+   "archetype": "eras",
+   "tracker": "History",
+   "title": "Each era of developer tooling lasted half as long as the one before, compressing the window to lead",
+   "content": {
+    "start": 2000,
+    "end": 2030,
+    "ticks": [
+     2000,
+     2010,
+     2018,
+     2022,
+     2025,
+     2030
+    ],
+    "eras": [
+     {
+      "label": "IDE era",
+      "start": 2000,
+      "end": 2010,
+      "text": [
+       "Integrated editors",
+       "Static analysis"
+      ]
+     },
+     {
+      "label": "Cloud era",
+      "start": 2010,
+      "end": 2018,
+      "text": [
+       "Hosted repos",
+       "CI/CD (continuous integration and delivery)"
+      ]
+     },
+     {
+      "label": "Autocomplete",
+      "start": 2018,
+      "end": 2022,
+      "text": [
+       "LLM (large language model) in IDE"
+      ]
+     },
+     {
+      "label": "Chat",
+      "start": 2022,
+      "end": 2025,
+      "text": [
+       "Chat in IDE"
+      ]
+     },
+     {
+      "label": "Agents",
+      "start": 2025,
+      "end": 2030,
+      "highlight": true,
+      "text": [
+       "Multi-step tasks",
+       "Autonomous review"
+      ]
+     }
+    ],
+    "milestones": [
+     {
+      "at": 2008,
+      "date": "2008",
+      "label": "Hosted Git goes mainstream"
+     },
+     {
+      "at": 2021,
+      "date": "2021",
+      "label": "First LLM autocomplete"
+     },
+     {
+      "at": 2023,
+      "date": "2023",
+      "label": "IDE chat launches"
+     },
+     {
+      "at": 2025.5,
+      "date": "2025",
+      "label": "Agents in CI"
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "comparison",
+   "tracker": "Positioning",
+   "title": "Northwind is the only vendor that combines agent workflows with enterprise-grade governance today",
+   "note": "Vendor names are fictional placeholders",
+   "content": {
+    "options": [
+     "Northwind",
+     "Contoso Code",
+     "Fabrikam AI",
+     "Open source"
+    ],
+    "highlight": "Northwind",
+    "features": [
+     {
+      "name": "Agentic multi-file edits",
+      "values": [
+       "yes",
+       "partial",
+       "yes",
+       "partial"
+      ]
+     },
+     {
+      "name": "SSO and audit logs",
+      "values": [
+       "yes",
+       "yes",
+       "no",
+       "no"
+      ]
+     },
+     {
+      "name": "Self-hosted deployment",
+      "values": [
+       "yes",
+       "no",
+       "no",
+       "yes"
+      ]
+     },
+     {
+      "name": "Policy controls per repository",
+      "values": [
+       "yes",
+       "partial",
+       "no",
+       "no"
+      ]
+     },
+     {
+      "name": "Price per seat, USD per month",
+      "values": [
+       "39",
+       "29",
+       "25",
+       "0"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "product_frame",
+   "tracker": "Product",
+   "title": "The review dashboard shows managers where agent changes land and how often they are accepted",
+   "content": {
+    "frame": "browser",
+    "url": "app.northwind.example/review",
+    "image": "assets/sample-screenshot.png",
+    "callouts": [
+     {
+      "title": "Acceptance rate by team",
+      "text": "Weekly trend, drillable to repository"
+     },
+     {
+      "title": "Policy alerts",
+      "text": "Changes touching protected paths"
+     },
+     {
+      "title": "Time saved",
+      "text": "Estimated hours per sprint"
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "opener",
+   "dark": true,
+   "transition": "morph",
+   "content": {
+    "number": 3,
+    "title": "What it takes to win",
+    "subtitle": "Three moves for the next 18 months"
+   }
+  },
+  {
+   "archetype": "big_number",
+   "dark": true,
+   "transition": "morph",
+   "source": "Illustrative benchmark across 60 teams",
+   "content": {
+    "kicker": "Productivity",
+    "value": "3.1x",
+    "label": "faster test writing with agent workflows",
+    "context": "Median across 60 engineering teams, measured on comparable tickets."
+   }
+  },
+  {
+   "archetype": "quote",
+   "content": {
+    "text": "We stopped asking whether the agent writes good code. We now ask whether our review process can keep up with it.",
+    "who": "Vice President, Engineering",
+    "role": "Fintech, 900 engineers (illustrative)"
+   }
+  }
+ ]
+}
