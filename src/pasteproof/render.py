@@ -17,11 +17,22 @@ import sys
 import tempfile
 
 
+class MissingProgram(RuntimeError):
+    """A program that rendering needs is not installed. The command line turns this into exit code 3 (REQ-007)."""
+
+    def __init__(self, program: str, hint: str):
+        super().__init__(f"{program} not found. {hint}")
+        self.program = program
+
+
+SOFFICE_NAMES = ("soffice", "libreoffice")
+SOFFICE_FALLBACKS = ("/Applications/LibreOffice.app/Contents/MacOS/soffice",
+                     "C:/Program Files/LibreOffice/program/soffice.exe")
+
+
 def find_soffice() -> str | None:
-    for c in ("soffice", "libreoffice",
-              "/Applications/LibreOffice.app/Contents/MacOS/soffice",
-              "C:/Program Files/LibreOffice/program/soffice.exe"):
-        p = shutil.which(c) or (c if os.path.exists(c) else None)
+    for c in SOFFICE_NAMES + SOFFICE_FALLBACKS:
+        p = shutil.which(c) or (c if os.path.isabs(c) and os.path.exists(c) else None)
         if p:
             return p
     return None
@@ -30,9 +41,9 @@ def find_soffice() -> str | None:
 def render(pptx: str, out: str, dpi: int = 110, sheet: bool = False) -> list[str]:
     soffice = find_soffice()
     if not soffice:
-        sys.exit("LibreOffice not found. Install it (macOS: brew install --cask libreoffice) or skip visual QA.")
+        raise MissingProgram("LibreOffice", "Install it (macOS: brew install --cask libreoffice) or skip visual QA.")
     if not shutil.which("pdftoppm"):
-        sys.exit("pdftoppm not found. Install poppler (macOS: brew install poppler).")
+        raise MissingProgram("pdftoppm", "Install poppler (macOS: brew install poppler).")
     os.makedirs(out, exist_ok=True)
     base = os.path.splitext(os.path.basename(pptx))[0]
     profile = tempfile.mkdtemp(prefix="lo_profile_")

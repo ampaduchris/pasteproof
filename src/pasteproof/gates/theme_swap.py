@@ -44,13 +44,41 @@ def hostile_copy(src: str, dst: str):
             zout.writestr(it, data)
 
 
+PIXEL_STEP = 24        # a pixel differs when its luminance difference is more than this, out of 255 (REQ-071)
+CHANGED_SHARE = 0.002  # a slide is CHANGED when more than this share of its pixels differ (REQ-071)
+DPI = 60
+
+
 def diff(a: str, b: str) -> float:
+    """The share of pixels that differ between two pictures. Pictures of different sizes differ entirely."""
     from PIL import Image, ImageChops
     ia, ib = Image.open(a).convert("RGB"), Image.open(b).convert("RGB")
     if ia.size != ib.size:
         return 1.0
-    d = ImageChops.difference(ia, ib).convert("L").point(lambda v: 255 if v > 24 else 0)
+    d = ImageChops.difference(ia, ib).convert("L").point(lambda v: 255 if v > PIXEL_STEP else 0)
     return sum(1 for v in (d.get_flattened_data() if hasattr(d, "get_flattened_data") else d.getdata()) if v) / (ia.size[0] * ia.size[1])
+
+
+def is_changed(share: float) -> bool:
+    return share > CHANGED_SHARE
+
+
+def check(pptx: str, out: str) -> list[dict]:
+    """Render the file and its hostile copy at 60 dots per inch and compare slide by slide.
+
+    Returns one dict per slide: slide number, share of pixels that differ, status `CHANGED` or `same`.
+    """
+    os.makedirs(out, exist_ok=True)
+    base = os.path.splitext(os.path.basename(pptx))[0]
+    hostile = os.path.join(out, base + "_hostile.pptx")
+    hostile_copy(pptx, hostile)
+    orig = render(pptx, os.path.join(out, "orig"), dpi=DPI)
+    host = render(hostile, os.path.join(out, "hostile"), dpi=DPI)
+    results = []
+    for i, (p, q) in enumerate(zip(orig, host), 1):
+        share = diff(p, q)
+        results.append(dict(slide=i, share=share, status="CHANGED" if is_changed(share) else "same"))
+    return results
 
 
 def main():
@@ -58,20 +86,11 @@ def main():
     ap.add_argument("pptx")
     ap.add_argument("--out", default="theme_swap")
     a = ap.parse_args()
-    os.makedirs(a.out, exist_ok=True)
-    base = os.path.splitext(os.path.basename(a.pptx))[0]
-    hostile = os.path.join(a.out, base + "_hostile.pptx")
-    hostile_copy(a.pptx, hostile)
-    orig = [p for p in render(a.pptx, os.path.join(a.out, "orig"), dpi=60)]
-    host = [p for p in render(hostile, os.path.join(a.out, "hostile"), dpi=60)]
-    bad = 0
-    for i, (p, q) in enumerate(zip(orig, host), 1):
-        share = diff(p, q)
-        flag = "CHANGED" if share > 0.002 else "same"
-        if share > 0.002:
-            bad += 1
-        print(f"slide {i:>2}: {flag:7} ({share * 100:.2f}% of pixels differ)")
-    print(f"\n{len(orig) - bad} of {len(orig)} slides unaffected by a hostile destination theme")
+    results = check(a.pptx, a.out)
+    for r in results:
+        print(f"slide {r['slide']:>2}: {r['status']:7} ({r['share'] * 100:.2f}% of pixels differ)")
+    bad = sum(1 for r in results if r["status"] == "CHANGED")
+    print(f"\n{len(results) - bad} of {len(results)} slides unaffected by a hostile destination theme")
     sys.exit(1 if bad else 0)
 
 

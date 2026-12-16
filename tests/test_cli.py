@@ -146,12 +146,14 @@ def test_schema_command_prints_the_committed_schema():
     assert json.loads(r.output)["title"] == "pasteproof deck spec"
 
 
-# ---- exit codes (REQ-006): 0, 1, 2 and 4 here; code 3 arrives with the commands that render -------------------
+# ---- exit codes (REQ-006): 0, 1, 2 and 4 here; code 3 is in test_check_commands.py ---------------------------
 
+@pytest.mark.req("REQ-006")
 def test_exit_code_0_done(tmp_path):
     assert run("build", EXAMPLE, "-o", tmp_path / "o.pptx").exit_code == 0
 
 
+@pytest.mark.req("REQ-006")
 def test_exit_code_1_gate_error(tmp_path, monkeypatch):
     from pasteproof.gates import transfer
     real = transfer.check
@@ -165,6 +167,7 @@ def test_exit_code_1_gate_error(tmp_path, monkeypatch):
     assert run("build", EXAMPLE, "-o", tmp_path / "o.pptx").exit_code == 1
 
 
+@pytest.mark.req("REQ-006")
 def test_exit_code_1_on_a_warning_only_with_strict(tmp_path, monkeypatch):
     from pasteproof.gates import quality
     real = quality.check
@@ -179,6 +182,7 @@ def test_exit_code_1_on_a_warning_only_with_strict(tmp_path, monkeypatch):
     assert run("build", EXAMPLE, "-o", tmp_path / "o.pptx", "--strict").exit_code == 1
 
 
+@pytest.mark.req("REQ-006")
 def test_exit_code_2_invalid_spec_and_usage(tmp_path):
     p = tmp_path / "bad.json"
     p.write_text("{not json", encoding="utf-8")
@@ -188,6 +192,7 @@ def test_exit_code_2_invalid_spec_and_usage(tmp_path):
     assert run("no-such-command").exit_code == 2
 
 
+@pytest.mark.req("REQ-006")
 def test_exit_code_4_internal_error(tmp_path, monkeypatch):
     from pasteproof import build as builder
 
