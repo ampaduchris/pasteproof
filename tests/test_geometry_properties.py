@@ -1,10 +1,10 @@
 """Geometry properties G1 to G6 for every archetype (REQ-099), and what they found at the limits (N5).
 
 REQ-099 says: where a property cannot hold for an archetype at its limits, tighten the limit in the spec, not the
-property. Session 2.5 found 17 archetypes where one does not hold. The limits are not tightened here: the choice of
-new limits changes which decks the tool accepts, so it is the owner's call (GATE in the pull request, DEV-012).
-Until then each finding is pinned below. A pinned finding that stops failing fails the suite, so a fix cannot go
-unnoticed, and a property that fails anywhere else fails the suite too.
+property. Session 2.5 found 17 archetypes where one does not hold. Session 2.5b tightened the limits of 15 archetypes
+(GATE 2.5-B, DEV-013). Two findings that no count limit can change are still pinned below and logged. A pinned finding
+that stops failing fails the suite, so a fix cannot go unnoticed, and a property that fails anywhere else fails the
+suite too.
 
 G1 no top-level shape outside the canvas. G2 on framed slides every component other than the frame inside the content
 area. G3 no two unrelated top-level components overlap. G4 no two component edges 0.01 to 0.08 apart. G5 no text box
@@ -13,6 +13,8 @@ An empty group has no extent and is exempt from G1 to G4.
 """
 from __future__ import annotations
 
+import os
+
 import pytest
 from hypothesis import HealthCheck, assume, given, settings
 
@@ -20,28 +22,26 @@ import geometry_support as G
 import golden_support as gs
 
 ARCHETYPES = gs.archetypes()
+# 15 examples per archetype in the suite; set PASTEPROOF_GEOMETRY_EXAMPLES=150 to search harder before a release.
+EXAMPLES = int(os.environ.get("PASTEPROOF_GEOMETRY_EXAMPLES", "15"))
 
-# Measured at the smallest (`min`) and largest (`max`) list lengths the schema accepts, pre-read density, with the
-# example slide's own text: archetype -> {which: properties that fail}. Everything not listed passes all six.
+# What is left after session 2.5b tightened the limits (DEV-013). Measured at the smallest (`min`) and largest (`max`)
+# list lengths the schema accepts, pre-read density, with the example slide's own text: archetype -> {which:
+# properties that fail}. Everything not listed passes all six.
+# `exec_summary`: the number badge sits 0.01 inch above the content area for any list length; no limit can change it.
+# `custom`: the author places and sizes every box, so a text box can overflow whatever the count limits are.
 PINNED = {
-    "columns": {"max": {"G5"}},
     "custom": {"max": {"G5"}},
-    "eras": {"max": {"G5"}},
     "exec_summary": {"min": {"G2"}, "max": {"G2"}},
-    "funnel": {"max": {"G5"}},
-    "hundred_day_plan": {"max": {"G2", "G3"}},
-    "kpi_tiles": {"max": {"G5"}},
-    "marimekko": {"max": {"G5"}},
-    "pricing_ladder": {"max": {"G5"}},
-    "process": {"max": {"G5"}},
-    "product_frame": {"max": {"G1", "G2", "G3"}},
-    "raci": {"max": {"G2"}},
-    "roadmap": {"max": {"G2"}},
-    "segmentation": {"max": {"G1", "G2", "G3"}},
 }
-# Found only by the random search, in a mix of list lengths and text that the two extremes do not reach.
-RANDOM_ONLY = {"benchmark", "stack", "status_report"}
+# Found only by the random search (120 examples), not at the list extremes. `roadmap`: a bar of two periods with a
+# three-word label overflows its label box. The bar's length is the author's choice, as for `custom`, so no count
+# limit changes it.
+RANDOM_ONLY = {"roadmap"}
 FOUND = set(PINNED) | RANDOM_ONLY
+# `pricing_ladder` at live density: the tier header overflows its block at the live type size, at any list length. No
+# count limit changes that. The search for it runs at pre-read density; the live finding is pinned here (DEV-013).
+LIVE_PINNED = {"pricing_ladder": {"min": {"G5"}, "max": {"G5"}}}
 
 
 @pytest.mark.req("REQ-099")
@@ -57,14 +57,14 @@ def test_geometry_at_the_limits(archetype, which):
 
 
 def settings_for_search():
-    return settings(max_examples=15, deadline=None, derandomize=True, database=None,
+    return settings(max_examples=EXAMPLES, deadline=None, derandomize=True, database=None,
                     suppress_health_check=[HealthCheck.too_slow, HealthCheck.filter_too_much,
                                            HealthCheck.data_too_large])
 
 
-def make_search(archetype: str):
+def make_search(archetype: str, densities=("pre-read", "live")):
     @settings_for_search()
-    @given(G.specs(archetype))
+    @given(G.specs(archetype, densities))
     def search(spec):
         assume(spec is not None)
         failing = {k: v[:1] for k, v in G.run_properties(archetype, spec).items() if v}
@@ -76,7 +76,16 @@ def make_search(archetype: str):
 @pytest.mark.parametrize("archetype", [a for a in ARCHETYPES if a not in FOUND])
 def test_geometry_properties(archetype):
     """Random list lengths the schema accepts, random text no longer than the example's, both densities."""
-    make_search(archetype)()
+    make_search(archetype, ("pre-read",) if archetype in LIVE_PINNED else ("pre-read", "live"))()
+
+
+@pytest.mark.req("REQ-099")
+@pytest.mark.parametrize("which", ["min", "max"])
+@pytest.mark.parametrize("archetype", sorted(LIVE_PINNED))
+def test_live_density_findings_are_pinned(archetype, which):
+    spec = G.extreme(archetype, which, "live")
+    failing = {k for k, v in G.run_properties(archetype, spec).items() if v}
+    assert failing == LIVE_PINNED[archetype][which], (archetype, which, sorted(failing))
 
 
 @pytest.mark.req("REQ-099")

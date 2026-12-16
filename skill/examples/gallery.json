@@ -404,17 +404,6 @@
         "color": "sky"
        }
       ]
-     },
-     {
-      "workstream": "Tracking and reporting",
-      "bars": [
-       {
-        "start": 0.5,
-        "end": 4.9,
-        "label": "Weekly price-realisation dashboard",
-        "color": "grey_mid"
-       }
-      ]
      }
     ]
    }
@@ -639,13 +628,6 @@
       "delta": "0.6 h slower",
       "delta_dir": "up",
       "good": false
-     },
-     {
-      "label": "Gross margin",
-      "value": "37.6%",
-      "delta": "1.9 pts",
-      "delta_dir": "up",
-      "good": true
      }
     ],
     "commentary": [

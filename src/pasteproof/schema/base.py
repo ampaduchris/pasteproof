@@ -43,6 +43,22 @@ class _Number:
 
 
 Num = Annotated[Union[int, float], _Number]
+
+
+def _in_range(lo, hi):
+    """A number between `lo` and `hi`, both included. `Field(ge=, le=)` does nothing on `Num`, which is a plain
+    validator, so the bounds are checked here and written into the JSON Schema."""
+    def check(v):
+        if (lo is not None and v < lo) or (hi is not None and v > hi):
+            where = f"{lo} to {hi}" if None not in (lo, hi) else (f"at least {lo}" if hi is None else f"at most {hi}")
+            raise PydanticCustomError("range", "{value} is outside the range: must be {where}", {"value": v, "where": where})
+        return v
+    extra = {k: v for k, v in (("minimum", lo), ("maximum", hi)) if v is not None}
+    return Annotated[Num, AfterValidator(check), Field(json_schema_extra=extra)]
+
+
+Unit = _in_range(0, 1)
+NonNegative = _in_range(0, None)
 Bool = StrictBool
 HEX = re.compile(r"[0-9A-Fa-f]{6}")
 COLOUR_PATTERN = "^(" + "|".join(sorted(PALETTE)) + "|[0-9A-Fa-f]{6})$"
@@ -82,7 +98,7 @@ def _icon(v: str) -> str:
 
 
 Icon = Annotated[str, AfterValidator(_icon)]
-Takeaways = list[str]
+Takeaways = Annotated[list[str], Field(max_length=7)]
 
 
 def _kind_of(v: Any) -> str | None:

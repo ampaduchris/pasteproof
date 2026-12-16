@@ -154,10 +154,10 @@ def fill_text(spec: dict, free: tuple, seed: int, fill: float, title_chars: int)
 
 
 @st.composite
-def specs(draw, archetype: str):
+def specs(draw, archetype: str, densities=("pre-read", "live")):
     base, lists, free = plan(archetype)
     spec = copy.deepcopy(base)
-    spec["deck"]["density"] = draw(st.sampled_from(["pre-read", "live"]))
+    spec["deck"]["density"] = draw(st.sampled_from(list(densities)))
     for path, sizes in lists:
         options = [n for n in sizes if accepts(resized(spec, path, n))]
         if not options:
