@@ -64,3 +64,20 @@ def test_normalisation_is_minimal():
     assert {n for n in differing if not allowed.match(n)} == set()
     na, nb = gs.normalise(first), gs.normalise(second)
     assert na == nb
+
+
+@pytest.mark.req("REQ-093")
+def test_font_patch_guard_fails_loudly(monkeypatch):
+    """If the measurement seam moves, the goldens must stop, not drift (DEV-009)."""
+    monkeypatch.delattr(gs.fit, "_font")
+    _, _, spec = gs.sample("waterfall")
+    with pytest.raises(RuntimeError, match="DEV-009"):
+        gs.build_raw(spec)
+
+
+@pytest.mark.req("REQ-093")
+def test_font_patch_guard_detects_bypass(monkeypatch):
+    monkeypatch.setattr(gs.fit, "text_width_in", lambda text, size, bold=False, family="Arial": 1.0)
+    _, _, spec = gs.sample("waterfall")
+    with pytest.raises(RuntimeError, match="DEV-009"):
+        gs.build_raw(spec)

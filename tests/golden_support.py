@@ -63,9 +63,16 @@ def build_raw(spec: dict) -> bytes:
     path it takes when no font is found). Real-font fidelity is REQ-097, in the
     pinned render image. This changes the test's view of `fit`, not the code.
     """
+    if not hasattr(fit, "_font"):
+        raise RuntimeError("deckkit.fit._font is gone: the goldens' font-free patch (DEV-009) "
+                           "no longer applies. Move the patch to the new measurement seam; "
+                           "do not regenerate the goldens.")
     original = fit._font
     fit._font = lambda *args, **kwargs: (None, 1.0)
     try:
+        if fit.text_width_in("ab", 10) != 2 * 10 * 0.52 / 72.0:
+            raise RuntimeError("fit.text_width_in no longer uses the font-free estimate under the "
+                               "DEV-009 patch. Fix the patch; do not regenerate the goldens.")
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "deck.pptx"
             build_module.build(copy.deepcopy(spec), str(out))
