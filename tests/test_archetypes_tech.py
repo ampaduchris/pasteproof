@@ -88,6 +88,21 @@ def test_market_map_text_only():
     for tile, cat in zip(tiles, content["categories"]):
         pills = [s for s in tile.shapes if "_Player" in s.name]
         assert [A.text(p) for p in pills] == cat["players"], "players as text pills"
+        frame = A.box([s for s in tile.shapes if s.name.endswith("_Tile")][0])
+        for pill in pills:
+            x, y, w, h = A.box(pill)
+            assert frame[0] - 0.01 <= x and x + w <= frame[0] + frame[2] + 0.01, f"{A.text(pill)} inside its tile"
+            assert frame[1] - 0.01 <= y and y + h <= frame[1] + frame[3] + 0.01
+        boxes = [A.box(p) for p in pills]
+        for i, a in enumerate(boxes):
+            for b in boxes[i + 1:]:
+                assert not (a[0] < b[0] + b[2] - 0.01 and b[0] < a[0] + a[2] - 0.01 and
+                            a[1] < b[1] + b[3] - 0.01 and b[1] < a[1] + a[3] - 0.01), "pills do not overlap"
+    boxes = [A.box(t) for t in tiles]
+    for i, a in enumerate(boxes):
+        for b in boxes[i + 1:]:
+            assert not (a[0] < b[0] + b[2] - 0.01 and b[0] < a[0] + a[2] - 0.01 and
+                        a[1] < b[1] + b[3] - 0.01 and b[1] < a[1] + a[3] - 0.01), "tiles do not overlap"
     for n in (13,):
         spec = ss.one("market_map")
         ss.content(spec)["categories"] = resized(ss.content(spec)["categories"], n)

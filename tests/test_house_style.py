@@ -319,6 +319,11 @@ def test_morph_transition_written():
     assert re.search(rb"<p159:morph|<p14:morph|morph", morph), "the Morph transition is on the slide"
     root = etree.fromstring(morph)
     assert [e for e in root.iter() if isinstance(e.tag, str) and e.tag.endswith("}morph")], "a morph element"
+    # the schema puts the transition after the colour-map override and before the timing, so PowerPoint opens it
+    children = [c.tag.split("}")[1] for c in root if isinstance(c.tag, str)]
+    holder = [c for c in root if isinstance(c.tag, str) and any(e.tag.endswith("}morph") for e in c.iter())][0]
+    assert children.index("clrMapOvr") < root.index(holder), children
+    assert children[0] == "cSld"
     # only the slide that asks for it
     spec = [A.spec_for("columns"), A.spec_for("columns")]
     spec[1]["slides"][0]["transition"] = "morph"
