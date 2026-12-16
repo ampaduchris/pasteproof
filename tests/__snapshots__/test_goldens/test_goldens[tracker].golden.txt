@@ -5470,9 +5470,9 @@ parts: 38
         <p:grpSpPr>
           <a:xfrm>
             <a:off x="502920" y="4636008"/>
-            <a:ext cx="4015231" cy="182880"/>
+            <a:ext cx="4208272" cy="182880"/>
             <a:chOff x="502920" y="4636008"/>
-            <a:chExt cx="4015231" cy="182880"/>
+            <a:chExt cx="4208272" cy="182880"/>
           </a:xfrm>
         </p:grpSpPr>
         <p:grpSp>
@@ -5565,7 +5565,7 @@ parts: 38
           <p:spPr>
             <a:xfrm>
               <a:off x="704088" y="4636008"/>
-              <a:ext cx="414528" cy="182880"/>
+              <a:ext cx="373888" cy="182880"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -5624,9 +5624,9 @@ parts: 38
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="1319784" y="4645152"/>
+              <a:off x="1279144" y="4645152"/>
               <a:ext cx="146304" cy="146304"/>
-              <a:chOff x="1319784" y="4645152"/>
+              <a:chOff x="1279144" y="4645152"/>
               <a:chExt cx="146304" cy="146304"/>
             </a:xfrm>
           </p:grpSpPr>
@@ -5638,7 +5638,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="1319784" y="4645152"/>
+                <a:off x="1279144" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -5704,7 +5704,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="1319784" y="4645152"/>
+                <a:off x="1279144" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="pie">
@@ -5770,8 +5770,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="1520952" y="4636008"/>
-              <a:ext cx="519937" cy="182880"/>
+              <a:off x="1480312" y="4636008"/>
+              <a:ext cx="572008" cy="182880"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -5830,9 +5830,9 @@ parts: 38
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="2242058" y="4645152"/>
+              <a:off x="2253488" y="4645152"/>
               <a:ext cx="146304" cy="146304"/>
-              <a:chOff x="2242058" y="4645152"/>
+              <a:chOff x="2253488" y="4645152"/>
               <a:chExt cx="146304" cy="146304"/>
             </a:xfrm>
           </p:grpSpPr>
@@ -5844,7 +5844,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="2242058" y="4645152"/>
+                <a:off x="2253488" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -5910,7 +5910,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="2242058" y="4645152"/>
+                <a:off x="2253488" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="pie">
@@ -5976,8 +5976,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="2443226" y="4636008"/>
-              <a:ext cx="470408" cy="182880"/>
+              <a:off x="2454656" y="4636008"/>
+              <a:ext cx="572008" cy="182880"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -6036,9 +6036,9 @@ parts: 38
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="3114802" y="4645152"/>
+              <a:off x="3227832" y="4645152"/>
               <a:ext cx="146304" cy="146304"/>
-              <a:chOff x="3114802" y="4645152"/>
+              <a:chOff x="3227832" y="4645152"/>
               <a:chExt cx="146304" cy="146304"/>
             </a:xfrm>
           </p:grpSpPr>
@@ -6050,7 +6050,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="3114802" y="4645152"/>
+                <a:off x="3227832" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -6116,7 +6116,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="3114802" y="4645152"/>
+                <a:off x="3227832" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="pie">
@@ -6182,8 +6182,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="3315970" y="4636008"/>
-              <a:ext cx="485648" cy="182880"/>
+              <a:off x="3429000" y="4636008"/>
+              <a:ext cx="505968" cy="182880"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -6242,9 +6242,9 @@ parts: 38
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="4002785" y="4645152"/>
+              <a:off x="4136136" y="4645152"/>
               <a:ext cx="146304" cy="146304"/>
-              <a:chOff x="4002785" y="4645152"/>
+              <a:chOff x="4136136" y="4645152"/>
               <a:chExt cx="146304" cy="146304"/>
             </a:xfrm>
           </p:grpSpPr>
@@ -6256,7 +6256,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="4002785" y="4645152"/>
+                <a:off x="4136136" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -6322,7 +6322,7 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="4002785" y="4645152"/>
+                <a:off x="4136136" y="4645152"/>
                 <a:ext cx="146304" cy="146304"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -6389,8 +6389,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="4203953" y="4636008"/>
-              <a:ext cx="314198" cy="182880"/>
+              <a:off x="4337304" y="4636008"/>
+              <a:ext cx="373888" cy="182880"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>

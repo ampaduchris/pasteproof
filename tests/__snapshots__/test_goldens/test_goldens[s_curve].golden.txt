@@ -414,8 +414,8 @@ xl/worksheets/sheet1.xml sha256=d6a9f8058a8ed5f4ac3a380c2e1598e02ac9a2cafb12bd98
         </p:nvSpPr>
         <p:spPr>
           <a:xfrm>
-            <a:off x="10954969" y="265176"/>
-            <a:ext cx="733806" cy="246888"/>
+            <a:off x="10756087" y="265176"/>
+            <a:ext cx="932688" cy="246888"/>
           </a:xfrm>
           <a:prstGeom prst="rect">
             <a:avLst/>

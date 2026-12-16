@@ -1105,8 +1105,8 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="4689046" y="1965960"/>
-                <a:ext cx="471678" cy="182880"/>
+                <a:off x="4661995" y="1965960"/>
+                <a:ext cx="525780" cy="182880"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>
@@ -1458,8 +1458,8 @@ parts: 38
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="7161955" y="2788920"/>
-                <a:ext cx="509778" cy="182880"/>
+                <a:off x="7124236" y="2788920"/>
+                <a:ext cx="585216" cy="182880"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>

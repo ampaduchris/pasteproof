@@ -982,9 +982,9 @@ parts: 38
           <p:grpSpPr>
             <a:xfrm>
               <a:off x="2369448" y="2157252"/>
-              <a:ext cx="4995011" cy="2411821"/>
+              <a:ext cx="5129631" cy="2411821"/>
               <a:chOff x="2369448" y="2157252"/>
-              <a:chExt cx="4995011" cy="2411821"/>
+              <a:chExt cx="5129631" cy="2411821"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -1062,7 +1062,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="6310951" y="2157252"/>
-                <a:ext cx="687070" cy="219456"/>
+                <a:ext cx="731520" cy="219456"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>
@@ -1188,7 +1188,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="5914119" y="2969239"/>
-                <a:ext cx="1450340" cy="219456"/>
+                <a:ext cx="1584960" cy="219456"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>
@@ -1314,7 +1314,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="3268577" y="2319649"/>
-                <a:ext cx="925830" cy="219456"/>
+                <a:ext cx="1148080" cy="219456"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>
@@ -1440,7 +1440,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="2607192" y="3862425"/>
-                <a:ext cx="1027430" cy="219456"/>
+                <a:ext cx="1082040" cy="219456"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>
@@ -1566,7 +1566,7 @@ parts: 38
             <p:spPr>
               <a:xfrm>
                 <a:off x="5517288" y="4349617"/>
-                <a:ext cx="1267460" cy="219456"/>
+                <a:ext cx="1412240" cy="219456"/>
               </a:xfrm>
               <a:prstGeom prst="rect">
                 <a:avLst/>

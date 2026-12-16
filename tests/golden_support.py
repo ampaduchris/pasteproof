@@ -25,6 +25,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import build as build_module  # noqa: E402
+from deckkit import fit  # noqa: E402
 from deckkit.archetypes import REGISTRY  # noqa: E402
 
 # The first example spec that holds the archetype supplies its sample slide.
@@ -54,11 +55,23 @@ def sample(archetype: str) -> tuple[str, int, dict]:
 
 
 def build_raw(spec: dict) -> bytes:
-    """Build a kit with the imported code and return its bytes, unaltered."""
-    with tempfile.TemporaryDirectory() as tmp:
-        out = Path(tmp) / "deck.pptx"
-        build_module.build(copy.deepcopy(spec), str(out))
-        return out.read_bytes()
+    """Build a kit with the imported code and return its bytes, unaltered.
+
+    The imported code measures text with whichever Arial or Georgia file the
+    machine has, so widths differ between a laptop and a CI runner. For the
+    build only, the tests make `fit` use its own font-free estimate (the code
+    path it takes when no font is found). Real-font fidelity is REQ-097, in the
+    pinned render image. This changes the test's view of `fit`, not the code.
+    """
+    original = fit._font
+    fit._font = lambda *args, **kwargs: (None, 1.0)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "deck.pptx"
+            build_module.build(copy.deepcopy(spec), str(out))
+            return out.read_bytes()
+    finally:
+        fit._font = original
 
 
 def _slide_number(name: str) -> str:

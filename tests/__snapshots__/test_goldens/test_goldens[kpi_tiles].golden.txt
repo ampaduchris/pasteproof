@@ -159,8 +159,8 @@ parts: 38
         </p:nvSpPr>
         <p:spPr>
           <a:xfrm>
-            <a:off x="10897819" y="265176"/>
-            <a:ext cx="790956" cy="246888"/>
+            <a:off x="10815523" y="265176"/>
+            <a:ext cx="873252" cy="246888"/>
           </a:xfrm>
           <a:prstGeom prst="rect">
             <a:avLst/>

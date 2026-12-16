@@ -3613,9 +3613,9 @@ parts: 38
         <p:grpSpPr>
           <a:xfrm>
             <a:off x="502920" y="4901184"/>
-            <a:ext cx="2351278" cy="201168"/>
+            <a:ext cx="2471928" cy="201168"/>
             <a:chOff x="502920" y="4901184"/>
-            <a:chExt cx="2351278" cy="201168"/>
+            <a:chExt cx="2471928" cy="201168"/>
           </a:xfrm>
         </p:grpSpPr>
         <p:sp>
@@ -3708,7 +3708,7 @@ parts: 38
           <p:spPr>
             <a:xfrm>
               <a:off x="722376" y="4901184"/>
-              <a:ext cx="295910" cy="201168"/>
+              <a:ext cx="355600" cy="201168"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -3767,7 +3767,7 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="1292606" y="4919472"/>
+              <a:off x="1352296" y="4919472"/>
               <a:ext cx="164592" cy="164592"/>
             </a:xfrm>
             <a:custGeom>
@@ -3845,8 +3845,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="1512062" y="4901184"/>
-              <a:ext cx="452120" cy="201168"/>
+              <a:off x="1571752" y="4901184"/>
+              <a:ext cx="553720" cy="201168"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
@@ -3905,7 +3905,7 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="2238502" y="4919472"/>
+              <a:off x="2399792" y="4919472"/>
               <a:ext cx="164592" cy="164592"/>
             </a:xfrm>
             <a:custGeom>
@@ -3991,8 +3991,8 @@ parts: 38
           </p:nvSpPr>
           <p:spPr>
             <a:xfrm>
-              <a:off x="2457958" y="4901184"/>
-              <a:ext cx="396240" cy="201168"/>
+              <a:off x="2619248" y="4901184"/>
+              <a:ext cx="355600" cy="201168"/>
             </a:xfrm>
             <a:prstGeom prst="rect">
               <a:avLst/>
