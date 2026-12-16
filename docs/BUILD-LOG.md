@@ -9,7 +9,7 @@ Append-only. Read first, written last. One row per session.
 | 2026-12-16 | 2.3 | Sonnet 5.5 | medium (app session record) | 4 (from the timer hook start 14:45:17Z) | V1-V5 PASS, V6 listed | 3 | https://github.com/ampaduchris/pasteproof/pull/4 |
 | 2026-12-16 | 2.4 | Sonnet 5.5 | high (app session record) | 22 (from the timer hook start 15:10:55Z) | V1-V6 PASS | 10 | https://github.com/ampaduchris/pasteproof/pull/5 |
 | 2026-12-16 | 2.5 | Sonnet 5.5 | high (app session record) | 40 (from the timer hook start 15:56:23Z) | V1-V6 PASS | 9 | https://github.com/ampaduchris/pasteproof/pull/6 |
-| 2026-12-16 | 2.5b | Sonnet 5.5 | high (app session record) | 55 (from the timer hook start 16:39:41Z) | V1-V6 PASS | 14 | https://github.com/ampaduchris/pasteproof/pull/7 |
+| 2026-12-16 | 2.5b | Sonnet 5.5 | high (app session record) | 55 (from the timer hook start 16:39:41Z) | V1-V6 PASS | 13 | https://github.com/ampaduchris/pasteproof/pull/7 |
 
 CI Python versions chosen in session 2.1: 3.11, 3.12, 3.13. Python 3.14 not included; wheel availability for every dependency not checked. Runner: ubuntu-24.04.
 
