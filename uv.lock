@@ -544,6 +544,7 @@ source = { editable = "." }
 dependencies = [
     { name = "pydantic" },
     { name = "python-pptx" },
+    { name = "pyyaml" },
     { name = "typer" },
 ]
 
@@ -559,6 +560,7 @@ dev = [
 requires-dist = [
     { name = "pydantic", specifier = ">=2" },
     { name = "python-pptx", specifier = ">=1.0" },
+    { name = "pyyaml", specifier = ">=6.0.5" },
     { name = "typer", specifier = ">=0.12" },
 ]
 

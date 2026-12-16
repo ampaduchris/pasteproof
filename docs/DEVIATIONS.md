@@ -13,3 +13,55 @@ Every departure from `docs/spec.md`, numbered, with the reason. Any hand edit to
 | DEV-007 | `value_bridge` rejects an end value that disagrees with the start plus the levers (REQ-114). The imported code accepts any end value. | New behaviour: a bridge that does not add up is a wrong chart. Other limits that the code does not enforce today are listed by the schema session (spec section 14.2 N2). | 2.2 |
 | DEV-008 | A golden holds the slide, its relations, its chart parts and its notes in full, and every other part (theme, master, layouts, presentation, file properties, embedded workbooks) as a hash. REQ-093 calls the golden a normalised copy of the slide. | A full copy of the shared parts would repeat about 94 KB (measured on the title archetype, before pretty-printing) in each of 44 files and hide the slide's own changes in the diff. A change to a shared part still fails every golden. | 2.3 |
 | DEV-009 | The goldens are built with the imported code's font-free width estimate, not with real Arial or Georgia metrics. REQ-093 says goldens come from the imported code unchanged. | The first push failed CI on 20 goldens: the code measures text with whichever font file the machine has, so widths differ by a few thousandths of an inch between a Mac and a Linux runner. The test support swaps `fit._font` for the code's own no-font path while building. No file under `skill/` changed. Real-font layout is covered by REQ-097 in the pinned render image (session 2.6). A guard makes the goldens fail with a message if `fit._font` is renamed or bypassed, so a refactor cannot silently undo the patch. | 2.3 |
+| DEV-010 | The imported code left `skill/scripts/` and now lives in the package: `src/pasteproof/deckkit/`, `build.py`, `render.py` and `gates/` (the three gates). `skill/` keeps `SKILL.md`, `references/`, `examples/` and `scripts/setup_fonts.py`. The skill's own commands (`python scripts/build.py`) no longer work, so the skill cannot run from its folder until session 2.8. `fit.py` still looks for `Gelasio-Variable.ttf` two folders above `deckkit/`, which is now `src/assets/fonts/`; the file is absent either way (DEV-001). | REQ-001 and the session line ask for one package. The skill folder must run from an unpacked zip with no network (REQ-008); session 2.8 builds that zip from the package. Keeping a second copy of the code in `skill/scripts/` would let the two drift. `git mv` kept the history. | 2.4 |
+| DEV-011 | The schema is stricter than the imported code, and in a few places wider than the spec. Detail below the table. | Section 14.2 N2 asks session 2.4 to list every limit that the code did not enforce and that the schema now does. N3: the three examples were validated first and all pass. | 2.4 |
+
+### DEV-011 detail
+
+**Applies to every spec.** The code ignored unknown keys; the schema rejects them at deck, slide, content and nested level (REQ-012). `deck.title` and `deck.author` are required. A framed slide needs `tracker` and `title`; a frame-free slide (`title`, `divider`, `big_number`, `quote`, `opener`) rejects `tracker`, `title`, `sticker` and `note`, which the code dropped without a message. A colour is a palette key or six hexadecimal digits: the code also took a leading `#`, the schema does not. `deck.palette` takes only the keys of section 6.3. A chart spec takes only the keys of section 5.3: the code also read `font_size`, `focus_color`, `series_name`, `major_unit`, `pad_l`, `pad_r`, `cat_axis_line`, `label_format`, `end_values` and `axis_min`; none is in the spec. A chart annotation names categories that exist, and `cagr`, `delta` and `callout` are drawn on column and line charts only (REQ-023). Numbers must be numbers: a boolean is not accepted for one.
+
+**Wider than the spec, because the code and the imported examples use them.** `deck.font`, `deck.title_font`, `deck.background` and `deck.page_numbers` are read by the code and are not in the section 5.1 outline. `no_page_number` and `ghost_evidence` are slide keys the code reads. Annotations take `color`, `label_color`, `series` and `fill`. `risk_register.impact` accepts `High`, `Medium` and `Low` as well as `H`, `M` and `L`, as the imported example does; the code reads the first letter. `cagr.periods` is optional; the code defaults it to the number of categories spanned.
+
+**Rules the code did not enforce (the broken spec built without error before).** Counts are inclusive.
+
+| Archetype | Now rejected |
+| --- | --- |
+| `exec_summary` | items outside 3 to 5; both or neither of `items` and `scr`; an item with both `text` and `points` or neither |
+| `chart_takeaway` | takeaways outside 2 to 4 |
+| `waterfall` | steps outside 4 to 10; a running total below the axis minimum (the code stopped only below zero) |
+| `two_by_two` | quadrants other than 4; more than 10 items; `x` or `y` outside 0 to 1 |
+| `issue_tree` | branches outside 2 to 4; more than 9 leaves |
+| `roadmap` | more than 7 rows; a bar with start not below end, or outside the periods; a milestone or `today` outside the periods |
+| `tracker` | more than 7 criteria or 8 rows; a level outside 0 to 4 |
+| `process` | steps outside 3 to 6 |
+| `options` | options outside 2 to 5; scores that mix numbers and text; a level outside 0 to 4 |
+| `before_after` | more than 6 points on a side |
+| `kpi_tiles` | tiles outside 2 to 5 |
+| `org_chart` | more than 5 units; more than 4 sub-units |
+| `columns` | columns outside 2 to 4 |
+| `value_bridge` | an `end.value` that differs from start plus levers by more than 0.05 (DEV-007) |
+| `tsa_map`, `risk_register`, `status_report` | more than 8, 7 and 6 rows; a status other than `R`, `A` or `G` |
+| `pricing_ladder` | tiers outside 2 to 5 |
+| `segmentation` | a heat outside 1 to 5 |
+| `market_sizing` | levels other than 3 |
+| `benchmark` | more than 12 items; a `highlight` that is not an item label |
+| `maturity_heatmap` | more than 8 capabilities or 6 dimensions; a score outside 1 to 5 |
+| `raci` | an activity without exactly one `A` |
+| `interview_synthesis` | themes outside 2 to 6; quotes outside 1 to 3 |
+| `custom` | repeated component names; a component outside the canvas; a harvey level outside 0 to 4 |
+| `slope` | items outside 3 to 8 |
+| `dot_plot` | more than 10 items; a value outside `x_min` to `x_max` |
+| `marimekko` | columns outside 2 to 6; more than 6 segments; a `focus` that is not a segment |
+| `bubble` | more than 15 points; a bubble point without `size` |
+| `small_multiples` | panels outside 4 to 12 |
+| `s_curve` | overlapping phases; more than one `current` |
+| `flywheel` | nodes outside 3 to 6 |
+| `stack` | layers outside 2 to 6; more than 6 items |
+| `market_map` | more than 12 categories; a `highlight` that is not a player |
+| `funnel` | stages outside 3 to 7 |
+| `eras` | more than 6 eras or milestones; an era or milestone outside the axis |
+| `comparison` | more than 5 options or 8 features; a `highlight` that is not an option |
+| `product_frame` | an image that does not exist beside the spec (the code skipped it without a message) |
+
+**Rules the code already failed on, now caught before building with the path of the field:** `hundred_day_plan` cells not matching the phases, `segmentation` values not matching the attributes, `tracker` scores not matching the columns, `comparison` values not matching the options, a negative `funnel` value, and a wrong type in `title` or `quote`.
+
