@@ -18,6 +18,8 @@ Every departure from `docs/spec.md`, numbered, with the reason. Any hand edit to
 | DEV-012 | Session 2.5 tested the gates against the spec and found these differences. None is fixed except where marked. Detail below the table. | The tests read the spec, not the code. Where the two disagreed the test records which one the gate follows. | 2.5 |
 | DEV-013 | Session 2.5b tightened the count limits of 15 archetypes, and of the shared `takeaways` list, so that geometry properties G1 to G6 hold (GATE 2.5-B). Two example slides and their goldens changed. Four geometry findings stay pinned. Detail below. | REQ-099 says to tighten the limit, not weaken the property. | 2.5b |
 | DEV-014 | The own-rule tests of session 2.5b found places where the spec and the code differ, and one schema fault. The tests follow the code and name each difference. One schema fault is fixed. Detail below. | The tests read the spec and the built slide. Where they disagree, the owner chooses which to change (GATE 2.5b-A). | 2.5b |
+| DEV-015 | Session 2.6 fixed three findings from DEV-013 and DEV-014 (GATES 2.5b-A and 2.5b-C). The `exec_summary` badge now sits on the content area edge. The `pricing_ladder` header block is sized from its own text. At live density the type is larger, so a ladder holds fewer features per tier: a new limit by tier count. Live hairlines are 0.75 pt. Spec wording moved to the code for nine DEV-014 rows. | The pins for `exec_summary` and `pricing_ladder` (live) are removed. Geometry properties G1 to G6 now hold for 42 archetypes at both densities. Detail below. | 2.6 |
+| DEV-016 | The renderer tests differ from the spec in four ways: chart frames, not plot areas, are masked in REQ-097; in REQ-090 other components that overlap a component's region are masked and the slide background travels with the component; a slide-number field is frozen to its text in the copy; and the pictures at 80 dots per inch are the first renders from the image, not an independent reference. Detail below. | Each is needed to make the comparison about the component, and each is the owner's to accept or reject. | 2.6 |
 
 ### DEV-011 detail
 
@@ -152,4 +154,35 @@ Several lists have no upper limit in the schema (for example `takeaways` and `co
 | REQ-054 | Each rule is reported with the slide number. | Messages carry the slide number except the deck-wide rule L6, and no message carries its rule code (`L1` to `L8`). |
 | REQ-025 | End labels write the series name and last value. | With no `number_format` the value takes the default `#,##0`, so 5.8 is written as 6. |
 
-**Not tested, and why.** REQ-036 (the render image installs Gelasio and Liberation Sans) and the `transfer` leg of REQ-100 need the renderer of session 2.6. REQ-008, REQ-009 and REQ-051 wait for the skill and plugin of session 2.8. REQ-152 and REQ-154 wait for the sample deck and gallery of session 2.7; the three imported examples still name the owner as author (N8). REQ-153 is the mutation job at release.
+**Not tested, and why.** REQ-008, REQ-009 and REQ-051 wait for the skill and plugin of session 2.8. REQ-152 and REQ-154 wait for the sample deck and gallery of session 2.7; the three imported examples still name the owner as author (N8). REQ-153 is the mutation job at release.
+
+### DEV-015 detail
+
+**Fixed.** The `exec_summary` number badge was drawn 0.01 inch above the content area (`y - 0.01`). It is now drawn at `y`. G2 holds at every list length. Its golden changed: the badge moved 0.01 inch down. No other golden changed.
+
+**Fixed.** The `pricing_ladder` header block had a fixed base height of 1.25 inch. At live density its text (header 17 pt, price 34 pt, unit 13 pt) needs more. The base height is now the larger of 1.25 and the measured need of the tallest tier. Pre-read density is unchanged and its golden did not move.
+
+**New limit, by tier count, at live density only.** The taller header leaves less room for features. The schema now rejects, in a deck with `density: live`, more features per tier than this table holds. Measured with the example slide's text at both densities, then checked by the random search.
+
+| Tiers | Features per tier, live | Pre-read |
+| --- | --- | --- |
+| 2 | up to 7 | up to 7 |
+| 3 | up to 6 | up to 7 |
+| 4 | up to 5 | up to 7 |
+| 5 | up to 1 | up to 7 |
+
+Five tiers at live density hold one feature each. That is a real loss: the owner may prefer a lower tier limit at live density instead. The limit lives in `PRICING_LIVE_FEATURES` in `schema/deck.py`. The exported JSON Schema is unchanged, because it cannot express a limit that depends on another field; the error message names the limit.
+
+**Hairlines.** Four call sites drew 0.5 pt lines in both densities (`width=0.5`). They now use the deck hairline (0.5 pt pre-read, 0.75 pt live). `test_hairline_weight_live` is no longer `xfail`. No golden changed, because the goldens are pre-read.
+
+**Spec wording moved to the code** for REQ-020, 025, 031, 034, 041, 045, 050, 054 and 108, and the type table of section 6.2 (the title slide, divider and quote rows). The tests did not change.
+
+**Still pinned.** `custom` (G5, the author sizes the boxes) and `roadmap` (G5, a short bar with a long label), both unchanged and both accepted in GATE 2.5b-C.
+
+### DEV-016 detail
+
+1. **REQ-097 masks the chart frame, not the plot area.** The plot area is not recorded in the file when the layout is automatic. The frame is wider, so more of the slide is unchecked than the spec says. Charts are compared by structure (REQ-091).
+2. **REQ-090 masks overlapping components and copies the slide background.** A full-slide background rectangle is a component, and in the source the text lies on it. Its region would differ by the text. Other components' boxes are masked in both pictures. A slide's background fill is copied with each component, because a transparent text box on a dark slide cannot look the same on a white one. This weakens the claim for components that are transparent: they are shown to survive a copy onto the same background, not onto any background.
+3. **A slide-number field is frozen to its source text** in the copy, so that slide 3 of the target file does not show a 3 where the source shows a 1. The field itself is not tested for transfer.
+4. **The committed pictures are first renders.** They were produced by the render job of this session's pull request and checked by eye for six slides, not against an independent reference. They detect change, not error. REQ-097 as written cannot do more.
+5. **Where the digest comes from.** The image is `ubuntu` at the digest of the 24.04 index read from the registry on 2026-12-17, with LibreOffice and poppler pinned by apt version. The apt versions disappear from the archive when Ubuntu supersedes them, and the job then fails at install. That is a loud failure, not a silent one. Gelasio is downloaded from a fixed commit of the `google/fonts` repository and checked against a sha256. No font file is in this repository.

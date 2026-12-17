@@ -16,3 +16,5 @@ All notable changes are listed here. The format follows Keep a Changelog.
 - A fault in the schema is fixed: a `two_by_two` coordinate outside 0 to 1 and a negative `funnel` value are now rejected (DEV-014).
 - Tests for every archetype's own rule (REQ-101 to REQ-144), the chart and table rules, the frame and house style, the ghost table, the evidence log and the content lint. The spec and the code differ in ten places, listed in DEV-014.
 - The wording of the `R1`, `WB`, `MD` and `QA` rules in the spec now matches what the gates do.
+- Render job in continuous integration, in one pinned container image (REQ-098): 44 committed pictures of the sample slides (REQ-097), transfer test T3 for every archetype (REQ-090 to REQ-092) and the theme-swap teeth test (REQ-073).
+- Fixed: the `exec_summary` badge position, the `pricing_ladder` header height at live density, and live-density hairlines (0.75 pt). At live density a ladder holds fewer features per tier (DEV-015).
