@@ -154,6 +154,25 @@ def test_annotation_arithmetic():
     fall = annotation_texts([{"type": "delta", "from": "2022", "to": "2026", "format": "abs"}],
                             values=(4.8, 3.0, 2.0, 1.5, 1.1))
     assert fall[0].replace("–", "-").replace("−", "-") == "-3.7"
+    # a rate with no real value is rejected by the validator (exit 2, rule named), never drawn as +0.0%
+    from pasteproof.validate import SpecError, validate_spec
+    for values in ((0, 10, 20, 30, 40), (-5, 10, 20, 30, 40), (10, 5, 0, -2, -2)):
+        chart = {"kind": "column", "categories": ["2022", "2023", "2024", "2025", "2026"],
+                 "series": [{"name": "S", "values": list(values)}],
+                 "annotations": [{"type": "cagr", "from": "2022", "to": "2026"}]}
+        spec = A.spec_for("chart_takeaway", lambda c: c.update(chart=chart))
+        with pytest.raises(SpecError) as e:
+            validate_spec(spec, base_dir=ss.EXAMPLES)
+        assert any("'cagr' needs a start value above 0" in f for f in e.value.findings), (values, e.value.findings)
+    # an end value of exactly 0 is allowed: the rate is -100%
+    chart = {"kind": "column", "categories": ["2022", "2023", "2024"],
+             "series": [{"name": "S", "values": [4, 2, 0]}],
+             "annotations": [{"type": "cagr", "from": "2022", "to": "2024"}]}
+    assert annotation_texts(chart["annotations"], categories=chart["categories"], values=(4, 2, 0))
+    # a given label skips the rule: the owner wrote the text
+    chart["series"][0]["values"] = [0, 2, 3]
+    chart["annotations"][0]["label"] = "n/a"
+    validate_spec(A.spec_for("chart_takeaway", lambda c: c.update(chart=chart)), base_dir=ss.EXAMPLES)
 
 
 @pytest.mark.req("REQ-025")
@@ -203,3 +222,64 @@ def test_table_cells_are_explicit():
                     for margin in ("marL", "marR", "marT", "marB"):
                         assert cell.get(margin) is not None, f"{archetype}: no {margin}"
     assert tables >= 8, "the archetypes with tables were all reached"
+
+
+def _hex_fills(el) -> list[str]:
+    return [e.get("val") for e in el.iterfind(".//a:srgbClr", A.NS)]
+
+
+def _built_chart(kind, series, categories, focus):
+    chart = {"kind": kind, "categories": categories, "series": series, "focus": focus}
+    return A.chart_part(A.raw_for(A.spec_for("chart_takeaway", lambda c: c.update(chart=chart))))
+
+
+@pytest.mark.req("REQ-022")
+@pytest.mark.parametrize("kind", ["column", "line"])
+def test_focus_colours(kind):
+    """The named series is drawn in the accent and every other series in data grey; one series, the named points."""
+    accent, grey = "0B5BD3", "BCC3CC"
+    cats = ["2022", "2023", "2024"]
+    two = [{"name": "Helix", "values": [1, 2, 3]}, {"name": "Peers", "values": [2, 2, 2]}]
+    for named, other in (("Helix", "Peers"), ("Peers", "Helix")):
+        xml = _built_chart(kind, two, cats, [named])
+        by_name = {ser.find("c:tx//c:v", A.NS).text: ser for ser in xml.iterfind(".//c:ser", A.NS)}
+        sp = lambda ser: ser.find("c:spPr", A.NS)
+        assert set(_hex_fills(sp(by_name[named]))) == {accent}, (kind, named)
+        assert set(_hex_fills(sp(by_name[other]))) == {grey}, (kind, other)
+    # one series: the named category (point) is accent, the rest grey
+    one = [{"name": "Helix", "values": [1, 2, 3]}]
+    xml = _built_chart(kind, one, cats, ["2023"])
+    ser = xml.find(".//c:ser", A.NS)
+    if kind == "column":
+        assert set(_hex_fills(ser.find("c:spPr", A.NS))) == {grey}
+        dpt = {d.find("c:idx", A.NS).get("val"): set(_hex_fills(d)) for d in ser.iterfind("c:dPt", A.NS)}
+        assert dpt == {"1": {accent}}
+    else:
+        assert set(_hex_fills(ser.find("c:spPr", A.NS))) == {grey}
+        dpt = {d.find("c:idx", A.NS).get("val"): set(_hex_fills(d.find("c:marker", A.NS)))
+               for d in ser.iterfind("c:dPt", A.NS)}
+        assert dpt == {"1": {accent}}
+
+
+@pytest.mark.req("REQ-023")
+def test_annotations_in_chart_group():
+    """Every annotation kind is drawn as native shapes that are children of the chart's own group."""
+    cats = ["2022", "2023", "2024", "2025", "2026"]
+    annotations = [{"type": "cagr", "from": "2022", "to": "2026"},
+                   {"type": "delta", "from": "2022", "to": "2026"},
+                   {"type": "band", "from": "2023", "to": "2024"},
+                   {"type": "ref_line", "value": 3},
+                   {"type": "callout", "category": "2025", "text": "Launch"}]
+    markers = {"cagr": "_Cagr", "delta": "_Delta", "band": "_Band", "ref_line": "_RefLine", "callout": "_Callout"}
+    for kind in ("column", "line"):
+        for ann in annotations:
+            chart = {"kind": kind, "categories": cats,
+                     "series": [{"name": "S", "values": [1.1, 1.9, 2.6, 3.3, 4.8]}], "annotations": [ann]}
+            prs = A.deck_for("chart_takeaway", lambda c: c.update(chart=chart))
+            tag = markers[ann["type"]]
+            tops = list(prs.slides[0].shapes)
+            assert not [s for s in tops if tag in s.name], (kind, ann["type"], "an annotation shape sits at top level")
+            holders = [g for g in tops if g.shape_type == 6 and g.name.startswith("Chart_")]
+            assert len(holders) == 1, (kind, ann["type"], [s.name for s in tops])
+            inside = [s.name for s in A.everything(holders[0].shapes) if tag in s.name]
+            assert inside, (kind, ann["type"], "no annotation shape inside the chart group")

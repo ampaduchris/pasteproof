@@ -131,9 +131,9 @@ A chart has `kind` (`column`, `bar`, `stacked_column`, `stacked_bar`, `stacked10
 | --- | --- | --- | --- |
 | REQ-020 | MUST | Every chart is a native chart with an embedded workbook that holds the plotted data. | `test_chart_is_native_with_workbook`: the workbook's cells equal the spec's values, per category, for each kind. For the three bar kinds the rows run last to first, as does the chart, so that the first category is drawn at the top. |
 | REQ-021 | MUST | Every series has `values` of the same length as `categories`. Pie and doughnut have exactly one series. Violations are rejected. | `test_chart_shape_validation`. |
-| REQ-022 | MUST | `focus` colours the named categories (one series) or series (several series) with the accent and everything else with `data_grey`. A focus name that does not exist is rejected. | `test_focus_colours`; `test_focus_unknown_name`. |
+| REQ-022 | MUST | `focus` colours the named categories (one series) or series (several series) with the accent and everything else with `data_grey`. On a line chart with one series the line is `data_grey` and the named points carry accent markers. A focus name that does not exist is rejected. | `test_focus_colours` (column and line, one series and two); `test_focus_unknown_name`. |
 | REQ-023 | MUST | Annotations `cagr`, `delta`, `band`, `ref_line` and `callout` are drawn as native shapes inside the chart's group. `cagr`, `delta` and `callout` are accepted on column and line charts; `band` and `ref_line` also on bar charts. Any other combination is rejected. | `test_annotation_kinds_by_chart`; `test_annotations_in_chart_group`. |
-| REQ-024 | MUST | A `cagr` label equals `(end / start) ^ (1 / periods) - 1` formatted to `decimals` places, and a `delta` label equals the difference in the chosen format, unless `label` is given. | `test_annotation_arithmetic`, six worked examples. |
+| REQ-024 | MUST | A `cagr` label equals `(end / start) ^ (1 / periods) - 1` formatted to `decimals` places, and a `delta` label equals the difference in the chosen format, unless `label` is given. A `cagr` without a `label` whose start value is 0 or below, or whose end value is below 0, is rejected with exit 2 and the rule named, because the rate has no real value. | `test_annotation_arithmetic`, six worked examples and the rejected cases. |
 | REQ-025 | MUST | `end_labels` on a line chart writes each series name and last value at the line end and removes the legend. With no `number_format` the value takes the default `#,##0`, so 5.8 is written as 6. | `test_end_labels`. |
 
 ### 5.4 Table cells
@@ -292,7 +292,7 @@ All Gate 3 findings are `WARN`. With `--strict`, any finding exits 1.
 | REQ-080 | MUST | `QC` contrast: text below 4.5 to 1 against the fill beneath it is reported. Large text (18 pt or more, or 14 pt or more and bold) is reported below 3 to 1. The ratio is the WCAG (Web Content Accessibility Guidelines) 2 relative-luminance formula. | `test_contrast_rule`, ten colour pairs with known ratios, both size classes, both sides of each threshold. |
 | REQ-081 | MUST | `QB` colour blindness: two chart colours whose distance is above 60 in ordinary colour and below 30 after a deuteranopia simulation are reported. | `test_colour_blind_rule`, six pairs. |
 | REQ-082 | MUST | `QA` alignment: two top-level components on a slide whose left edges, or whose top edges, are between 0.01 and 0.08 inch apart, both bounds included, are reported. Right and bottom edges are not compared. | `test_alignment_near_miss_rule`, boundaries included. |
-| REQ-083 | MUST | `QW` density: with `--render`, a content area more than 65% covered is reported. | `test_density_rule` on two rendered fixtures. |
+| REQ-083 | MUST | `QW` density: with `--render`, a content area more than 65% covered is reported. A slide whose content is a filled chart is not measured: a top-level group named `Mekko_...`, or a top-level group with three or more shapes named `..._Area` (the bands of an S-curve). | `test_density_rule` on two rendered fixtures; `test_filled_chart_slides_are_exempt_from_density`; `test_exemption_is_narrow`. |
 | REQ-084 | MUST | `QT` wording: any phrase from the wording lint of REQ-055 on a slide is reported. | `test_wording_rule_in_gate`. |
 | REQ-085 | MUST | Gate 3 with `--strict --render` reports zero findings on the sample deck, under the default palette. | `test_sample_deck_passes_gate_3`. |
 
@@ -396,7 +396,7 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | REQ-135 | MUST | `flywheel` | Renders 3 to 6 nodes evenly spaced on a circle around the centre label, with an arrow from each node to the next, clockwise. | `test_flywheel_geometry` |
 | REQ-136 | MUST | `stack` | Renders 2 to 5 layers from top to bottom in the given order, each with up to 6 items. | `test_stack_order` |
 | REQ-137 | MUST | `market_map` | Renders up to 12 categories, each with its players as text pills. The slide contains no picture. | `test_market_map_text_only` |
-| REQ-138 | MUST | `funnel` | Renders 3 to 7 stages top to bottom. Each stage's width is proportional to the square root of its value. | `test_funnel_square_root_widths` |
+| REQ-138 | MUST | `funnel` | Renders 3 to 7 stages top to bottom. Each stage's width is proportional to the square root of its value, with no minimum width. | `test_funnel_square_root_widths`, including a stage below 1% of the top. |
 | REQ-139 | MUST | `eras` | Renders up to 6 eras, each with a text or a list of up to 9 lines, and up to 6 milestones on one linear axis from `start` to `end`. An era or milestone outside the axis is rejected. | `test_eras_axis` |
 | REQ-140 | MUST | `comparison` | Renders up to 8 features against up to 5 options. `yes`, `no` and `partial` are drawn as marks in an overlay group; any other value is printed as text. The `highlight` option's column is tinted. | `test_comparison_marks` |
 | REQ-141 | MUST | `product_frame` | Renders the image in a `browser` or `phone` frame, scaled to fill and cropped without distortion, with up to 6 callouts. The image path is relative to the spec file; a missing image is rejected. The picture is named `Image_Screenshot`. | `test_product_frame_image` |
@@ -416,7 +416,7 @@ Each row's proof is the five common tests plus the named test for its own rule. 
 | REQ-150 | MUST | The tool runs on every Python version in the continuous integration matrix, on Linux. Building and Gate 1 need no program outside the Python package. | The matrix; `test_build_without_renderer` (search path emptied). |
 | REQ-151 | MUST | `LICENSES/` holds the licence text of every third-party asset in the repo. Today that is the icon set. No font file is in the repo (REQ-036). | `test_licence_inventory_is_complete`; `test_inventory_check_fails_on_missing_licence_and_font`. |
 | REQ-152 | MUST | The sample deck, the gallery and every example use one fictional company and fictional figures. Every figure slide carries the sticker `Illustrative`. | `test_examples_are_marked_illustrative`. |
-| REQ-153 | MUST | Mutation testing of the layout and chart core scores at least 70%. | The mutation job; score recorded in `docs/` with its date. |
+| REQ-153 | MUST | Mutation testing of the layout and chart core scores at least 70%. | `test_mutation_record` reads `docs/MUTATION.md` (the score, the date, the tool version). The job itself is `uv run mutmut run`, run by hand at release. |
 | REQ-154 | MUST | The gallery page shows one rendered picture per archetype, generated from the sample deck by the repo's own commands. | `test_gallery_has_44_pictures` (names match the registry). |
 | REQ-155 | SHOULD | The whole suite, rendering included, completes in continuous integration in under 6 minutes. | None required. |
 

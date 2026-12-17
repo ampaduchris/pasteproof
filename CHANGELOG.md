@@ -2,7 +2,15 @@
 
 All notable changes are listed here. The format follows Keep a Changelog.
 
-## Unreleased
+## 1.0.0 - 2026-12-17
+
+- Review 2.9 closed. Fixed: `focus` now draws the named series in the accent (REQ-022); a `cagr` annotation with a start value of 0 or below, or an end below 0, is rejected with exit 2 (REQ-024); funnel stages follow the square-root rule with no minimum width (REQ-138); Gate 3's density rule skips filled charts (REQ-083, DEV-027).
+- New tests: `test_focus_colours`, `test_annotations_in_chart_group`, `test_density_rule`, `test_mutation_record`. Every MUST now has a test, and the traceability step no longer runs with `--report-only`.
+- Mutation testing of the layout and chart core: 72.2% (`docs/MUTATION.md`).
+- Five review findings logged as deviations (DEV-022 to DEV-026).
+- README rewritten to one fixed section order, with the limits table from the specification.
+
+## Earlier work, before 1.0.0
 
 - Claude Skill: `scripts/build_skill.py` builds `dist/pasteproof-skill.zip`; the unpacked folder builds the sample deck with no network (REQ-008). Claude Code plugin manifest `.claude-plugin/plugin.json` exposes the skill (REQ-009). `SKILL.md` rewritten for the package, without firm names (DEV-021).
 - `sample-screenshot.png` is drawn by `scripts/make_screenshot.py`.

@@ -6,7 +6,8 @@ Checks (all WARN level; they are judgement calls, not file defects):
   QC  text contrast below WCAG (Web Content Accessibility Guidelines) 4.5:1, or 3:1 for large text
   QB  chart colours that become indistinguishable with red-green colour blindness (deuteranopia)
   QA  alignment near misses: component edges 0.01 to 0.08 in apart (looks like an error)
-  QW  content area more than 65% covered (needs --render; LibreOffice required)
+  QW  content area more than 65% covered (needs --render; LibreOffice required). Not applied to a slide
+      whose content is a filled chart: a `Mekko_` group, or a chart group with filled `_Area` bands (REQ-083)
 
 usage: python quality_check.py deck.pptx [--render] [--json]
 """
@@ -74,6 +75,27 @@ def slide_bg(root):
         if c is not None:
             return c.get("val").upper()
     return "FFFFFF"
+
+
+def filled_chart_slides(path) -> set[int]:
+    """Slide numbers (from 1) whose content is a filled chart, which covers the content area by design (REQ-083).
+
+    A filled chart is a top-level group named `Mekko_...` (a marimekko), or a top-level group with at least three
+    descendants whose names end `_Area` (the filled bands of an S-curve).
+    """
+    out = set()
+    with zipfile.ZipFile(path) as z:
+        for sn, part in enumerate(tc.slide_order(z), 1):
+            root = etree.fromstring(z.read(part))
+            tree = root.find(tc.q("p:cSld") + "/" + tc.q("p:spTree"))
+            for g in tree.findall(tc.q("p:grpSp")):
+                if tc.shape_name(g).startswith("Mekko_"):
+                    out.add(sn)
+                areas = [e for e in g.iter() if e.tag in (tc.q("p:sp"), tc.q("p:grpSp"))
+                         and tc.shape_name(e).endswith("_Area")]
+                if len(areas) >= 3:
+                    out.add(sn)
+    return out
 
 
 def check(path, render=False):
@@ -184,6 +206,7 @@ def check(path, render=False):
         from PIL import Image
         from ..render import render as do_render
         out = os.path.join(os.path.dirname(os.path.abspath(path)), "_qc_render")
+        exempt = filled_chart_slides(path)
         for sn, img in enumerate(do_render(path, out, dpi=40), 1):
             im = Image.open(img).convert("RGB")
             W, H = im.size
@@ -194,7 +217,7 @@ def check(path, render=False):
             bgpx = crop.getpixel((1, crop.size[1] - 2))
             px = crop.get_flattened_data() if hasattr(crop, "get_flattened_data") else crop.getdata()
             ink = sum(1 for p in px if dist(p, bgpx) > 18) / (crop.size[0] * crop.size[1])
-            if ink > 0.65:
+            if ink > 0.65 and sn not in exempt:
                 rep.add("WARN", sn, "content area", "QW", f"{ink * 100:.0f}% of the content area is covered; "
                                                          f"aim for 65% or less")
     return rep

@@ -109,18 +109,32 @@ def test_market_map_text_only():
         rejected(spec)
 
 
-@pytest.mark.req("REQ-138")
-def test_funnel_square_root_widths():
-    stages = ss.content(ss.one("funnel"))["stages"]
-    prs = A.deck_for("funnel")
+def _funnel_tops(prs, n):
     tops = []
-    for i in range(1, len(stages) + 1):
+    for i in range(1, n + 1):
         geom = A.named(prs, f"Funnel_Stage{i}_Shape")._element.find(".//{%s}custGeom" % A.NS["a"])
         points = [(int(p.get("x")), int(p.get("y"))) for p in geom.iter("{%s}pt" % A.NS["a"])]
         top = [p for p in points if p[1] == 0]
         tops.append(abs(top[1][0] - top[0][0]))
+    return tops
+
+
+@pytest.mark.req("REQ-138")
+def test_funnel_square_root_widths():
+    stages = ss.content(ss.one("funnel"))["stages"]
+    prs = A.deck_for("funnel")
+    tops = _funnel_tops(prs, len(stages))
     for i, stage in enumerate(stages):
         assert tops[i] / tops[0] == pytest.approx(math.sqrt(stage["value"] / stages[0]["value"]), abs=0.01), stage["label"]
+    # a stage far below the old 8% width floor (0.64% of the top stage in value) follows the same rule
+    def low(c):
+        c["stages"][-1]["value"] = c["stages"][0]["value"] * 0.004
+    prs_low = A.deck_for("funnel", low)
+    stages_low = ss.content(A.spec_for("funnel", low))["stages"]
+    tops_low = _funnel_tops(prs_low, len(stages_low))
+    share = tops_low[-1] / tops_low[0]
+    assert share == pytest.approx(math.sqrt(0.004), abs=0.002)
+    assert share < 0.08, "drawn below the old floor"
     ys = [A.box(A.named(prs, f"Funnel_Stage{i}"))[1] for i in range(1, len(stages) + 1)]
     assert ys == sorted(ys), "top to bottom"
     for n in (2, 8):

@@ -275,7 +275,28 @@ class ChartSpec(Model):
                 if r is not None and r not in self.categories:
                     raise PydanticCustomError("annotation_ref", "annotation names '{value}', which is not a category",
                                               {"value": r})
+            if a.type == "cagr" and a.label is None:
+                self._check_cagr_values(a)
         return self
+
+
+    def _check_cagr_values(self, a) -> None:
+        """REQ-024: the rate needs a start above 0 and an end of 0 or more; otherwise it has no real value."""
+        i0, i1 = self.categories.index(a.from_), self.categories.index(a.to)
+        if self.kind.startswith("stacked"):
+            v0 = sum(float(se.values[i0] or 0) for se in self.series)
+            v1 = sum(float(se.values[i1] or 0) for se in self.series)
+        else:
+            se = self.series[0]
+            v0, v1 = se.values[i0], se.values[i1]
+        if v0 is None or v1 is None:
+            return
+        if float(v0) <= 0 or float(v1) < 0:
+            raise PydanticCustomError(
+                "cagr_values",
+                "annotation 'cagr' needs a start value above 0 and an end value of 0 or more; "
+                "'{a}' is {v0} and '{b}' is {v1}. Give a 'label' to write your own text",
+                {"a": a.from_, "b": a.to, "v0": v0, "v1": v1})
 
 
 class BubbleOptions(Model):
