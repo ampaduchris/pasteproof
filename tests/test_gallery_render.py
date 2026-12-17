@@ -33,7 +33,8 @@ def test_sample_deck_passes_gate_2(sample):
 @pytest.mark.req("REQ-085")
 def test_sample_deck_passes_gate_3(sample):
     path, _ = sample
-    assert quality.check(str(path), render=True).items == []
+    items = quality.check(str(path), render=True).items
+    assert items == [], [(i["slide"], i["code"], i["msg"]) for i in items]
 
 
 @pytest.mark.req("REQ-154")
