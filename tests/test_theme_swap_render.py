@@ -15,6 +15,10 @@ from pasteproof.gates import theme_swap
 def _deck(path, kind: str):
     prs = Presentation()
     slide = prs.slides.add_slide(prs.slide_layouts[6])
+    # The background follows the theme unless it is fixed, and the hostile theme turns it yellow. Fix it, so that
+    # each result below is about the one element under test and not about the slide behind it.
+    slide.background.fill.solid()
+    slide.background.fill.fore_color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
     if kind == "theme_colour":
         shape = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1), Inches(1), Inches(7), Inches(5))
         shape.fill.solid()
