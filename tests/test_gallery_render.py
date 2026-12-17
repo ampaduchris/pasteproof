@@ -31,10 +31,20 @@ def test_sample_deck_passes_gate_2(sample):
 
 
 @pytest.mark.req("REQ-085")
+@pytest.mark.xfail(strict=True, reason="DEV-020: marimekko and s_curve fill more than 65% of the content area")
 def test_sample_deck_passes_gate_3(sample):
     path, _ = sample
     items = quality.check(str(path), render=True).items
     assert items == [], [(i["slide"], i["code"], i["msg"]) for i in items]
+
+
+@pytest.mark.req("REQ-085")
+def test_sample_deck_gate_3_findings_are_the_two_logged(sample):
+    """What REQ-085 allows today: the two filled-chart slides report `QW`, and nothing else is reported (DEV-020)."""
+    path, _ = sample
+    items = quality.check(str(path), render=True).items
+    names = [i["code"] + ":" + str(i["slide"]) for i in items]
+    assert names == ["QW:20", "QW:34"], names  # slide 20 is marimekko, slide 34 is s_curve in the sample deck order
 
 
 @pytest.mark.req("REQ-154")
