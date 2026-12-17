@@ -26,7 +26,7 @@ EMU = 914400
 # Slides 1 to 4 of the base deck: a table, a chart, a picture, and a frame-free slide with room to spare.
 BASE_ARCHETYPES = ("tracker", "chart_takeaway", "product_frame", "divider")
 PLAYGROUND = "ppt/slides/slide4.xml"
-AUTHOR = "Chris Ampadu"
+AUTHOR = "Commercial Strategy"
 
 
 def q(tag: str) -> str:
@@ -54,21 +54,9 @@ def probe_text_deck(folder: Path, text: str) -> Path:
 
 
 def sample_deck_spec() -> dict:
-    """One deck spec that holds every archetype once, assembled from the three example specs.
-
-    Stands in for the sample deck of session 2.7. The deck-level keys come from the first example.
-    """
-    seen: dict[str, dict] = {}
-    deck: dict | None = None
-    for name in SAMPLE_SOURCES:
-        spec = json.loads((EXAMPLES / name).read_text(encoding="utf-8"))
-        deck = deck if deck is not None else spec.get("deck", {})
-        for slide in spec["slides"]:
-            seen.setdefault(slide["archetype"], copy.deepcopy(slide))
-    missing = sorted(set(REGISTRY) - set(seen))
-    if missing:
-        raise LookupError(f"no example slide for {missing}")
-    return {"deck": deck, "slides": [seen[a] for a in sorted(seen)], "_base_dir": str(EXAMPLES)}
+    """The sample deck (REQ-152): one slide for each of the 44 archetypes, about one fictional company."""
+    spec = json.loads((EXAMPLES / "sample-deck.json").read_text(encoding="utf-8"))
+    return {"deck": spec["deck"], "slides": spec["slides"], "_base_dir": str(EXAMPLES)}
 
 
 class Deck:
@@ -169,3 +157,10 @@ _TABLE = (
     'uri="http://schemas.openxmlformats.org/drawingml/2006/table"><a:tbl><a:tblPr/><a:tblGrid><a:gridCol w="{col}"/>'
     '<a:gridCol w="{col}"/></a:tblGrid>' +
     ('<a:tr h="{row}">' + _CELL * 2 + '</a:tr>') * 2 + '</a:tbl></a:graphicData></a:graphic></p:graphicFrame>')
+
+
+def build_real_sample(path) -> None:
+    """Build the sample deck with the real fonts of the render image (the other tests use the font-free estimate)."""
+    from pasteproof import build as build_module
+
+    build_module.build(sample_deck_spec(), str(path))

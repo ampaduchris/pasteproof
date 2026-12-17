@@ -1,7 +1,7 @@
 {
  "deck": {
   "title": "Archetype gallery",
-  "author": "Chris Ampadu",
+  "author": "Commercial Strategy",
   "density": "pre-read",
   "lang": "en-GB",
   "known_acronyms": [
@@ -13,7 +13,8 @@
    "EBITDA",
    "SKU",
    "SKUs",
-   "IQ"
+   "IQ",
+   "DACH"
   ]
  },
  "slides": [
@@ -82,7 +83,8 @@
      "complication": "Gross margin fell 3.1 points over the same period; sales incentives reward volume, and no one owns price realisation.",
      "resolution": "Install a deal desk, reset list prices for hero SKUs and surcharge small orders; together these recover EUR 14m EBITDA at run-rate."
     }
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "chart_takeaway",
@@ -174,7 +176,8 @@
      "Accounts below EUR 50k carry a 22% discount vs 10% for the largest accounts",
      "These accounts also generate 61% of order lines"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "waterfall",
@@ -216,7 +219,8 @@
      "Discount is the largest single driver and the most controllable",
      "Productivity gains offset the input-cost headwind"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "two_by_two",
@@ -281,7 +285,8 @@
      "Start with the two quick wins in Q1",
      "List-price reset needs SKU-level value mapping first; launch in Q2"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "issue_tree",
@@ -313,7 +318,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "roadmap",
@@ -406,7 +412,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "tracker",
@@ -466,7 +473,8 @@
       "comment": "Achievable with deal desk and dashboard"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "process",
@@ -511,7 +519,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "options",
@@ -573,7 +582,8 @@
      }
     ],
     "verdict": true
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "before_after",
@@ -598,12 +608,13 @@
       "Weekly price-realisation dashboard"
      ]
     }
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "kpi_tiles",
    "tracker": "Performance",
-   "sticker": "Preliminary",
+   "sticker": "Illustrative",
    "title": "Early deal-desk results show discount compression without volume loss in the pilot region",
    "source": "Pilot region South, Sep 2026 vs Sep 2025",
    "content": {
@@ -690,7 +701,8 @@
       }
      ]
     }
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "columns",
@@ -721,7 +733,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "value_bridge",
@@ -830,7 +843,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "tsa_map",
@@ -884,7 +898,8 @@
       "status_label": "On track"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "pricing_ladder",
@@ -923,7 +938,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "segmentation",
@@ -1026,7 +1042,8 @@
      "",
      "High"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "market_sizing",
@@ -1054,13 +1071,14 @@
       "description": "Share achievable by FY30 at current capacity and channel coverage"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "benchmark",
    "tracker": "Benchmark",
    "title": "Helix's gross margin trails the peer median by four points despite comparable scale and product mix",
-   "source": "Company filings FY25; Capital IQ",
+   "source": "Illustrative figures for a fictional company",
    "content": {
     "chart_title": "Gross margin, FY25",
     "unit": "% of revenue",
@@ -1096,7 +1114,8 @@
      "Gap to median equals EUR 15m gross profit",
      "Peer A and B run deal desks and value-based list prices"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "maturity_heatmap",
@@ -1157,7 +1176,8 @@
      }
     ]
    },
-   "source": "Management interviews and process review, Sep 2026"
+   "source": "Management interviews and process review, Sep 2026",
+   "sticker": "Illustrative"
   },
   {
    "archetype": "raci",
@@ -1223,7 +1243,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "risk_register",
@@ -1268,7 +1289,8 @@
       "status_label": "Escalated"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "interview_synthesis",
@@ -1315,7 +1337,8 @@
       "implication": "Itemise service bundles on quotes"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "status_report",
@@ -1373,7 +1396,8 @@
       "decisions": "Approve 3-month TSA extension option"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "custom",
@@ -1434,7 +1458,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   }
  ]
 }

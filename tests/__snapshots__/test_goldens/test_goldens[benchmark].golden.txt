@@ -8,7 +8,7 @@ parts: 41
 
 === docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
 
-=== docProps/core.xml (sha256 820e3e4896a071bb63e0ce82d938bf8be22187a404d047648f0a67e9aeda8bc9, 794 bytes)
+=== docProps/core.xml (sha256 b285f5fd1d096c6377f09f081dff0fed6a4d3563f1f8fb6ed32195e6a7282eac, 808 bytes)
 
 === docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
 
@@ -267,7 +267,7 @@ parts: 41
 [Content_Types].xml sha256=d922d7af45a35a5613fc4bc66aa64635e127b0c538d7e78b2e028f8b4e23b812
 _rels/.rels sha256=1285b20099c64699001f9d90ea040ca1c177fa99bc3ae8a841128874820f01a4
 docProps/app.xml sha256=aaf87fd9766ba5ed8c0542b38411d0c6b1a5980408edf8daebf1ecd5045f2300
-docProps/core.xml sha256=42b479186cbde048db91188392a7fe2300a10c9b0809156b4010702b22ee07ef
+docProps/core.xml sha256=3c3d045d3eeaf3af26c76799cf210fe896c946b65bd8676da02a977d8ef29fb6
 xl/_rels/workbook.xml.rels sha256=596e47c094f3062e266034ee698571b56b247550b9e1035f0300d54d2f0692b2
 xl/sharedStrings.xml sha256=1bdfc8c4601dde94904f7430340098489c98228a6e8c3179ac59399e86b040c1
 xl/styles.xml sha256=6f6136a3974279ec98fb097ecc1caa37c46d1ec293680b2efaf3f843d44fb4bf
@@ -415,7 +415,71 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="3" name="Title"/>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10756087" y="265176"/>
+            <a:ext cx="932688" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -475,7 +539,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="4" name="Source"/>
+          <p:cNvPr id="5" name="Source"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -520,7 +584,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
                 <a:ea typeface="Arial"/>
                 <a:cs typeface="Arial"/>
               </a:rPr>
-              <a:t>Source: Company filings FY25; Capital IQ</a:t>
+              <a:t>Source: Illustrative figures for a fictional company</a:t>
             </a:r>
             <a:endParaRPr lang="en-GB" sz="800" b="0" i="0" dirty="0">
               <a:solidFill>
@@ -535,7 +599,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="5" name="PageNo"/>
+          <p:cNvPr id="6" name="PageNo"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -595,7 +659,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
       </p:sp>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="6" name="Chart_GrossMarginFy25"/>
+          <p:cNvPr id="7" name="Chart_GrossMarginFy25"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -609,7 +673,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="7" name="Chart_GrossMarginFy25_Header"/>
+            <p:cNvPr id="8" name="Chart_GrossMarginFy25_Header"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -680,7 +744,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
         </p:sp>
         <p:graphicFrame>
           <p:nvGraphicFramePr>
-            <p:cNvPr id="8" name="Chart_GrossMarginFy25_Plot"/>
+            <p:cNvPr id="9" name="Chart_GrossMarginFy25_Plot"/>
             <p:cNvGraphicFramePr>
               <a:graphicFrameLocks noGrp="1"/>
             </p:cNvGraphicFramePr>
@@ -699,7 +763,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
       </p:grpSp>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="9" name="Takeaways"/>
+          <p:cNvPr id="10" name="Takeaways"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -713,7 +777,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
         </p:grpSpPr>
         <p:cxnSp>
           <p:nvCxnSpPr>
-            <p:cNvPr id="10" name="Takeaways_Rule"/>
+            <p:cNvPr id="11" name="Takeaways_Rule"/>
             <p:cNvCxnSpPr/>
             <p:nvPr/>
           </p:nvCxnSpPr>
@@ -737,7 +801,7 @@ xl/worksheets/sheet1.xml sha256=4ce411dc7e8a14cf50392eb148ad2df30bbadb452cd79e68
         </p:cxnSp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="11" name="Takeaways_Text"/>
+            <p:cNvPr id="12" name="Takeaways_Text"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>

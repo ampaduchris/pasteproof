@@ -8,7 +8,7 @@ parts: 39
 
 === docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
 
-=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+=== docProps/core.xml (sha256 6842ef821b7af710d9b003a87feda66eb6c06f605d1732cc47e08c852c7d6ff3, 833 bytes)
 
 === docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
 
@@ -156,7 +156,71 @@ parts: 39
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="3" name="Title"/>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10756087" y="265176"/>
+            <a:ext cx="932688" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -216,7 +280,7 @@ parts: 39
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="4" name="PageNo"/>
+          <p:cNvPr id="5" name="PageNo"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -276,7 +340,7 @@ parts: 39
       </p:sp>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="5" name="ProductFrame"/>
+          <p:cNvPr id="6" name="ProductFrame"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -290,7 +354,7 @@ parts: 39
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="6" name="ProductFrame_Body"/>
+            <p:cNvPr id="7" name="ProductFrame_Body"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -356,7 +420,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="7" name="ProductFrame_Bar"/>
+            <p:cNvPr id="8" name="ProductFrame_Bar"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -418,7 +482,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="8" name="ProductFrame_Dot1"/>
+            <p:cNvPr id="9" name="ProductFrame_Dot1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -480,7 +544,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="9" name="ProductFrame_Dot2"/>
+            <p:cNvPr id="10" name="ProductFrame_Dot2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -542,7 +606,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="10" name="ProductFrame_Dot3"/>
+            <p:cNvPr id="11" name="ProductFrame_Dot3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -604,7 +668,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="11" name="ProductFrame_Url"/>
+            <p:cNvPr id="12" name="ProductFrame_Url"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -668,7 +732,7 @@ parts: 39
         </p:sp>
         <p:pic>
           <p:nvPicPr>
-            <p:cNvPr id="12" name="Image_Screenshot" descr="sample-screenshot.png"/>
+            <p:cNvPr id="13" name="Image_Screenshot" descr="sample-screenshot.png"/>
             <p:cNvPicPr>
               <a:picLocks noChangeAspect="1"/>
             </p:cNvPicPr>
@@ -694,7 +758,7 @@ parts: 39
       </p:grpSp>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="13" name="Callouts"/>
+          <p:cNvPr id="14" name="Callouts"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -708,7 +772,7 @@ parts: 39
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="14" name="Callout1_Num"/>
+            <p:cNvPr id="15" name="Callout1_Num"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -770,7 +834,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="15" name="Callout1_Text"/>
+            <p:cNvPr id="16" name="Callout1_Text"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -863,7 +927,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="16" name="Callout2_Num"/>
+            <p:cNvPr id="17" name="Callout2_Num"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -925,7 +989,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="17" name="Callout2_Text"/>
+            <p:cNvPr id="18" name="Callout2_Text"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -1018,7 +1082,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="18" name="Callout3_Num"/>
+            <p:cNvPr id="19" name="Callout3_Num"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -1080,7 +1144,7 @@ parts: 39
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="19" name="Callout3_Text"/>
+            <p:cNvPr id="20" name="Callout3_Text"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>

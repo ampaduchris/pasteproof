@@ -8,7 +8,7 @@ parts: 38
 
 === docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
 
-=== docProps/core.xml (sha256 820e3e4896a071bb63e0ce82d938bf8be22187a404d047648f0a67e9aeda8bc9, 794 bytes)
+=== docProps/core.xml (sha256 b285f5fd1d096c6377f09f081dff0fed6a4d3563f1f8fb6ed32195e6a7282eac, 808 bytes)
 
 === docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
 
@@ -153,7 +153,71 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="3" name="Title"/>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10756087" y="265176"/>
+            <a:ext cx="932688" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -213,7 +277,7 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="4" name="Source"/>
+          <p:cNvPr id="5" name="Source"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -273,7 +337,7 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="5" name="PageNo"/>
+          <p:cNvPr id="6" name="PageNo"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -333,7 +397,7 @@ parts: 38
       </p:sp>
       <p:graphicFrame>
         <p:nvGraphicFramePr>
-          <p:cNvPr id="6" name="Segmentation"/>
+          <p:cNvPr id="7" name="Segmentation"/>
           <p:cNvGraphicFramePr>
             <a:graphicFrameLocks noGrp="1"/>
           </p:cNvGraphicFramePr>
@@ -2685,7 +2749,7 @@ parts: 38
       </p:graphicFrame>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="7" name="Segmentation_Legend"/>
+          <p:cNvPr id="8" name="Segmentation_Legend"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -2699,7 +2763,7 @@ parts: 38
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="8" name="Segmentation_Legend_Swatch1"/>
+            <p:cNvPr id="9" name="Segmentation_Legend_Swatch1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2761,7 +2825,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="9" name="Segmentation_Legend_Swatch2"/>
+            <p:cNvPr id="10" name="Segmentation_Legend_Swatch2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2823,7 +2887,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="10" name="Segmentation_Legend_Swatch3"/>
+            <p:cNvPr id="11" name="Segmentation_Legend_Swatch3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2885,7 +2949,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="11" name="Segmentation_Legend_Swatch4"/>
+            <p:cNvPr id="12" name="Segmentation_Legend_Swatch4"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2947,7 +3011,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="12" name="Segmentation_Legend_Swatch5"/>
+            <p:cNvPr id="13" name="Segmentation_Legend_Swatch5"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3009,7 +3073,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="13" name="Segmentation_Legend_Caption"/>
+            <p:cNvPr id="14" name="Segmentation_Legend_Caption"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>

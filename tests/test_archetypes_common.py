@@ -43,7 +43,7 @@ def write(tmp_path, spec, name="spec.json"):
 def test_valid_smallest_and_largest_content_build(archetype, which, tmp_path):
     """`valid`: every list at the smallest, then the largest, length the schema allows, through the command line."""
     spec = G.extreme(archetype, which)
-    spec["deck"]["author"] = "Chris Ampadu"
+    spec["deck"]["author"] = "Commercial Strategy"
     # The example's image sits beside the example specs, so build from a copy placed there.
     path = ss.EXAMPLES / f"_tmp_{archetype}_{which}.json"
     try:

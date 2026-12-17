@@ -1,7 +1,7 @@
 {
  "deck": {
   "title": "CRM adoption recovery",
-  "author": "Chris Ampadu",
+  "author": "Commercial Strategy",
   "density": "live",
   "lang": "en-GB",
   "known_acronyms": [
@@ -149,7 +149,8 @@
       "implication": "Review pipeline in CRM only"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "options",
@@ -196,7 +197,8 @@
      }
     ],
     "verdict": true
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "roadmap",
@@ -271,7 +273,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "kpi_tiles",

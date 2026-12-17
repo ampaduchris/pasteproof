@@ -1,0 +1,2227 @@
+{
+ "deck": {
+  "title": "Sample deck: all 44 archetypes",
+  "author": "Commercial Strategy",
+  "density": "pre-read",
+  "lang": "en-GB",
+  "known_acronyms": [
+   "IT",
+   "HR",
+   "SAP",
+   "FX",
+   "CCO",
+   "EBITDA",
+   "SKU",
+   "SKUs",
+   "IQ",
+   "DACH",
+   "AI",
+   "IDE",
+   "API",
+   "SDK",
+   "CI",
+   "CD",
+   "SSO",
+   "EU",
+   "US",
+   "SaaS",
+   "ARR",
+   "CEO",
+   "CRM"
+  ]
+ },
+ "slides": [
+  {
+   "archetype": "title",
+   "content": {
+    "title": "Commercial transformation: pricing and go-to-market reset",
+    "subtitle": "Helix Components GmbH | Steering committee pre-read",
+    "author": "Commercial Strategy",
+    "date": "October 2026"
+   }
+  },
+  {
+   "archetype": "divider",
+   "content": {
+    "number": 1,
+    "title": "Where margin is leaking today"
+   }
+  },
+  {
+   "archetype": "before_after",
+   "tracker": "Operating model",
+   "title": "Pricing moves from rep-level negotiation to a governed process with clear ownership of realisation",
+   "content": {
+    "before": {
+     "title": "Today",
+     "points": [
+      "Reps set discounts with no ceiling",
+      "Rebates paid automatically at year-end",
+      "No one owns price realisation",
+      "Margin visible only at month-end close"
+     ]
+    },
+    "after": {
+     "title": "Target (Q2 2027)",
+     "points": [
+      "Deal desk approves discounts above 12%",
+      "Rebates earned against growth targets",
+      "Head of Pricing owns realisation KPI (key performance indicator)",
+      "Weekly price-realisation dashboard"
+     ]
+    }
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "benchmark",
+   "tracker": "Benchmark",
+   "title": "Helix's gross margin trails the peer median by four points despite comparable scale and product mix",
+   "source": "Illustrative figures for a fictional company",
+   "content": {
+    "chart_title": "Gross margin, FY25",
+    "unit": "% of revenue",
+    "number_format": "0.0",
+    "items": [
+     {
+      "label": "Peer A",
+      "value": 42.1
+     },
+     {
+      "label": "Peer B",
+      "value": 40.3
+     },
+     {
+      "label": "Peer C",
+      "value": 39.7
+     },
+     {
+      "label": "Peer median",
+      "value": 39.4
+     },
+     {
+      "label": "Helix",
+      "value": 35.3
+     },
+     {
+      "label": "Peer D",
+      "value": 34.0
+     }
+    ],
+    "highlight": "Helix",
+    "takeaways": [
+     "Gap to median equals EUR 15m gross profit",
+     "Peer A and B run deal desks and value-based list prices"
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "big_number",
+   "dark": true,
+   "transition": "morph",
+   "source": "Illustrative benchmark across 60 teams",
+   "content": {
+    "kicker": "Productivity",
+    "value": "3.1x",
+    "label": "faster test writing with agent workflows",
+    "context": "Median across 60 engineering teams, measured on comparable tickets."
+   }
+  },
+  {
+   "archetype": "bubble",
+   "tracker": "Portfolio",
+   "sticker": "Illustrative",
+   "title": "Two adjacent use cases combine above-market growth with attractive margins and are worth entering first",
+   "source": "Illustrative data; bubble size = 2026E revenue pool",
+   "content": {
+    "chart_title": "Use cases by growth and gross margin",
+    "x_title": "Revenue growth 2026-30, % a year",
+    "y_title": "Gross margin, %",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 40,
+    "y_max": 90,
+    "points": [
+     {
+      "label": "Code review agents",
+      "x": 48,
+      "y": 78,
+      "size": 0.9,
+      "focus": true
+     },
+     {
+      "label": "Test generation",
+      "x": 41,
+      "y": 69,
+      "size": 0.7,
+      "focus": true
+     },
+     {
+      "label": "Autocomplete",
+      "x": 12,
+      "y": 62,
+      "size": 2.4
+     },
+     {
+      "label": "Chat in IDE",
+      "x": 22,
+      "y": 55,
+      "size": 1.6
+     },
+     {
+      "label": "Migration services",
+      "x": 35,
+      "y": 48,
+      "size": 0.8
+     },
+     {
+      "label": "Docs generation",
+      "x": 18,
+      "y": 81,
+      "size": 0.4
+     }
+    ],
+    "quadrants": {
+     "x": 30,
+     "y": 65,
+     "labels": [
+      {
+       "text": "Niche",
+       "highlight": false
+      },
+      {
+       "text": "Enter first",
+       "highlight": true
+      },
+      "Avoid",
+      "Volume play"
+     ]
+    },
+    "takeaways": [
+     "Review and test agents sit alone in the top-right",
+     "Autocomplete is large but commoditising"
+    ]
+   }
+  },
+  {
+   "archetype": "chart_takeaway",
+   "tracker": "Margin diagnostic",
+   "sticker": "Illustrative",
+   "title": "Realised discount widened six points in three years while list prices only kept pace with input-cost inflation",
+   "source": "Helix ERP (enterprise resource planning) invoice data FY23-FY26 YTD; team analysis",
+   "content": {
+    "chart_title": "Average realised discount vs list-price increase",
+    "unit": "% ",
+    "chart": {
+     "kind": "column",
+     "categories": [
+      "FY23",
+      "FY24",
+      "FY25",
+      "FY26 YTD"
+     ],
+     "number_format": "0%",
+     "series": [
+      {
+       "name": "Realised discount",
+       "values": [
+        0.11,
+        0.13,
+        0.15,
+        0.17
+       ]
+      },
+      {
+       "name": "List-price increase",
+       "values": [
+        0.04,
+        0.05,
+        0.04,
+        0.03
+       ],
+       "color": "sky"
+      }
+     ]
+    },
+    "takeaways": [
+     "Discount growth outpaced list-price increases every year since FY23",
+     "**FY26 YTD** realised discount of 17% is the highest on record",
+     "List-price rises only offset input-cost inflation; no real price gained"
+    ]
+   }
+  },
+  {
+   "archetype": "columns",
+   "tracker": "Principles",
+   "title": "Three design principles guide every pricing decision in the programme",
+   "content": {
+    "columns": [
+     {
+      "header": "Price to value",
+      "points": [
+       "Hero SKUs priced against customer value, not cost-plus",
+       "Value evidence documented per SKU family"
+      ]
+     },
+     {
+      "header": "Govern the exceptions",
+      "points": [
+       "Standard deals stay fast",
+       "Exceptions approved, logged and reviewed"
+      ],
+      "highlight": true
+     },
+     {
+      "header": "Make realisation visible",
+      "points": [
+       "Weekly dashboard by region and rep",
+       "Incentives tied to margin from FY28"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "comparison",
+   "tracker": "Positioning",
+   "title": "Northwind is the only vendor that combines agent workflows with enterprise-grade governance today",
+   "note": "Vendor names are fictional placeholders",
+   "content": {
+    "options": [
+     "Northwind",
+     "Contoso Code",
+     "Fabrikam AI",
+     "Open source"
+    ],
+    "highlight": "Northwind",
+    "features": [
+     {
+      "name": "Agentic multi-file edits",
+      "values": [
+       "yes",
+       "partial",
+       "yes",
+       "partial"
+      ]
+     },
+     {
+      "name": "SSO and audit logs",
+      "values": [
+       "yes",
+       "yes",
+       "no",
+       "no"
+      ]
+     },
+     {
+      "name": "Self-hosted deployment",
+      "values": [
+       "yes",
+       "no",
+       "no",
+       "yes"
+      ]
+     },
+     {
+      "name": "Policy controls per repository",
+      "values": [
+       "yes",
+       "partial",
+       "no",
+       "no"
+      ]
+     },
+     {
+      "name": "Price per seat, USD per month",
+      "values": [
+       "39",
+       "29",
+       "25",
+       "0"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "custom",
+   "tracker": "Custom layout",
+   "title": "The custom archetype composes any layout from named primitives when no archetype fits",
+   "content": {
+    "components": [
+     {
+      "type": "group",
+      "name": "Callout",
+      "children": [
+       {
+        "type": "box",
+        "name": "Callout_Box",
+        "x": 0.55,
+        "y": 1.7,
+        "w": 5.8,
+        "h": 2.2,
+        "fill": "navy",
+        "paras": [
+         {
+          "text": "EUR 14m",
+          "size": 40,
+          "bold": true
+         },
+         {
+          "text": "run-rate EBITDA uplift from three pricing levers",
+          "size": 14
+         }
+        ],
+        "color": "white",
+        "align": "l",
+        "anchor": "ctr"
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "name": "Callout_Note",
+      "x": 6.8,
+      "y": 1.7,
+      "w": 5.9,
+      "h": 2.2,
+      "paras": [
+       {
+        "text": "Why this matters",
+        "bold": true,
+        "color": "navy"
+       },
+       {
+        "text": "Equivalent to 34% of FY26 EBITDA and 0.8x of the planned exit multiple uplift",
+        "bullet": true
+       },
+       {
+        "text": "Achievable without capex",
+        "bullet": true
+       }
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "dot_plot",
+   "tracker": "Productivity",
+   "sticker": "Illustrative",
+   "title": "Teams with agent workflows cut cycle time in every task type, most in test writing and migrations",
+   "source": "Illustrative benchmark across 60 teams",
+   "content": {
+    "chart_title": "Median cycle time per task",
+    "unit": "hours",
+    "start_label": "Before agents",
+    "end_label": "With agents",
+    "number_format": "0.0",
+    "sort": "none",
+    "items": [
+     {
+      "label": "Test writing",
+      "start": 6.5,
+      "end": 2.1,
+      "focus": true
+     },
+     {
+      "label": "Framework migration",
+      "start": 14.0,
+      "end": 6.2,
+      "focus": true
+     },
+     {
+      "label": "Bug fix",
+      "start": 5.2,
+      "end": 3.4
+     },
+     {
+      "label": "New feature",
+      "start": 11.8,
+      "end": 8.9
+     },
+     {
+      "label": "Code review",
+      "start": 3.1,
+      "end": 2.5
+     },
+     {
+      "label": "Documentation",
+      "start": 2.4,
+      "end": 1.2
+     }
+    ],
+    "takeaways": [
+     "Repetitive, well-specified tasks gain most",
+     "Review time barely moves: the new bottleneck"
+    ]
+   }
+  },
+  {
+   "archetype": "eras",
+   "tracker": "History",
+   "title": "Each era of developer tooling lasted half as long as the one before, compressing the window to lead",
+   "content": {
+    "start": 2000,
+    "end": 2030,
+    "ticks": [
+     2000,
+     2010,
+     2018,
+     2022,
+     2025,
+     2030
+    ],
+    "eras": [
+     {
+      "label": "IDE era",
+      "start": 2000,
+      "end": 2010,
+      "text": [
+       "Integrated editors",
+       "Static analysis"
+      ]
+     },
+     {
+      "label": "Cloud era",
+      "start": 2010,
+      "end": 2018,
+      "text": [
+       "Hosted repos",
+       "CI/CD (continuous integration and delivery)"
+      ]
+     },
+     {
+      "label": "Autocomplete",
+      "start": 2018,
+      "end": 2022,
+      "text": [
+       "LLM (large language model) in IDE"
+      ]
+     },
+     {
+      "label": "Chat",
+      "start": 2022,
+      "end": 2025,
+      "text": [
+       "Chat in IDE"
+      ]
+     },
+     {
+      "label": "Agents",
+      "start": 2025,
+      "end": 2030,
+      "highlight": true,
+      "text": [
+       "Multi-step tasks",
+       "Autonomous review"
+      ]
+     }
+    ],
+    "milestones": [
+     {
+      "at": 2008,
+      "date": "2008",
+      "label": "Hosted Git goes mainstream"
+     },
+     {
+      "at": 2021,
+      "date": "2021",
+      "label": "First LLM autocomplete"
+     },
+     {
+      "at": 2023,
+      "date": "2023",
+      "label": "IDE chat launches"
+     },
+     {
+      "at": 2025.5,
+      "date": "2025",
+      "label": "Agents in CI"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "exec_summary",
+   "tracker": "Executive summary",
+   "sticker": "Illustrative",
+   "title": "Price discipline, not volume, explains most of the 3.1-point gross margin decline since FY23, and EUR 14m is recoverable within 18 months",
+   "content": {
+    "items": [
+     {
+      "headline": "Discounting drove two-thirds of the margin decline",
+      "text": "Average realised discount rose from 11% to 17% while list prices tracked inflation; volume mix explains only 0.9 points."
+     },
+     {
+      "headline": "Leakage concentrates in the long tail of small accounts",
+      "text": "Accounts below EUR 50k revenue receive the deepest discounts relative to cost-to-serve; the top 40 accounts are priced close to policy."
+     },
+     {
+      "headline": "Three levers recover EUR 14m EBITDA at run-rate",
+      "points": [
+       "Discount governance with deal-desk approval above 12%",
+       "Value-based list price reset for 220 hero SKUs",
+       "Minimum order surcharges for the long tail"
+      ]
+     },
+     {
+      "headline": "Decision needed today: mandate the deal desk and the Q1 price list",
+      "text": "Both start the 100-day plan; delay pushes run-rate benefit into FY28."
+     }
+    ]
+   },
+   "notes": "Lead with the margin number, then the cause. Pause on the decision ask.",
+   "evidence": [
+    {
+     "claim": "Discount rose 11% to 17%",
+     "source": "ERP invoice lines FY23-FY26 YTD",
+     "counter": "FY23 includes one-off rebate reversal of 0.4 pts",
+     "confidence": "High"
+    }
+   ]
+  },
+  {
+   "archetype": "flywheel",
+   "tracker": "Strategy",
+   "title": "The leader's advantage compounds through a usage-data flywheel that challengers cannot copy quickly",
+   "content": {
+    "center": "Usage-data flywheel",
+    "nodes": [
+     {
+      "title": "More developers",
+      "text": "Free tier and IDE reach",
+      "icon": "users"
+     },
+     {
+      "title": "More usage data",
+      "text": "Accepted and rejected edits",
+      "icon": "database"
+     },
+     {
+      "title": "Better models",
+      "text": "Tuned on real workflows",
+      "icon": "brain-circuit",
+      "highlight": true
+     },
+     {
+      "title": "Higher acceptance",
+      "text": "Fewer edits per suggestion",
+      "icon": "circle-check"
+     },
+     {
+      "title": "Enterprise wins",
+      "text": "Proof of productivity",
+      "icon": "building-2"
+     }
+    ],
+    "takeaways": [
+     "Each turn lowers the cost of the next customer",
+     "Challengers need a data source the leader lacks"
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "funnel",
+   "tracker": "Go-to-market",
+   "sticker": "Illustrative",
+   "title": "Free-to-paid conversion is healthy; the leak is after the pilot, where 58% of teams never reach security review",
+   "source": "Illustrative pipeline data, H1 2026",
+   "content": {
+    "number_format": "#,##0",
+    "stages": [
+     {
+      "label": "Free sign-ups",
+      "value": 48000
+     },
+     {
+      "label": "Active teams",
+      "value": 9600
+     },
+     {
+      "label": "Paid pilots",
+      "value": 1150
+     },
+     {
+      "label": "Security review",
+      "value": 480,
+      "highlight": true,
+      "note": "42% of pilots reach review"
+     },
+     {
+      "label": "Enterprise contracts",
+      "value": 310
+     }
+    ],
+    "takeaways": [
+     "Fix security review first: largest drop in absolute value",
+     "Pre-approved SSO and audit logs shorten review"
+    ]
+   }
+  },
+  {
+   "archetype": "hundred_day_plan",
+   "tracker": "Value creation",
+   "title": "The first 100 days stand up governance and prove the surcharge before the list-price reset",
+   "content": {
+    "workstreams": [
+     {
+      "name": "Deal desk",
+      "cells": [
+       [
+        "Appoint lead",
+        "Define thresholds"
+       ],
+       [
+        "Configure CPQ routing",
+        "Train reps"
+       ],
+       [
+        "Go-live all regions"
+       ]
+      ]
+     },
+     {
+      "name": "List-price reset",
+      "cells": [
+       [
+        "Select 220 hero SKUs"
+       ],
+       [
+        "Customer value interviews"
+       ],
+       [
+        "Draft new list for approval"
+       ]
+      ]
+     },
+     {
+      "name": "Small-order surcharge",
+      "cells": [
+       [
+        "Design surcharge table"
+       ],
+       [
+        "Pilot in South region"
+       ],
+       [
+        "Roll out nationally"
+       ]
+      ]
+     },
+     {
+      "name": "Reporting",
+      "cells": [
+       [
+        "Define realisation KPI"
+       ],
+       [
+        "Build weekly dashboard"
+       ],
+       [
+        "First steering review"
+       ]
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "interview_synthesis",
+   "tracker": "Customer voice",
+   "title": "Customers accept higher prices for reliability but reject opaque surcharges",
+   "source": "22 customer interviews, Aug-Sep 2026",
+   "content": {
+    "themes": [
+     {
+      "title": "Reliability is worth paying for",
+      "share": "15 of 22 interviews",
+      "quotes": [
+       {
+        "text": "A line stop costs us more than a year of couplings.",
+        "who": "Plant manager, OEM"
+       },
+       {
+        "text": "We would pay for guaranteed 48-hour delivery.",
+        "who": "Procurement lead, distributor"
+       }
+      ],
+      "implication": "Price a guaranteed-delivery tier"
+     },
+     {
+      "title": "Surcharges must be predictable",
+      "share": "11 of 22 interviews",
+      "quotes": [
+       {
+        "text": "Tell me the rule once; surprises on the invoice damage trust.",
+        "who": "Buyer, mid-size OEM"
+       }
+      ],
+      "implication": "Publish surcharge rules before roll-out"
+     },
+     {
+      "title": "Service bundles are unclear",
+      "share": "8 of 22 interviews",
+      "quotes": [
+       {
+        "text": "I never know what is included in the service fee.",
+        "who": "Maintenance lead, OEM"
+       }
+      ],
+      "implication": "Itemise service bundles on quotes"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "issue_tree",
+   "tracker": "Problem structure",
+   "title": "Recovering margin requires answering three questions on price level, price realisation and cost-to-serve",
+   "content": {
+    "root": "How can Helix recover 3 points of gross margin within 18 months?",
+    "children": [
+     {
+      "text": "Is the list price right?",
+      "children": [
+       "Do hero SKUs price below customer value?",
+       "Do list prices track competitor moves?"
+      ]
+     },
+     {
+      "text": "Is the list price realised?",
+      "children": [
+       "Who approves discounts above policy?",
+       "Do incentives reward margin or volume?",
+       "Are rebates earned or automatic?"
+      ]
+     },
+     {
+      "text": "Is cost-to-serve recovered?",
+      "children": [
+       "Do small orders pay for handling?",
+       "Is freight passed through?"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "kpi_tiles",
+   "tracker": "Performance",
+   "sticker": "Illustrative",
+   "title": "Early deal-desk results show discount compression without volume loss in the pilot region",
+   "source": "Pilot region South, Sep 2026 vs Sep 2025",
+   "content": {
+    "tiles": [
+     {
+      "label": "Realised discount",
+      "value": "14.2%",
+      "delta": "2.8 pts vs prior year",
+      "delta_dir": "down",
+      "good": true
+     },
+     {
+      "label": "Order volume",
+      "value": "+1.4%",
+      "delta": "in line with market",
+      "delta_dir": "up",
+      "good": true
+     },
+     {
+      "label": "Quote turnaround",
+      "value": "3.1 h",
+      "delta": "0.6 h slower",
+      "delta_dir": "up",
+      "good": false
+     }
+    ],
+    "commentary": [
+     "Discount compression comes mostly from the long tail, as the diagnostic predicted",
+     "Turnaround is slower but within the 4-hour service level",
+     "Pilot is too short to rule out delayed volume loss; review again in December"
+    ]
+   }
+  },
+  {
+   "archetype": "marimekko",
+   "tracker": "Market structure",
+   "sticker": "Illustrative",
+   "title": "Enterprise is two-thirds of the market and the leader's share there is twice its share among small businesses",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "chart_title": "Market by customer segment and vendor share",
+    "unit": "USD bn, 2026E",
+    "size_format": "0.0",
+    "focus": "Leader",
+    "columns": [
+     {
+      "label": "Enterprise",
+      "size": 3.2,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 46
+       },
+       {
+        "label": "Challenger A",
+        "value": 24
+       },
+       {
+        "label": "Challenger B",
+        "value": 12
+       },
+       {
+        "label": "Others",
+        "value": 18
+       }
+      ]
+     },
+     {
+      "label": "Mid-market",
+      "size": 1.0,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 31
+       },
+       {
+        "label": "Challenger A",
+        "value": 27
+       },
+       {
+        "label": "Challenger B",
+        "value": 17
+       },
+       {
+        "label": "Others",
+        "value": 25
+       }
+      ]
+     },
+     {
+      "label": "Small business",
+      "size": 0.6,
+      "segments": [
+       {
+        "label": "Leader",
+        "value": 23
+       },
+       {
+        "label": "Challenger A",
+        "value": 21
+       },
+       {
+        "label": "Challenger B",
+        "value": 22
+       },
+       {
+        "label": "Others",
+        "value": 34
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "market_map",
+   "tracker": "Landscape",
+   "title": "More than 30 vendors compete across six categories, but only three operate in more than two of them",
+   "note": "Vendor names are fictional placeholders",
+   "content": {
+    "categories": [
+     {
+      "name": "IDE assistants",
+      "players": [
+       "Northwind",
+       "Contoso Code",
+       "Fabrikam AI",
+       "Tailspin",
+       "Litware"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Review agents",
+      "players": [
+       "Northwind",
+       "Proseware",
+       "Adatum",
+       "Wingtip"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Test generation",
+      "players": [
+       "Contoso Code",
+       "Lucerne",
+       "Woodgrove",
+       "Fourth Coffee"
+      ]
+     },
+     {
+      "name": "Migration",
+      "players": [
+       "Alpine Ski",
+       "Margie",
+       "Trey Research"
+      ]
+     },
+     {
+      "name": "Orchestration",
+      "players": [
+       "Northwind",
+       "Relecloud",
+       "Coho",
+       "Humongous",
+       "Datum"
+      ],
+      "highlight": [
+       "Northwind"
+      ]
+     },
+     {
+      "name": "Evaluation",
+      "players": [
+       "Graphic Design Inst.",
+       "Blue Yonder",
+       "Fabrikam AI"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "market_sizing",
+   "tracker": "Market",
+   "title": "Helix addresses a EUR 1.9bn serviceable market and can realistically win EUR 0.4bn by FY30",
+   "source": "Industry association data; team analysis",
+   "content": {
+    "levels": [
+     {
+      "name": "TAM",
+      "long_name": "Total addressable market",
+      "value": "EUR 6.2bn",
+      "description": "European industrial couplings and related services, all customer sizes"
+     },
+     {
+      "name": "SAM",
+      "long_name": "Serviceable addressable market",
+      "value": "EUR 1.9bn",
+      "description": "DACH and Nordics, segments Helix serves with today's portfolio"
+     },
+     {
+      "name": "SOM",
+      "long_name": "Serviceable obtainable market",
+      "value": "EUR 0.4bn",
+      "description": "Share achievable by FY30 at current capacity and channel coverage"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "maturity_heatmap",
+   "tracker": "Capability assessment",
+   "title": "Commercial maturity is uneven: strong in product data, weakest in deal governance and incentive design",
+   "content": {
+    "dimensions": [
+     "DACH",
+     "Nordics",
+     "UK",
+     "Group"
+    ],
+    "capabilities": [
+     {
+      "name": "Product and price data",
+      "scores": [
+       4,
+       4,
+       3,
+       4
+      ]
+     },
+     {
+      "name": "Deal governance",
+      "scores": [
+       1,
+       2,
+       1,
+       1
+      ]
+     },
+     {
+      "name": "Price analytics",
+      "scores": [
+       2,
+       2,
+       1,
+       2
+      ]
+     },
+     {
+      "name": "Incentive design",
+      "scores": [
+       1,
+       1,
+       2,
+       1
+      ]
+     },
+     {
+      "name": "Customer value insight",
+      "scores": [
+       3,
+       2,
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "source": "Management interviews and process review, Sep 2026",
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "opener",
+   "dark": true,
+   "transition": "morph",
+   "content": {
+    "number": 3,
+    "title": "What it takes to win",
+    "subtitle": "Three moves for the next 18 months"
+   }
+  },
+  {
+   "archetype": "options",
+   "tracker": "Operating model",
+   "title": "A central deal desk with regional pricing analysts balances control and speed better than the alternatives",
+   "content": {
+    "criteria": [
+     "Discount control",
+     "Speed of approval",
+     "Cost to run",
+     "Fit with sales culture",
+     "Time to launch"
+    ],
+    "options": [
+     {
+      "name": "Status quo",
+      "scores": [
+       0,
+       4,
+       4,
+       3,
+       4
+      ],
+      "verdict": "Reject"
+     },
+     {
+      "name": "Central deal desk",
+      "scores": [
+       4,
+       2,
+       2,
+       2,
+       3
+      ],
+      "verdict": "Consider"
+     },
+     {
+      "name": "Central desk + regional analysts",
+      "scores": [
+       4,
+       3,
+       2,
+       3,
+       3
+      ],
+      "recommended": true,
+      "verdict": "Recommend"
+     },
+     {
+      "name": "Fully regional",
+      "scores": [
+       2,
+       4,
+       1,
+       4,
+       2
+      ],
+      "verdict": "Reject"
+     }
+    ],
+    "verdict": true
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "org_chart",
+   "tracker": "Organisation",
+   "title": "A Head of Pricing reporting to the CCO owns the deal desk, analytics and price-list management",
+   "content": {
+    "root": {
+     "name": "Chief Commercial Officer",
+     "role": "Executive sponsor",
+     "children": [
+      {
+       "name": "Head of Pricing",
+       "role": "New role",
+       "children": [
+        {
+         "name": "Deal desk lead"
+        },
+        {
+         "name": "Pricing analyst DACH"
+        },
+        {
+         "name": "Pricing analyst Nordics"
+        }
+       ]
+      },
+      {
+       "name": "Sales Director DACH",
+       "children": [
+        {
+         "name": "Key accounts"
+        },
+        {
+         "name": "Field sales"
+        }
+       ]
+      },
+      {
+       "name": "Sales Director Nordics",
+       "children": [
+        {
+         "name": "Field sales"
+        }
+       ]
+      },
+      {
+       "name": "Commercial Finance",
+       "children": [
+        {
+         "name": "Controlling"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "pricing_ladder",
+   "tracker": "Price architecture",
+   "title": "A three-tier service ladder captures willingness to pay that the single bundled offer leaves on the table",
+   "content": {
+    "tiers": [
+     {
+      "name": "Essential",
+      "price": "EUR 0",
+      "unit": "included with product",
+      "features": [
+       "Standard delivery 5 days",
+       "Online documentation"
+      ]
+     },
+     {
+      "name": "Professional",
+      "price": "EUR 1.9k",
+      "unit": "per year per site",
+      "features": [
+       "Delivery in 48 hours",
+       "Named service contact",
+       "Annual on-site check"
+      ],
+      "highlight": true
+     },
+     {
+      "name": "Enterprise",
+      "price": "EUR 6.5k",
+      "unit": "per year per site",
+      "features": [
+       "Delivery in 24 hours",
+       "Predictive maintenance",
+       "Consignment stock"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "process",
+   "tracker": "Deal desk",
+   "title": "The deal desk adds one approval step for discounts above 12% without slowing standard quotes",
+   "content": {
+    "steps": [
+     {
+      "title": "Quote",
+      "points": [
+       "Sales rep builds quote in CPQ (configure, price, quote) tool",
+       "Standard discount up to 12% auto-approved"
+      ]
+     },
+     {
+      "title": "Flag",
+      "points": [
+       "Discount above 12% routes to deal desk",
+       "Price waterfall shown on screen"
+      ]
+     },
+     {
+      "title": "Review",
+      "points": [
+       "Deal desk decides within 4 working hours",
+       "Escalates above 20% to sales director"
+      ],
+      "highlight": true
+     },
+     {
+      "title": "Approve",
+      "points": [
+       "Approval logged with rationale",
+       "Conditions recorded on the quote"
+      ]
+     },
+     {
+      "title": "Learn",
+      "points": [
+       "Monthly review of approved exceptions",
+       "Policy thresholds adjusted quarterly"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "product_frame",
+   "tracker": "Product",
+   "title": "The review dashboard shows managers where agent changes land and how often they are accepted",
+   "content": {
+    "frame": "browser",
+    "url": "app.northwind.example/review",
+    "image": "assets/sample-screenshot.png",
+    "callouts": [
+     {
+      "title": "Acceptance rate by team",
+      "text": "Weekly trend, drillable to repository"
+     },
+     {
+      "title": "Policy alerts",
+      "text": "Changes touching protected paths"
+     },
+     {
+      "title": "Time saved",
+      "text": "Estimated hours per sprint"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "quote",
+   "content": {
+    "text": "We stopped asking whether the agent writes good code. We now ask whether our review process can keep up with it.",
+    "who": "Vice President, Engineering",
+    "role": "Fintech, 900 engineers (illustrative)"
+   }
+  },
+  {
+   "archetype": "raci",
+   "tracker": "Governance",
+   "title": "Each pricing decision has exactly one accountable owner, removing today's escalation loops",
+   "content": {
+    "roles": [
+     "CCO",
+     "Head of Pricing",
+     "Sales Director",
+     "Deal desk",
+     "Finance"
+    ],
+    "activities": [
+     {
+      "name": "Set annual list prices",
+      "assignments": [
+       "A",
+       "R",
+       "C",
+       "I",
+       "C"
+      ]
+     },
+     {
+      "name": "Approve discount 12-20%",
+      "assignments": [
+       "I",
+       "A",
+       "C",
+       "R",
+       "I"
+      ]
+     },
+     {
+      "name": "Approve discount above 20%",
+      "assignments": [
+       "I",
+       "C",
+       "A",
+       "R",
+       "I"
+      ]
+     },
+     {
+      "name": "Report price realisation",
+      "assignments": [
+       "I",
+       "A",
+       "I",
+       "C",
+       "R"
+      ]
+     },
+     {
+      "name": "Design sales incentives",
+      "assignments": [
+       "A",
+       "C",
+       "R",
+       "I",
+       "C"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "risk_register",
+   "tracker": "Risks",
+   "title": "Volume loss in the long tail is the highest-rated risk and needs a churn trigger before roll-out",
+   "content": {
+    "rows": [
+     {
+      "risk": "Small accounts churn after surcharge",
+      "impact": "High",
+      "likelihood": "Medium",
+      "mitigation": "Pilot first; churn trigger at 3% stops roll-out",
+      "owner": "Head of Pricing",
+      "status": "A",
+      "status_label": "Open"
+     },
+     {
+      "risk": "Sales force resists deal desk",
+      "impact": "Medium",
+      "likelihood": "High",
+      "mitigation": "Co-design thresholds with sales directors; quick-win stories",
+      "owner": "CCO",
+      "status": "A",
+      "status_label": "Open"
+     },
+     {
+      "risk": "CPQ routing not ready for go-live",
+      "impact": "Medium",
+      "likelihood": "Low",
+      "mitigation": "Manual email routing as fallback",
+      "owner": "IT lead",
+      "status": "G",
+      "status_label": "Mitigated"
+     },
+     {
+      "risk": "Works council delays incentive change",
+      "impact": "High",
+      "likelihood": "Medium",
+      "mitigation": "Early consultation; FY28 effective date",
+      "owner": "HR Director",
+      "status": "R",
+      "status_label": "Escalated"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "roadmap",
+   "tracker": "Implementation",
+   "title": "The programme delivers run-rate benefit by Q3 2027 if the deal desk launches in January",
+   "content": {
+    "periods": [
+     "Q4 26",
+     "Q1 27",
+     "Q2 27",
+     "Q3 27",
+     "Q4 27"
+    ],
+    "today": 0.5,
+    "rows": [
+     {
+      "workstream": "Deal desk",
+      "bars": [
+       {
+        "start": 0.4,
+        "end": 1.2,
+        "label": "Design"
+       },
+       {
+        "start": 1.2,
+        "end": 4.9,
+        "label": "Operate and refine",
+        "color": "blue"
+       }
+      ],
+      "milestones": [
+       {
+        "at": 1.2,
+        "label": "Go-live"
+       }
+      ]
+     },
+     {
+      "workstream": "List-price reset",
+      "bars": [
+       {
+        "start": 0.6,
+        "end": 2.0,
+        "label": "Value mapping"
+       },
+       {
+        "start": 2.0,
+        "end": 2.6,
+        "label": "Launch",
+        "color": "accent"
+       }
+      ],
+      "milestones": [
+       {
+        "at": 2.6,
+        "label": "New list"
+       }
+      ]
+     },
+     {
+      "workstream": "Small-order surcharge",
+      "bars": [
+       {
+        "start": 0.5,
+        "end": 1.0,
+        "label": "Pilot"
+       },
+       {
+        "start": 1.0,
+        "end": 1.6,
+        "label": "Roll-out",
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "workstream": "Incentive redesign",
+      "bars": [
+       {
+        "start": 1.0,
+        "end": 2.9,
+        "label": "Design and consult works council"
+       },
+       {
+        "start": 3.0,
+        "end": 4.9,
+        "label": "FY28 plan",
+        "color": "sky"
+       }
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "s_curve",
+   "tracker": "Adoption",
+   "sticker": "Illustrative",
+   "title": "Agentic coding is leaving the early-adopter phase; the steepest part of the curve starts in 2027",
+   "source": "Illustrative diffusion model",
+   "content": {
+    "chart_title": "Share of professional developers using agents weekly",
+    "unit": "%",
+    "categories": [
+     "2023",
+     "2024",
+     "2025",
+     "2026",
+     "2027",
+     "2028",
+     "2029",
+     "2030"
+    ],
+    "values": [
+     0.02,
+     0.05,
+     0.11,
+     0.22,
+     0.4,
+     0.58,
+     0.7,
+     0.77
+    ],
+    "phases": [
+     {
+      "label": "Early adopters",
+      "from": "2023",
+      "to": "2025"
+     },
+     {
+      "label": "Early majority",
+      "from": "2026",
+      "to": "2027",
+      "current": true
+     },
+     {
+      "label": "Late majority",
+      "from": "2028",
+      "to": "2030"
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "segmentation",
+   "tracker": "Customer segmentation",
+   "title": "Two of five segments combine above-average growth with margin headroom and should receive pricing focus first",
+   "source": "CRM data FY25; customer survey (n = 214)",
+   "content": {
+    "attributes": [
+     "Revenue (EUR m)",
+     "Growth p.a.",
+     "Gross margin",
+     "Price sensitivity"
+    ],
+    "segments": [
+     {
+      "name": "OEM (original equipment manufacturer) key accounts",
+      "values": [
+       "142",
+       "4%",
+       "31%",
+       "High"
+      ],
+      "heat": [
+       5,
+       2,
+       2,
+       5
+      ],
+      "priority": "Medium"
+     },
+     {
+      "name": "Mid-size OEMs",
+      "values": [
+       "88",
+       "9%",
+       "37%",
+       "Medium"
+      ],
+      "heat": [
+       4,
+       4,
+       3,
+       3
+      ],
+      "priority": "High"
+     },
+     {
+      "name": "Distributors",
+      "values": [
+       "76",
+       "3%",
+       "34%",
+       "High"
+      ],
+      "heat": [
+       3,
+       1,
+       3,
+       5
+      ],
+      "priority": "Low"
+     },
+     {
+      "name": "Aftermarket service",
+      "values": [
+       "41",
+       "12%",
+       "46%",
+       "Low"
+      ],
+      "heat": [
+       2,
+       5,
+       5,
+       1
+      ],
+      "priority": "High"
+     },
+     {
+      "name": "Small direct accounts",
+      "values": [
+       "38",
+       "2%",
+       "28%",
+       "Medium"
+      ],
+      "heat": [
+       1,
+       1,
+       1,
+       3
+      ],
+      "priority": "Low"
+     }
+    ],
+    "heat_labels": [
+     "Low",
+     "",
+     "",
+     "",
+     "High"
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "slope",
+   "tracker": "Buyer priorities",
+   "sticker": "Illustrative",
+   "title": "Security and governance overtook raw code quality as the top buying criterion within a year",
+   "source": "Illustrative survey, n = 400 engineering leaders",
+   "content": {
+    "chart_title": "Share of buyers ranking criterion top three",
+    "unit": "%",
+    "left_label": "2025",
+    "right_label": "2026",
+    "number_format": "0%",
+    "items": [
+     {
+      "label": "Security and governance",
+      "start": 0.38,
+      "end": 0.71,
+      "focus": true
+     },
+     {
+      "label": "Code quality",
+      "start": 0.66,
+      "end": 0.58
+     },
+     {
+      "label": "Price per seat",
+      "start": 0.52,
+      "end": 0.44
+     },
+     {
+      "label": "IDE coverage",
+      "start": 0.41,
+      "end": 0.36
+     },
+     {
+      "label": "Agent autonomy",
+      "start": 0.18,
+      "end": 0.33
+     }
+    ],
+    "takeaways": [
+     "Governance nearly doubled in importance",
+     "Price matters less once productivity gains are measured"
+    ]
+   }
+  },
+  {
+   "archetype": "small_multiples",
+   "tracker": "Regions",
+   "sticker": "Illustrative",
+   "title": "Adoption is rising in every region, but the EU lags the US by roughly four quarters",
+   "source": "Illustrative data for layout testing",
+   "content": {
+    "kind": "line",
+    "categories": [
+     "Q3 25",
+     "Q4 25",
+     "Q1 26",
+     "Q2 26"
+    ],
+    "number_format": "0%",
+    "labels": true,
+    "panels": [
+     {
+      "title": "US",
+      "values": [
+       0.42,
+       0.48,
+       0.55,
+       0.61
+      ],
+      "focus": true
+     },
+     {
+      "title": "UK",
+      "values": [
+       0.35,
+       0.4,
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "title": "EU",
+      "values": [
+       0.22,
+       0.27,
+       0.33,
+       0.38
+      ]
+     },
+     {
+      "title": "India",
+      "values": [
+       0.3,
+       0.37,
+       0.45,
+       0.52
+      ]
+     },
+     {
+      "title": "Japan",
+      "values": [
+       0.15,
+       0.18,
+       0.22,
+       0.26
+      ]
+     },
+     {
+      "title": "Brazil",
+      "values": [
+       0.18,
+       0.22,
+       0.27,
+       0.31
+      ]
+     },
+     {
+      "title": "Canada",
+      "values": [
+       0.33,
+       0.38,
+       0.43,
+       0.47
+      ]
+     },
+     {
+      "title": "Australia",
+      "values": [
+       0.29,
+       0.33,
+       0.38,
+       0.42
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "archetype": "stack",
+   "tracker": "Architecture",
+   "title": "Value migrates up the stack: the orchestration layer captures margin that the model layer competes away",
+   "content": {
+    "layers": [
+     {
+      "name": "Workflow apps",
+      "text": "Review, testing, migration",
+      "icon": "layout-dashboard",
+      "items": [
+       "Code review",
+       "Test generation",
+       "Migrations",
+       "Incident fixes"
+      ]
+     },
+     {
+      "name": "Orchestration",
+      "text": "Agents, context, policy",
+      "icon": "workflow",
+      "highlight": true,
+      "items": [
+       "Agent runtime",
+       "Context retrieval",
+       "Policy and audit",
+       "Evaluation"
+      ]
+     },
+     {
+      "name": "Models",
+      "text": "Frontier and open",
+      "icon": "cpu",
+      "items": [
+       "Frontier APIs",
+       "Open-weight models",
+       "Fine-tuned small models"
+      ]
+     },
+     {
+      "name": "Infrastructure",
+      "text": "Compute and data",
+      "icon": "server",
+      "items": [
+       "GPU (graphics processor) cloud",
+       "Vector stores",
+       "CI runners"
+      ]
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "status_report",
+   "tracker": "Steering committee",
+   "title": "Programme is on track overall; payroll TSA exit and incentive redesign need steering decisions today",
+   "content": {
+    "rows": [
+     {
+      "workstream": "Deal desk",
+      "status": "G",
+      "status_label": "On track",
+      "progress": [
+       "Lead appointed",
+       "Thresholds agreed"
+      ],
+      "next_steps": [
+       "CPQ routing test"
+      ],
+      "decisions": ""
+     },
+     {
+      "workstream": "List-price reset",
+      "status": "G",
+      "status_label": "On track",
+      "progress": [
+       "220 hero SKUs selected"
+      ],
+      "next_steps": [
+       "12 value interviews"
+      ],
+      "decisions": ""
+     },
+     {
+      "workstream": "Incentive redesign",
+      "status": "A",
+      "status_label": "At risk",
+      "progress": [
+       "Draft plan shared with HR"
+      ],
+      "next_steps": [
+       "Works council briefing"
+      ],
+      "decisions": "Approve FY28 effective date"
+     },
+     {
+      "workstream": "Payroll TSA exit",
+      "status": "R",
+      "status_label": "Off track",
+      "progress": [
+       "Provider shortlist delayed"
+      ],
+      "next_steps": [
+       "Final RFP (request for proposal) in 2 weeks"
+      ],
+      "decisions": "Approve 3-month TSA extension option"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "tracker",
+   "tracker": "Capability assessment",
+   "title": "Pricing capabilities lag peers most in governance and analytics, where Helix scores below partial maturity",
+   "content": {
+    "columns": [
+     "Strategy",
+     "Governance",
+     "Analytics",
+     "Tools",
+     "Skills"
+    ],
+    "rows": [
+     {
+      "label": "Helix (today)",
+      "scores": [
+       2,
+       1,
+       1,
+       2,
+       2
+      ],
+      "comment": "Policy exists but is not enforced"
+     },
+     {
+      "label": "Peer median",
+      "scores": [
+       3,
+       3,
+       2,
+       3,
+       2
+      ],
+      "comment": "Deal desks common at > EUR 300m revenue"
+     },
+     {
+      "label": "Best practice",
+      "scores": [
+       4,
+       4,
+       4,
+       3,
+       3
+      ],
+      "comment": "Price waterfall reviewed monthly"
+     },
+     {
+      "label": "Helix (target FY27)",
+      "scores": [
+       3,
+       4,
+       3,
+       3,
+       3
+      ],
+      "comment": "Achievable with deal desk and dashboard"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "tsa_map",
+   "tracker": "Carve-out",
+   "title": "Three of five TSA (transitional service agreement) services exit within 12 months; IT and payroll need the full 18-month term",
+   "content": {
+    "rows": [
+     {
+      "function": "IT infrastructure",
+      "services": "Data centre hosting, network, end-user support",
+      "provider": "Parent",
+      "duration": "18 months",
+      "exit_plan": "Migrate to managed cloud provider by M15",
+      "status": "A",
+      "status_label": "At risk"
+     },
+     {
+      "function": "ERP",
+      "services": "SAP instance and support",
+      "provider": "Parent",
+      "duration": "12 months",
+      "exit_plan": "Clone-and-carve SAP instance in M9",
+      "status": "G",
+      "status_label": "On track"
+     },
+     {
+      "function": "Payroll",
+      "services": "Payroll processing, 1,400 employees",
+      "provider": "Parent",
+      "duration": "18 months",
+      "exit_plan": "Outsource to payroll provider; parallel run M16-M17",
+      "status": "R",
+      "status_label": "Off track"
+     },
+     {
+      "function": "Treasury",
+      "services": "Cash pooling, FX",
+      "provider": "Parent",
+      "duration": "6 months",
+      "exit_plan": "Stand-alone banking set up",
+      "status": "G",
+      "status_label": "On track"
+     },
+     {
+      "function": "Procurement",
+      "services": "Indirect spend contracts",
+      "provider": "Parent",
+      "duration": "9 months",
+      "exit_plan": "Novate top 30 contracts",
+      "status": "G",
+      "status_label": "On track"
+     }
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "two_by_two",
+   "tracker": "Lever prioritisation",
+   "title": "Deal-desk governance and the small-order surcharge combine high impact with low execution effort",
+   "content": {
+    "x_axis": {
+     "label": "Ease of implementation",
+     "low": "Hard",
+     "high": "Easy"
+    },
+    "y_axis": {
+     "label": "EBITDA impact",
+     "low": "Low",
+     "high": "High"
+    },
+    "quadrants": [
+     {
+      "title": "Plan carefully"
+     },
+     {
+      "title": "Quick wins",
+      "highlight": true
+     },
+     {
+      "title": "Deprioritise"
+     },
+     {
+      "title": "Opportunistic"
+     }
+    ],
+    "items": [
+     {
+      "label": "Deal desk",
+      "x": 0.78,
+      "y": 0.82,
+      "highlight": true
+     },
+     {
+      "label": "Small-order surcharge",
+      "x": 0.72,
+      "y": 0.62,
+      "highlight": true
+     },
+     {
+      "label": "List-price reset",
+      "x": 0.32,
+      "y": 0.78
+     },
+     {
+      "label": "Rebate redesign",
+      "x": 0.22,
+      "y": 0.4
+     },
+     {
+      "label": "Freight pass-through",
+      "x": 0.66,
+      "y": 0.28
+     }
+    ],
+    "takeaways": [
+     "Start with the two quick wins in Q1",
+     "List-price reset needs SKU-level value mapping first; launch in Q2"
+    ]
+   },
+   "sticker": "Illustrative"
+  },
+  {
+   "archetype": "value_bridge",
+   "tracker": "Value creation",
+   "sticker": "Illustrative",
+   "title": "The three pricing levers lift EBITDA (earnings before interest, taxes, depreciation and amortisation) from EUR 41m to EUR 54m at run-rate",
+   "source": "Team analysis; run-rate FY28",
+   "content": {
+    "chart_title": "EBITDA bridge",
+    "unit": "EUR m (axis starts at 30)",
+    "start": {
+     "label": "FY26 LE",
+     "value": 41.0
+    },
+    "levers": [
+     {
+      "label": "Deal desk",
+      "value": 6.5
+     },
+     {
+      "label": "List-price reset",
+      "value": 4.8
+     },
+     {
+      "label": "Small-order surcharge",
+      "value": 2.7
+     },
+     {
+      "label": "Volume risk",
+      "value": -1.0
+     }
+    ],
+    "end": {
+     "label": "FY28 run-rate"
+    },
+    "takeaways": [
+     "Deal desk contributes almost half of the uplift",
+     "Volume risk assumes 1.5% churn in the long tail",
+     "One-off costs of EUR 2.1m excluded"
+    ],
+    "axis_min": 30
+   }
+  },
+  {
+   "archetype": "waterfall",
+   "tracker": "Margin diagnostic",
+   "title": "Price erosion explains 2.2 of the 3.1-point gross margin decline; mix and input costs explain the rest",
+   "source": "Helix management accounts FY23 and FY26 YTD",
+   "content": {
+    "chart_title": "Gross margin bridge FY23 to FY26 YTD",
+    "unit": "% of revenue",
+    "steps": [
+     {
+      "label": "FY23",
+      "value": 38.4,
+      "total": true
+     },
+     {
+      "label": "Discount",
+      "value": -2.2
+     },
+     {
+      "label": "Mix",
+      "value": -0.9
+     },
+     {
+      "label": "Input costs",
+      "value": -0.6
+     },
+     {
+      "label": "Productivity",
+      "value": 0.6
+     },
+     {
+      "label": "FY26 YTD",
+      "value": 35.3,
+      "total": true
+     }
+    ],
+    "takeaways": [
+     "Discount is the largest single driver and the most controllable",
+     "Productivity gains offset the input-cost headwind"
+    ]
+   },
+   "sticker": "Illustrative"
+  }
+ ]
+}

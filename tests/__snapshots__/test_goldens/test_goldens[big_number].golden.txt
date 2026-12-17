@@ -8,7 +8,7 @@ parts: 38
 
 === docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
 
-=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+=== docProps/core.xml (sha256 6842ef821b7af710d9b003a87feda66eb6c06f605d1732cc47e08c852c7d6ff3, 833 bytes)
 
 === docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
 

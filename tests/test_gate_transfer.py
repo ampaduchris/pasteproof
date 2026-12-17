@@ -319,7 +319,7 @@ def test_gate_exits_1_on_error_and_0_on_warning(tmp_path):
 
 @pytest.mark.req("REQ-061")
 def test_sample_deck_passes_gate_1(tmp_path):
-    """The sample deck of session 2.7 does not exist yet. This one holds every archetype, from the three examples."""
+    """REQ-061: the sample deck holds all 44 archetypes and raises nothing in Gate 1."""
     spec = sample_deck_spec()
     assert len(spec["slides"]) == 44
     out = tmp_path / "sample.pptx"
