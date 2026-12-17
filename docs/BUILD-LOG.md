@@ -11,6 +11,7 @@ Append-only. Read first, written last. One row per session.
 | 2026-12-16 | 2.5 | Sonnet 5.5 | high (app session record) | 40 (from the timer hook start 15:56:23Z) | V1-V6 PASS | 9 | https://github.com/ampaduchris/pasteproof/pull/6 |
 | 2026-12-16 | 2.5b | Sonnet 5.5 | high (app session record) | 55 (from the timer hook start 16:39:41Z) | V1-V6 PASS | 13 | https://github.com/ampaduchris/pasteproof/pull/7 |
 | 2026-12-17 | 2.6 | Sonnet 5.5 | medium (app session record) | 735 wall clock from the timer hook start 2026-12-16T19:04:38Z, mostly waiting on the owner; active time not measured | V1-V6 PASS | 14 | https://github.com/ampaduchris/pasteproof/pull/8 |
+| 2026-12-17 | 2.7 | Sonnet 5.5 | medium (app session record) | 28 (from the timer hook start 13:14:43Z) | V1-V6 PASS | 13 | https://github.com/ampaduchris/pasteproof/pull/9 |
 
 CI Python versions chosen in session 2.1: 3.11, 3.12, 3.13. Python 3.14 not included; wheel availability for every dependency not checked. Runner: ubuntu-24.04.
 
