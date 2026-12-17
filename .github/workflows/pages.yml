@@ -24,6 +24,18 @@ jobs:
     container:
       image: ubuntu@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
     steps:
+      - name: Install LibreOffice, poppler and the substitute fonts
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends ca-certificates curl \
+            libreoffice-impress=4:24.2.7-0ubuntu0.24.04.7 poppler-utils=24.02.0-1ubuntu9.11 fonts-liberation=1:2.1.5-3
+          mkdir -p /usr/local/share/fonts/gelasio
+          curl -sSfL -o /usr/local/share/fonts/gelasio/Gelasio-wght.ttf "https://raw.githubusercontent.com/google/fonts/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/gelasio/Gelasio%5Bwght%5D.ttf"
+          echo "4daecea457258c9ebeb8bc99ed3fd24353618bfad3ea4b93fa0b5d0468fc04e4  /usr/local/share/fonts/gelasio/Gelasio-wght.ttf" | sha256sum -c -
+          fc-cache -f
+          soffice --version
+          fc-match Georgia
+          fc-match Arial
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
