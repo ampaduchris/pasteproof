@@ -35,6 +35,7 @@ def _deck(path, kind: str):
         shape = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(1), Inches(1), Inches(7), Inches(2))
         shape.fill.solid()
         shape.fill.fore_color.rgb = RGBColor(0x0B, 0x1F, 0x3A)
+        shape.line.fill.background()  # an autoshape's outline is the theme's accent unless it is switched off
         box = slide.shapes.add_textbox(Inches(0.5), Inches(4), Inches(9), Inches(2))
         box.text_frame.word_wrap = True
         run = box.text_frame.paragraphs[0].add_run()
