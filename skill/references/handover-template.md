@@ -26,7 +26,7 @@ Copy this into a handover .md. Fields marked **required** trigger a question whe
 ## Format
 - Deck title and author (author is written into file and chart workbook properties)
 - Brand colours (optional): hex codes for navy / accent; default house palette
-- Shape language (optional): square (MBB, default) | rounded (tech)
+- Shape language (optional): square (consulting, default) | rounded (tech)
 - Screenshots or product images (optional): file paths for product_frame slides
 - Stickers (optional): Draft | Preliminary | Illustrative | For discussion
 - Acronyms the audience knows (optional): these are not flagged for expansion
