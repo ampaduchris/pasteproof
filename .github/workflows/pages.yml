@@ -1,0 +1,60 @@
+name: pages
+
+# The gallery: the sample deck, rendered in the pinned image, one picture per archetype (REQ-154).
+# Pull requests build it so that it is seen to work. Only a push to main deploys it.
+
+on:
+  pull_request:
+    paths: ["skill/examples/**", "scripts/make_gallery.py", "scripts/gallery_page.html", "src/**", ".github/workflows/pages.yml"]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    container:
+      image: ubuntu@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          python-version: "3.13"
+      - name: Install from the lockfile
+        run: uv sync --locked
+      - name: Build the sample deck
+        run: |
+          mkdir -p /tmp/gallery
+          uv run --locked pasteproof build skill/examples/sample-deck.json -o /tmp/gallery/sample-deck.pptx
+      - name: Render it
+        run: uv run --locked pasteproof render /tmp/gallery/sample-deck.pptx --out /tmp/gallery/render --dpi 110 > /dev/null
+      - name: Build the page
+        run: uv run --locked python scripts/make_gallery.py --pictures /tmp/gallery/render --out site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
