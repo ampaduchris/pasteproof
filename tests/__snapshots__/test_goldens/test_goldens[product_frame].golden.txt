@@ -14,7 +14,7 @@ parts: 39
 
 === ppt/_rels/presentation.xml.rels (sha256 874aafcfc8d9e9ab6008796f849ac59bb28b92a1e068e0d75524450af46702fe, 1137 bytes)
 
-=== ppt/media/image1.png (sha256 b0c7bc3d2af00db68d642a8fa8fde2440779a6e3cae1c642799d798e95ff1716, 9241 bytes)
+=== ppt/media/image1.png (sha256 99db986f4f2cb5fa3d28e637c49a322bae617e1a6aa28235e350dd01b4a683bc, 9746 bytes)
 
 === ppt/presProps.xml (sha256 b42af61236cda9ea4d781f60908296da476489b2828df32fc9625d996808087b, 649 bytes)
 
