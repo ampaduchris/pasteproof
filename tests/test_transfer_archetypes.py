@@ -103,7 +103,16 @@ def test_transfer_extraction(archetype, rendered):
         if has_chart:
             continue  # charts are compared by structure (REQ-091)
         px = R.inch_box_to_pixels(box)
-        share = R.differing_share(source.crop(px), Image.open(tgt[i]).convert("RGB").crop(px))
+        # In the source, other components may lie over this one (a full-slide background under the text). Their
+        # pixels are not this component's, so they are masked in both pictures (DEV-016).
+        mask = []
+        for j, other in enumerate(m["boxes"]):
+            if j != i:
+                o = R.inch_box_to_pixels(other)
+                inter = (max(o[0], px[0]) - px[0], max(o[1], px[1]) - px[1], min(o[2], px[2]) - px[0], min(o[3], px[3]) - px[1])
+                if inter[2] > inter[0] and inter[3] > inter[1]:
+                    mask.append(inter)
+        share = R.differing_share(source.crop(px), Image.open(tgt[i]).convert("RGB").crop(px), mask)
         if share > R.TRANSFER_SHARE:
             worst.append(f"component {i + 1} at {box}: {share:.2%}")
     assert not worst, f"{archetype}: pixels differ more than {R.TRANSFER_SHARE:.1%} in " + "; ".join(worst)
