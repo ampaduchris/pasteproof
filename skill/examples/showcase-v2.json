@@ -1,7 +1,7 @@
 {
  "deck": {
-  "title": "v2 showcase: MBB chart grammar, tech diagrams, live mode",
-  "author": "Chris Ampadu",
+  "title": "Chart grammar, tech diagrams and live mode",
+  "author": "Commercial Strategy",
   "density": "pre-read",
   "lang": "en-GB",
   "shapes": "square",
@@ -592,7 +592,8 @@
      "Each turn lowers the cost of the next customer",
      "Challengers need a data source the leader lacks"
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "stack",
@@ -644,7 +645,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "market_map",
@@ -717,7 +719,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "funnel",
@@ -840,7 +843,8 @@
       "label": "Agents in CI"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "comparison",
@@ -902,7 +906,8 @@
       ]
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "product_frame",
@@ -926,7 +931,8 @@
       "text": "Estimated hours per sprint"
      }
     ]
-   }
+   },
+   "sticker": "Illustrative"
   },
   {
    "archetype": "opener",

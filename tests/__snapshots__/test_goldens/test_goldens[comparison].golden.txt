@@ -8,7 +8,7 @@ parts: 38
 
 === docProps/app.xml (sha256 77fbd43c41b96be9a40d41a267cd83108a274ee5860675dfb543828472d76867, 1133 bytes)
 
-=== docProps/core.xml (sha256 b381101cc9144876ba0627986f3eaf26bcac51ce0a7ce4ac5aa9688cb5011988, 833 bytes)
+=== docProps/core.xml (sha256 6842ef821b7af710d9b003a87feda66eb6c06f605d1732cc47e08c852c7d6ff3, 833 bytes)
 
 === docProps/thumbnail.jpeg (sha256 116f9aa8ea038e39ef47ee99a23592ab569cf77feafecd0a30e222369e931d25, 4067 bytes)
 
@@ -153,7 +153,71 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="3" name="Title"/>
+          <p:cNvPr id="3" name="Sticker"/>
+          <p:cNvSpPr/>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="10756087" y="265176"/>
+            <a:ext cx="932688" cy="246888"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525" cap="flat">
+            <a:solidFill>
+              <a:srgbClr val="595959"/>
+            </a:solidFill>
+            <a:prstDash val="solid"/>
+            <a:miter lim="800000"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="square" lIns="54864" tIns="18288" rIns="54864" bIns="18288" rtlCol="0" anchor="ctr" anchorCtr="0">
+            <a:noAutofit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" rtl="0" marL="0" indent="0">
+              <a:lnSpc>
+                <a:spcPct val="100000"/>
+              </a:lnSpc>
+              <a:spcBef>
+                <a:spcPts val="0"/>
+              </a:spcBef>
+              <a:spcAft>
+                <a:spcPts val="0"/>
+              </a:spcAft>
+              <a:buNone/>
+            </a:pPr>
+            <a:r>
+              <a:rPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+                <a:solidFill>
+                  <a:srgbClr val="595959"/>
+                </a:solidFill>
+                <a:latin typeface="Arial"/>
+                <a:ea typeface="Arial"/>
+                <a:cs typeface="Arial"/>
+              </a:rPr>
+              <a:t>Illustrative</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-GB" sz="900" b="0" i="0" dirty="0">
+              <a:solidFill>
+                <a:srgbClr val="595959"/>
+              </a:solidFill>
+              <a:latin typeface="Arial"/>
+              <a:ea typeface="Arial"/>
+              <a:cs typeface="Arial"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="4" name="Title"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -213,7 +277,7 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="4" name="Source"/>
+          <p:cNvPr id="5" name="Source"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -273,7 +337,7 @@ parts: 38
       </p:sp>
       <p:sp>
         <p:nvSpPr>
-          <p:cNvPr id="5" name="PageNo"/>
+          <p:cNvPr id="6" name="PageNo"/>
           <p:cNvSpPr txBox="1"/>
           <p:nvPr/>
         </p:nvSpPr>
@@ -333,7 +397,7 @@ parts: 38
       </p:sp>
       <p:graphicFrame>
         <p:nvGraphicFramePr>
-          <p:cNvPr id="6" name="Comparison"/>
+          <p:cNvPr id="7" name="Comparison"/>
           <p:cNvGraphicFramePr>
             <a:graphicFrameLocks noGrp="1"/>
           </p:cNvGraphicFramePr>
@@ -2274,7 +2338,7 @@ parts: 38
       </p:graphicFrame>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="7" name="Comparison_Marks"/>
+          <p:cNvPr id="8" name="Comparison_Marks"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -2288,7 +2352,7 @@ parts: 38
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="8" name="Comparison_Mark_R1C1"/>
+            <p:cNvPr id="9" name="Comparison_Mark_R1C1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2369,7 +2433,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="9" name="Comparison_Mark_R1C2"/>
+            <p:cNvPr id="10" name="Comparison_Mark_R1C2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2447,7 +2511,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="10" name="Comparison_Mark_R1C3"/>
+            <p:cNvPr id="11" name="Comparison_Mark_R1C3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2528,7 +2592,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="11" name="Comparison_Mark_R1C4"/>
+            <p:cNvPr id="12" name="Comparison_Mark_R1C4"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2606,7 +2670,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="12" name="Comparison_Mark_R2C1"/>
+            <p:cNvPr id="13" name="Comparison_Mark_R2C1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2687,7 +2751,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="13" name="Comparison_Mark_R2C2"/>
+            <p:cNvPr id="14" name="Comparison_Mark_R2C2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2768,7 +2832,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="14" name="Comparison_Mark_R2C3"/>
+            <p:cNvPr id="15" name="Comparison_Mark_R2C3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2854,7 +2918,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="15" name="Comparison_Mark_R2C4"/>
+            <p:cNvPr id="16" name="Comparison_Mark_R2C4"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -2940,7 +3004,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="16" name="Comparison_Mark_R3C1"/>
+            <p:cNvPr id="17" name="Comparison_Mark_R3C1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3021,7 +3085,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="17" name="Comparison_Mark_R3C2"/>
+            <p:cNvPr id="18" name="Comparison_Mark_R3C2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3107,7 +3171,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="18" name="Comparison_Mark_R3C3"/>
+            <p:cNvPr id="19" name="Comparison_Mark_R3C3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3193,7 +3257,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="19" name="Comparison_Mark_R3C4"/>
+            <p:cNvPr id="20" name="Comparison_Mark_R3C4"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3274,7 +3338,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="20" name="Comparison_Mark_R4C1"/>
+            <p:cNvPr id="21" name="Comparison_Mark_R4C1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3355,7 +3419,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="21" name="Comparison_Mark_R4C2"/>
+            <p:cNvPr id="22" name="Comparison_Mark_R4C2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3433,7 +3497,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="22" name="Comparison_Mark_R4C3"/>
+            <p:cNvPr id="23" name="Comparison_Mark_R4C3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3519,7 +3583,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="23" name="Comparison_Mark_R4C4"/>
+            <p:cNvPr id="24" name="Comparison_Mark_R4C4"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3606,7 +3670,7 @@ parts: 38
       </p:grpSp>
       <p:grpSp>
         <p:nvGrpSpPr>
-          <p:cNvPr id="24" name="Comparison_Legend"/>
+          <p:cNvPr id="25" name="Comparison_Legend"/>
           <p:cNvGrpSpPr/>
           <p:nvPr/>
         </p:nvGrpSpPr>
@@ -3620,7 +3684,7 @@ parts: 38
         </p:grpSpPr>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="25" name="Comparison_Legend_Icon1"/>
+            <p:cNvPr id="26" name="Comparison_Legend_Icon1"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3701,7 +3765,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="26" name="Comparison_Legend_Label1"/>
+            <p:cNvPr id="27" name="Comparison_Legend_Label1"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3761,7 +3825,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="27" name="Comparison_Legend_Icon2"/>
+            <p:cNvPr id="28" name="Comparison_Legend_Icon2"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3839,7 +3903,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="28" name="Comparison_Legend_Label2"/>
+            <p:cNvPr id="29" name="Comparison_Legend_Label2"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3899,7 +3963,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="29" name="Comparison_Legend_Icon3"/>
+            <p:cNvPr id="30" name="Comparison_Legend_Icon3"/>
             <p:cNvSpPr/>
             <p:nvPr/>
           </p:nvSpPr>
@@ -3985,7 +4049,7 @@ parts: 38
         </p:sp>
         <p:sp>
           <p:nvSpPr>
-            <p:cNvPr id="30" name="Comparison_Legend_Label3"/>
+            <p:cNvPr id="31" name="Comparison_Legend_Label3"/>
             <p:cNvSpPr txBox="1"/>
             <p:nvPr/>
           </p:nvSpPr>

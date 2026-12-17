@@ -57,7 +57,10 @@ def test_frame_elements():
     assert page[0] + page[2] == pytest.approx(12.78, abs=0.02) and page[1] > 6.9, "PageNo bottom right"
     assert sticker[1] < 0.6 and sticker[0] + sticker[2] == pytest.approx(12.78, abs=0.02), "Sticker top right"
     # without source, note or sticker those three are absent
-    bare = A.top_names(A.deck_for("columns"))
+    plain_spec = A.spec_for("columns")
+    for key in ("sticker", "source", "note"):  # the examples carry the Illustrative sticker (REQ-152)
+        plain_spec["slides"][0].pop(key, None)
+    bare = A.top_names(Presentation(io.BytesIO(A.raw_for(plain_spec))))
     assert "Sticker" not in bare and "Source" not in bare
     note = A.spec_for("columns")
     note["slides"][0]["note"] = "Note: rounded"
