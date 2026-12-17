@@ -117,7 +117,10 @@ def add_chart(container, S: Style, name, x, y, w, h, spec: dict):
     colors = [S.c(s["color"]) if s.get("color") else c for s, c in zip(series, S.series_colors(len(series)))]
     focus = [str(f) for f in (spec.get("focus") or [])]
     if focus and len(series) > 1:  # strategic grey across series
-        colors = [c if se["name"] in focus else S.c("data_grey") for se, c in zip(series, colors)]
+        fc = S.c(spec.get("focus_color", "accent"))
+        colors = [fc if se["name"] in focus else S.c("data_grey") for se, c in zip(series, colors)]
+    elif focus and kind == "line":  # one line: context grey, the named points in the accent
+        colors = [S.c("data_grey")]
     plot = chart.plots[0]
     nfmt = spec.get("number_format", "#,##0")
     labels = spec.get("labels", True)
@@ -166,6 +169,16 @@ def add_chart(container, S: Style, name, x, y, w, h, spec: dict):
                 s.format.line.dash_style = MSO_LINE.DASH
         else:
             _series_fill(s, col)
+    if focus and len(series) == 1 and kind == "line":
+        fc = _rgb(S.c(spec.get("focus_color", "accent")))
+        for i, c in enumerate(cats):
+            if c in focus:
+                mk = plot.series[0].points[i].marker
+                mk.style = 8
+                mk.size = 8
+                mk.format.fill.solid()
+                mk.format.fill.fore_color.rgb = fc
+                mk.format.line.color.rgb = fc
     hl = dict(spec.get("highlight") or {})
     if focus and len(series) == 1 and kind != "line":
         # strategic grey within one series: context grey, message in accent

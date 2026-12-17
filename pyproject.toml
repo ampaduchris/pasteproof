@@ -35,3 +35,15 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = ["req(id): the requirement id this test proves (REQ-###)"]
+
+[tool.mutmut]
+# REQ-153: the layout and chart core. Run at release: `uv run mutmut run` (slow; not part of the pull request checks).
+paths_to_mutate = [
+    "src/pasteproof/deckkit/charts.py",
+    "src/pasteproof/deckkit/annot.py",
+    "src/pasteproof/deckkit/fit.py",
+    "src/pasteproof/deckkit/deck.py",
+]
+tests_dir = ["tests/"]
+also_copy = [".claude-plugin/", ".github/", "README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md", "LICENSE", "CLAUDE.md", "portfolio.yml", "src/pasteproof/", "skill/", "scripts/", "docs/", "deck.schema.json", "render-image.json", "LICENSES/"]
+pytest_add_cli_args = ["-p", "no:cacheprovider", "-m", "not slow", "--deselect", "tests/test_geometry_properties.py"]

@@ -451,9 +451,8 @@ def funnel(deck, slide, c):
     gap = 0.06
     sh_h = (H - gap * (n - 1)) / n
     vmax = max(float(s["value"]) for s in st)
-    minf = 0.08
-    # square-root scale: honest ordering, but late stages stay readable next to a large top
-    widths = [fw * max(minf, (float(s["value"]) / vmax) ** 0.5) for s in st]
+    # square-root scale with no floor (REQ-138): a stage's width is proportional to the square root of its value
+    widths = [fw * (float(s["value"]) / vmax) ** 0.5 for s in st]
     g = prims.group(sh, "Funnel")
     cxm = fx + fw / 2
     for k, s in enumerate(st):
