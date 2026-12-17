@@ -104,7 +104,7 @@ def _parametrised(func, argname: str = "archetype") -> set[str]:
 
 @pytest.mark.req("REQ-100")
 def test_every_archetype_has_five_tests():
-    """Reads the registry and the test functions. `transfer` is not written yet (session 2.6), so it is named."""
+    """Reads the registry and the test functions. `transfer` runs in the render job (REQ-090)."""
     five = {"golden": test_goldens.test_goldens, "valid": test_valid_smallest_and_largest_content_build,
             "invalid": test_invalid_beyond_a_limit_and_missing_key_exit_2,
             "gates": test_gates_sample_slide_has_no_findings}
@@ -112,7 +112,6 @@ def test_every_archetype_has_five_tests():
     for leg, func in five.items():
         have = _parametrised(func)
         assert sorted(set(ARCHETYPES) - have) == [], f"{leg} test lacks {sorted(set(ARCHETYPES) - have)}"
-    try:
-        import test_transfer_archetypes  # noqa: F401  (session 2.6 adds it)
-    except ImportError:
-        pytest.xfail("NOT VERIFIED: the `transfer` leg of REQ-100 needs LibreOffice (REQ-090, session 2.6)")
+    import test_transfer_archetypes
+    have = _parametrised(test_transfer_archetypes.test_transfer_extraction)
+    assert sorted(set(ARCHETYPES) - have) == [], f"transfer test lacks {sorted(set(ARCHETYPES) - have)}"

@@ -257,7 +257,6 @@ def test_hairline_weight():
 
 
 @pytest.mark.req("REQ-039")
-@pytest.mark.xfail(strict=True, reason="DEV-014: the code draws hairlines at 0.5 pt in live density too")
 def test_hairline_weight_live():
     assert line_widths(A.raw_for(A.spec_for("exec_summary", density="live")), "ExecSummary_Rule") == {9525}, "0.75 pt"
 

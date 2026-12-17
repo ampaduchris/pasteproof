@@ -81,6 +81,36 @@ def render(pptx: str, out: str, dpi: int = 110, sheet: bool = False) -> list[str
     return paths
 
 
+def render_many(pptxs: list[str], out: str, dpi: int = 110) -> dict[str, list[str]]:
+    """Render several files with one LibreOffice start. Returns, per input path, its slide pictures in order.
+
+    One process for all files is what keeps the render job short (REQ-098). File base names must be unique.
+    """
+    soffice = find_soffice()
+    if not soffice:
+        raise MissingProgram("LibreOffice", "Install it (macOS: brew install --cask libreoffice) or skip visual QA.")
+    if not shutil.which("pdftoppm"):
+        raise MissingProgram("pdftoppm", "Install poppler (macOS: brew install poppler).")
+    bases = [os.path.splitext(os.path.basename(p))[0] for p in pptxs]
+    if len(set(bases)) != len(bases):
+        raise ValueError("file base names must be unique")
+    os.makedirs(out, exist_ok=True)
+    profile = tempfile.mkdtemp(prefix="lo_profile_")
+    try:
+        subprocess.run([soffice, f"-env:UserInstallation=file://{profile}", "--headless", "--norestore",
+                        "--convert-to", "pdf", "--outdir", out, *pptxs],
+                       check=True, timeout=900, capture_output=True)
+    finally:
+        shutil.rmtree(profile, ignore_errors=True)
+    result: dict[str, list[str]] = {}
+    for path, base in zip(pptxs, bases):
+        pdf = os.path.join(out, base + ".pdf")
+        subprocess.run(["pdftoppm", "-png", "-r", str(dpi), pdf, os.path.join(out, base)], check=True, timeout=240)
+        imgs = glob.glob(os.path.join(out, f"{base}-*.png"))
+        result[path] = [os.path.abspath(p) for p in sorted(imgs, key=lambda p: int(p.rsplit("-", 1)[1].split(".")[0]))]
+    return result
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("pptx")

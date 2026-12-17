@@ -419,10 +419,10 @@ parts: 43
         </p:nvGrpSpPr>
         <p:grpSpPr>
           <a:xfrm>
-            <a:off x="502920" y="1527048"/>
-            <a:ext cx="11185855" cy="4049776"/>
-            <a:chOff x="502920" y="1527048"/>
-            <a:chExt cx="11185855" cy="4049776"/>
+            <a:off x="502920" y="1536192"/>
+            <a:ext cx="11185855" cy="4040632"/>
+            <a:chOff x="502920" y="1536192"/>
+            <a:chExt cx="11185855" cy="4040632"/>
           </a:xfrm>
         </p:grpSpPr>
         <p:grpSp>
@@ -433,10 +433,10 @@ parts: 43
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="502920" y="1527048"/>
-              <a:ext cx="11185855" cy="486664"/>
-              <a:chOff x="502920" y="1527048"/>
-              <a:chExt cx="11185855" cy="486664"/>
+              <a:off x="502920" y="1536192"/>
+              <a:ext cx="11185855" cy="477520"/>
+              <a:chOff x="502920" y="1536192"/>
+              <a:chExt cx="11185855" cy="477520"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -447,7 +447,7 @@ parts: 43
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="502920" y="1527048"/>
+                <a:off x="502920" y="1536192"/>
                 <a:ext cx="310896" cy="310896"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -627,10 +627,10 @@ parts: 43
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="502920" y="2481072"/>
-              <a:ext cx="11185855" cy="669544"/>
-              <a:chOff x="502920" y="2481072"/>
-              <a:chExt cx="11185855" cy="669544"/>
+              <a:off x="502920" y="2490216"/>
+              <a:ext cx="11185855" cy="660400"/>
+              <a:chOff x="502920" y="2490216"/>
+              <a:chExt cx="11185855" cy="660400"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -641,7 +641,7 @@ parts: 43
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="502920" y="2481072"/>
+                <a:off x="502920" y="2490216"/>
                 <a:ext cx="310896" cy="310896"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -821,10 +821,10 @@ parts: 43
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="502920" y="3617976"/>
-              <a:ext cx="11185855" cy="1004824"/>
-              <a:chOff x="502920" y="3617976"/>
-              <a:chExt cx="11185855" cy="1004824"/>
+              <a:off x="502920" y="3627120"/>
+              <a:ext cx="11185855" cy="995680"/>
+              <a:chOff x="502920" y="3627120"/>
+              <a:chExt cx="11185855" cy="995680"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -835,7 +835,7 @@ parts: 43
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="502920" y="3617976"/>
+                <a:off x="502920" y="3627120"/>
                 <a:ext cx="310896" cy="310896"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">
@@ -1096,10 +1096,10 @@ parts: 43
           </p:nvGrpSpPr>
           <p:grpSpPr>
             <a:xfrm>
-              <a:off x="502920" y="5090160"/>
-              <a:ext cx="11185855" cy="486664"/>
-              <a:chOff x="502920" y="5090160"/>
-              <a:chExt cx="11185855" cy="486664"/>
+              <a:off x="502920" y="5099304"/>
+              <a:ext cx="11185855" cy="477520"/>
+              <a:chOff x="502920" y="5099304"/>
+              <a:chExt cx="11185855" cy="477520"/>
             </a:xfrm>
           </p:grpSpPr>
           <p:sp>
@@ -1110,7 +1110,7 @@ parts: 43
             </p:nvSpPr>
             <p:spPr>
               <a:xfrm>
-                <a:off x="502920" y="5090160"/>
+                <a:off x="502920" y="5099304"/>
                 <a:ext cx="310896" cy="310896"/>
               </a:xfrm>
               <a:prstGeom prst="ellipse">

@@ -133,12 +133,12 @@ def exec_summary(deck, slide, c):
             prims.textbox(rg.shapes, S, f"ExecSummary_Label{i + 1}", x0, y, label_w - 0.2, 0.3, it["label"],
                           size=S.size["header"], color="accent", bold=True)
         else:
-            prims.badge(rg.shapes, S, f"ExecSummary_Num{i + 1}", x0, y - 0.01, 0.34, i + 1)
+            prims.badge(rg.shapes, S, f"ExecSummary_Num{i + 1}", x0, y, 0.34, i + 1)
         prims.textbox(rg.shapes, S, f"ExecSummary_Text{i + 1}", x0 + label_w, y, text_w, need + 0.05, paras)
         y += need + gap
         if i < n - 1:
             prims.line(g.shapes, S, f"ExecSummary_Rule{i + 1}", x0, y - gap / 2, x0 + W, y - gap / 2,
-                       color="grey_light", width=0.5)
+                       color="grey_light", width=S.hair)
 
 
 def chart_takeaway(deck, slide, c, *, chart_spec=None):
@@ -310,7 +310,7 @@ def roadmap(deck, slide, c):
     body_bot = body_top + row_h * len(rows)
     for i in range(1, len(periods)):
         prims.line(hg.shapes, S, f"Roadmap_Grid{i}", tx0 + i * pw, body_top, tx0 + i * pw, body_bot,
-                   color="grey_light", width=0.5, dash="dash")
+                   color="grey_light", width=S.hair, dash="dash")
     # today marker drawn first so bars sit on top of it
     if c.get("today") is not None:
         tx = tx0 + float(c["today"]) * pw
@@ -325,7 +325,7 @@ def roadmap(deck, slide, c):
         prims.textbox(rg.shapes, S, f"Roadmap_Row{r + 1}_Label", x0, ry, lab_w - 0.15, row_h, row["workstream"],
                       size=S.size["label"] + 1, color="navy", bold=True, anchor="ctr")
         prims.line(rg.shapes, S, f"Roadmap_Row{r + 1}_Rule", x0, ry + row_h, x0 + W, ry + row_h,
-                   color="grey_light", width=0.5)
+                   color="grey_light", width=S.hair)
         for b, bar in enumerate(row.get("bars", [])):
             bx = tx0 + float(bar["start"]) * pw + 0.04
             bw = (float(bar["end"]) - float(bar["start"])) * pw - 0.08
@@ -664,7 +664,14 @@ def pricing_ladder(deck, slide, c):
     gap = 0.25
     cw = (W - gap * (n - 1)) / n
     step = 0.32
+    # The header block must hold its own text at the deck's type size (live density is larger).
     base_h = 1.25
+    for t in tiers:
+        hp = [dict(text=t["name"], bold=True, size=S.size["header"], space_after=4),
+              dict(text=t["price"], bold=True, size=S.size["kpi"] - 10, space_after=0)]
+        if t.get("unit"):
+            hp.append(dict(text=t["unit"], size=S.size["small"]))
+        base_h = max(base_h, prims.measure_paras(S, hp, cw - 0.3) + 0.24 + 0.05)
     top_h = base_h + step * (n - 1)
     shades = ["sky", "blue", "navy", "navy", "navy"]
     g = prims.group(sh, "PricingLadder")
@@ -926,7 +933,7 @@ def interview_synthesis(deck, slide, c):
         if impl_p:
             iy = cy + card_h - 0.15 - ih
             prims.line(tg.shapes, S, f"{nm}_Rule", cx + pad, iy - 0.1, cx + cw - pad, iy - 0.1,
-                       color="grey_light", width=0.5)
+                       color="grey_light", width=S.hair)
             prims.textbox(tg.shapes, S, f"{nm}_Implication", cx + pad, iy, inner, ih + 0.02, impl_p)
 
 

@@ -80,5 +80,28 @@ class DeckSpec(Model):
     deck: DeckSettings
     slides: list[Slide] = Field(min_length=1)
 
+    @model_validator(mode="after")
+    def _live_density_limits(self):
+        """Limits that depend on the density (DEV-015). At live density the type is larger, so a `pricing_ladder`
+        holds fewer features per tier, and fewer still as tiers are added."""
+        if self.deck.density != "live":
+            return self
+        for i, slide in enumerate(self.slides, 1):
+            if slide.archetype != "pricing_ladder":
+                continue
+            tiers = slide.content.tiers
+            limit = PRICING_LIVE_FEATURES[len(tiers)]
+            for t in tiers:
+                if len(t.features) > limit:
+                    raise PydanticCustomError(
+                        "live_features", "slide {i}: at live density {n} tiers hold up to {limit} features each, "
+                        "got {have} in '{name}'", {"i": i, "n": len(tiers), "limit": limit, "have": len(t.features),
+                                                   "name": t.name})
+        return self
+
+
+# Features per tier that fit at live density, by number of tiers (measured with the example text, DEV-015).
+PRICING_LIVE_FEATURES = {2: 7, 3: 6, 4: 5, 5: 1}
+
 
 ARCHETYPES = tuple(sorted(REGISTRY))
