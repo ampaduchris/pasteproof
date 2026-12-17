@@ -10,4 +10,4 @@ Third-party assets shipped in this repository, each with its licence text in thi
 
 No font file is shipped. Georgia and Arial are referenced by name. The private source carried one substitute font (Gelasio, SIL Open Font Licence 1.1); it was not imported (DEV-001).
 
-`skill/examples/assets/sample-screenshot.png` is an abstract dashboard picture with no text and no third-party artwork. Its origin is recorded in the private source only as a file; see DEV-002.
+`skill/examples/assets/sample-screenshot.png` is an abstract dashboard picture with no text and no third-party artwork. It is drawn by `scripts/make_screenshot.py` with Pillow (DEV-021).

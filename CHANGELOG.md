@@ -4,6 +4,8 @@ All notable changes are listed here. The format follows Keep a Changelog.
 
 ## Unreleased
 
+- Claude Skill: `scripts/build_skill.py` builds `dist/pasteproof-skill.zip`; the unpacked folder builds the sample deck with no network (REQ-008). Claude Code plugin manifest `.claude-plugin/plugin.json` exposes the skill (REQ-009). `SKILL.md` rewritten for the package, without firm names (DEV-021).
+- `sample-screenshot.png` is drawn by `scripts/make_screenshot.py`.
 - Sample deck: `skill/examples/sample-deck.json`, one slide for each of the 44 archetypes, about one fictional company. `scripts/make_sample_deck.py` writes it from the three example specs. Every framed slide carries the `Illustrative` sticker (DEV-017).
 - Gallery: `scripts/make_gallery.py` builds a page of 44 pictures from a render of the sample deck. `.github/workflows/pages.yml` builds it on pull requests and deploys it from main (DEV-018).
 - `docs/how-it-works.md`, a README with a recorded demo (`docs/demo.gif`, made by `scripts/make_demo.py`, DEV-019) and a limits section.
