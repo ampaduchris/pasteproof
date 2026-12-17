@@ -1,6 +1,6 @@
-# House style (v2: MBB base, editorial charts, tech-keynote live mode)
+# House style (v2: consulting base, editorial charts, keynote live mode)
 
-Calibrated from published conventions of McKinsey and Bain exhibits, Benedict Evans' annual presentation, BOND's *Trends: Artificial Intelligence* and Apple keynotes. These are conventions, not measurements: confidence in exact numbers is medium.
+Calibrated from common conventions of consulting exhibits, editorial slide decks and product keynotes. No firm or company is named. These are conventions, not measurements: confidence in exact numbers is medium.
 
 ## Grid (inches, 13.333 x 7.5 canvas)
 
@@ -47,7 +47,7 @@ Override any key per deck with `deck.palette` (client brand). The quality check 
 
 ## Shape language
 
-`deck.shapes`: `square` (default, MBB) or `rounded` (tech: 4pt radius on cards, tiles, panels and bands). Pills (annotation labels, market-map players) are always fully rounded; charts, tables and frames never are. Hairlines are 0.5pt in pre-read and 0.75pt in live mode, because thinner lines vanish on projectors and in video-call compression.
+`deck.shapes`: `square` (default, consulting) or `rounded` (tech: 4pt radius on cards, tiles, panels and bands). Pills (annotation labels, market-map players) are always fully rounded; charts, tables and frames never are. Hairlines are 0.5pt in pre-read and 0.75pt in live mode, because thinner lines vanish on projectors and in video-call compression.
 
 ## Writing rules
 

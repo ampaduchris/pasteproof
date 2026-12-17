@@ -22,7 +22,7 @@ Colours anywhere accept a palette key (`navy`, `accent`, `sky`...) or 6-digit he
 | `org_chart` | Reporting lines | `root: {name, role, children: [{name, role, children: [{name, role}]}]}` | up to 5 units, 4 sub-units each |
 | `columns` | Pillars, principles, workstreams | `columns: [{header, points[], highlight}]` | 2 to 4 columns, up to 6 points each |
 
-## MBB chart grammar (v2)
+## Consulting chart grammar (v2)
 
 All accept `chart_title`, `unit`, `takeaways[]`, `takeaway_title`, `panel_width` (default 3.6). Omit `takeaways` for a full-width exhibit.
 

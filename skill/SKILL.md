@@ -1,16 +1,16 @@
 ---
-name: transfer-ready-pptx
-description: Builds MBB- and top-tech-grade PowerPoint (.pptx) decks in which every element is self-contained, so any slide, group or shape can be copied into a blank PowerPoint file and look identical. Use whenever the user asks for a deck, slides, a presentation or a PowerPoint, or hands over a handover .md for one. Covers storyline (ghost deck gate), 44 archetypes (consulting charts with annotations, tech diagrams, live-mode hero slides), native icons, evidence log, transfer-safety and visual-quality checks.
+name: pasteproof
+description: Builds consulting-grade PowerPoint (.pptx) decks in which every element is self-contained, so any slide, group or shape can be copied into a blank PowerPoint file and look identical. Use whenever the user asks for a deck, slides, a presentation or a PowerPoint, or hands over a handover .md for one. Covers storyline (ghost deck gate), 44 archetypes (consulting charts with annotations, tech diagrams, live-mode hero slides), native icons, evidence log, transfer-safety and visual-quality checks.
 ---
 
-# Transfer-ready PowerPoint decks
+# pasteproof: transfer-ready PowerPoint decks
 
 The generated .pptx is a parts kit, not the final file. The user copies slides, groups or single shapes into a blank PowerPoint file and submits that. Two tests govern every choice:
 
 1. **Transfer:** an element looks and behaves the same after it is pasted into a blank 13.333 x 7.5 in PowerPoint file.
-2. **Register:** the slide could sit in a McKinsey, BCG or Bain deck, or a top-tech keynote, without looking AI-made: one message per slide, one focal point, restraint over decoration.
+2. **Register:** the slide could sit in a consulting deck or a product keynote without looking AI-made: one message per slide, one focal point, restraint over decoration.
 
-## The transfer contract (enforced by `scripts/transfer_check.py`)
+## The transfer contract (enforced by Gate 1, `check transfer`)
 
 1. Canvas 13.333 x 7.5 in, the blank-file size, so pasted elements land in the same place.
 2. No placeholders; titles and body text are ordinary text boxes.
@@ -22,17 +22,16 @@ The generated .pptx is a parts kit, not the final file. The user copies slides, 
 8. No raster icons: icons are native freeform shapes (Lucide set), recolourable and editable.
 9. Explicit slide background; dark slides also carry a `Background` shape so copied components stay legible.
 
-Never write slide content with python-pptx calls directly. Always go through `scripts/deckkit`: it is what guarantees the contract.
+Never write slide content with python-pptx calls directly. Always go through the `build` command: it is what guarantees the contract.
 
 ## Setup (once per environment)
 
 ```bash
-python3 -c "import pptx, PIL, lxml" || pip install python-pptx pillow lxml --break-system-packages
-python3 SKILL_DIR/scripts/setup_fonts.py   # Linux sandboxes: maps Georgia to bundled Gelasio (same widths) for exact QA
+python3 -c "import pptx, pydantic, typer, yaml" || python3 -m pip install python-pptx pydantic typer pyyaml
 which soffice pdftoppm   # visual QA only; macOS: brew install --cask libreoffice && brew install poppler
 ```
 
-`SKILL_DIR` means the folder containing this SKILL.md.
+`SKILL_DIR` means the folder containing this SKILL.md. Every command below is `python3 SKILL_DIR/scripts/run.py <command>`. It needs no network and installs nothing. Georgia and Arial are referenced by name and never bundled; for render checks on a machine without them, install Gelasio and Liberation Sans (both SIL Open Font Licence) under those family aliases.
 
 ## Workflow
 
@@ -45,7 +44,7 @@ Input is a handover .md or, when the user says so, the chat context. Map it onto
 Write the spec skeleton (`deck` block plus per slide `tracker`, `title`, `archetype`, `source`, `evidence`). Pyramid: answer first, one message per slide, titles alone tell the story. Then:
 
 ```bash
-python3 SKILL_DIR/scripts/build.py spec.json --ghost
+python3 SKILL_DIR/scripts/run.py ghost spec.json
 ```
 
 Show the ghost table and **stop until the user approves or edits it**.
@@ -66,17 +65,17 @@ Fill `content` per `references/archetypes.md`. Visual rules that matter most (fu
 ### 4. Build
 
 ```bash
-python3 SKILL_DIR/scripts/build.py spec.json -o deck.pptx
+python3 SKILL_DIR/scripts/run.py build spec.json -o deck.pptx
 ```
 
-Builds, writes `deck-evidence.md`, prints `LINT` (titles, sources, word caps, acronyms, layout tells), then the transfer check and the quality check. Fix every `ERROR` and every quality `WARN` unless there is a stated reason.
+Builds, writes `deck-evidence.md`, prints `LINT` (titles, sources, word caps, acronyms, layout tells), then Gate 1 (transfer) and Gate 3 (quality). Fix every `ERROR` and every quality `WARN` unless there is a stated reason.
 
 ### 5. QA (required)
 
 ```bash
-python3 SKILL_DIR/scripts/render.py deck.pptx --out render --sheet
-python3 SKILL_DIR/scripts/quality_check.py deck.pptx --render
-python3 SKILL_DIR/scripts/theme_swap_test.py deck.pptx --out swap
+python3 SKILL_DIR/scripts/run.py render deck.pptx --out render
+python3 SKILL_DIR/scripts/run.py check quality deck.pptx --render
+python3 SKILL_DIR/scripts/run.py check theme-swap deck.pptx --out swap
 ```
 
 - Open every slide image and check overflow, overlaps, labels colliding with marks, uneven spacing, annotation arrows pointing at the right bars, titles beyond two lines. Look as a reviewer; a fresh subagent works well when available.
@@ -112,21 +111,10 @@ Inline markup: `**bold**`, `{{accent bold}}`, `\n` for a new paragraph.
 
 | Path | Purpose |
 |---|---|
-| `scripts/build.py` | spec to deck, ghost deck, evidence log, lint, both checks |
-| `scripts/transfer_check.py` | transfer validator; works on any .pptx |
-| `scripts/quality_check.py` | contrast, colour-blind, alignment, whitespace, AI-tell wording |
-| `scripts/theme_swap_test.py` | renders against a hostile theme and diffs every slide |
-| `scripts/render.py` | slide PNGs and contact sheet via LibreOffice |
-| `scripts/setup_fonts.py` | QA font mapping (Georgia to Gelasio) on Linux |
-| `scripts/deckkit/` | style, primitives, icons, charts, annotations, tables, archetypes |
-| `scripts/tools/build_icons.py` | regenerates `deckkit/icons.json` from a Lucide release |
+| `scripts/run.py` | the command line: `build`, `ghost`, `schema`, `check transfer`, `check quality`, `check theme-swap`, `render` |
+| `scripts/lib/pasteproof/` | the package (in the zip; a checkout or plugin uses the repository's `src/`) |
 | `references/` | handover template, house style, archetype schemas, transfer guide |
-| `examples/` | `showcase-v2.json` (new archetypes), `gallery.json` (core set), `test-spec.json` |
-| `assets/fonts`, `licenses/` | Gelasio (SIL Open Font License), Lucide (ISC licence) |
-
-## Extending
-
-New archetype: function in `deckkit/archetypes2.py` built only from `prims`, `charts`, `annot`, `tables`; name shapes `<Component>_<Role>`; group components; register in `REGISTRY2`; document in `references/archetypes.md`; add to an example; rebuild and run all checks.
+| `examples/` | `sample-deck.json` (the sample deck), `showcase-v2.json` (new archetypes), `gallery.json` (core set), `test-spec.json` |
 
 ## Known limits
 
