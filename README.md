@@ -60,6 +60,7 @@ The render tests (picture comparison, theme swap on the sample deck, the paste-i
 - **LibreOffice is an approximation.** It places chart labels differently from PowerPoint, so charts are compared by structure, not by pixels. The committed pictures detect change. They do not prove a slide is right.
 - **Fonts are named, not bundled.** Decks ask for Georgia and Arial. Tests substitute Gelasio and Liberation Sans, which are installed in the render image and never committed.
 - **Density limits are real.** Each archetype rejects content beyond its limits at build time. The `pricing_ladder` archetype at live density shows 7 features per tier with 2 tiers, 6 with 3, 5 with 4 and 1 with 5. Five tiers fit one feature each; use fewer tiers for more detail.
+- **Two density warnings on the sample deck.** With `--render`, Gate 3 reports the `marimekko` and `s_curve` slides as more than 65% covered. Both are filled charts. The spec asks for none, so this is logged as DEV-020 and decided by the owner.
 - **No model calls.** Nothing here calls a model, and continuous integration never does.
 - **Not yet done.** The Claude Skill and Claude Code plugin packaging, the mutation-testing result and the density rule rendered at live density are open. `docs/spec.md` lists each.
 
