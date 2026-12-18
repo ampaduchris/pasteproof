@@ -1,0 +1,12 @@
+{
+  "name": "pasteproof",
+  "description": "pasteproof, a skill that builds PowerPoint decks.",
+  "owner": { "name": "Chris Ampadu" },
+  "plugins": [
+    {
+      "name": "pasteproof",
+      "source": "./",
+      "description": "Builds PowerPoint decks whose shapes keep their look when pasted into a blank file."
+    }
+  ]
+}

@@ -30,7 +30,16 @@ cd pasteproof
 uv sync --locked
 ```
 
-The Claude Skill and the Claude Code plugin were tested by unpacking into an empty folder with network calls refused. They have not been installed by hand into the Claude app or Claude Code, and `claude plugin validate` was not run.
+To add it to Claude Code as a plugin, type these two lines in a session:
+
+```text
+/plugin marketplace add ampaduchris/pasteproof
+/plugin install pasteproof@pasteproof
+```
+
+The plugin installs no Python packages. It needs python-pptx, pydantic, typer and pyyaml in the Python that runs it.
+
+The Claude Skill and the Claude Code plugin were tested by unpacking into an empty folder with network calls refused. They have not been installed by hand into the Claude app or Claude Code. `claude plugin validate` passes with warnings (Claude Code 2.1.352, 18 December 2026).
 
 ## Usage
 
@@ -82,7 +91,7 @@ uv sync --locked
 ```
 
 ```bash
-uv run pytest -q --tb=line      # ends: 1069 passed, 100 skipped, 1 xfailed
+uv run pytest -q --tb=line      # ends: 1070 passed, 100 skipped, 1 xfailed
 ```
 
 ```bash

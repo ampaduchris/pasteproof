@@ -1,6 +1,6 @@
 {
   "name": "pasteproof",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Consulting-grade PowerPoint decks where every shape survives copy-paste into a blank file.",
   "author": { "name": "Chris Ampadu" },
   "license": "MIT",
