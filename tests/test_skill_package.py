@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import zipfile
+from pathlib import Path
 
 import pytest
 
@@ -203,3 +204,11 @@ def test_skill_has_no_firm_names():
     text = "".join(p.read_text(encoding="utf-8") for p in SKILL.rglob("*.md"))
     for name in ("McKinsey", "Bain", "BCG", "MBB", "Apple", "BOND"):
         assert not re.search(rf"\b{name}\b", text), name
+
+
+def test_marketplace_lists_the_plugin():
+    root = Path(__file__).resolve().parent.parent / ".claude-plugin"
+    market = json.loads((root / "marketplace.json").read_text(encoding="utf-8"))
+    plugin = json.loads((root / "plugin.json").read_text(encoding="utf-8"))
+    assert [p["name"] for p in market["plugins"]] == [plugin["name"]]
+    assert (root.parent / market["plugins"][0]["source"]).resolve() == root.parent

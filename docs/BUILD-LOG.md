@@ -15,6 +15,7 @@ Append-only. Read first, written last. One row per session.
 | 2026-12-17 | 2.8 | Sonnet 5.5 | medium (not machine-verified) | 20 (from the timer hook start 14:57:15Z) | V1-V6 PASS | 17 | https://github.com/ampaduchris/pasteproof/pull/10 |
 | 2026-12-17 | 2.9 | Opus 5.5 | high (app session record) | 28 (from the timer hook start 15:29:19Z) | V1-V6 PASS | 11 | https://github.com/ampaduchris/pasteproof/pull/18 |
 | 2026-12-17 | 2.10 | Sonnet 5.5 | low (app session record) | 157 wall clock from the timer hook start 16:10:04Z; about 110 of them the mutation run | V1-V6 PASS | 5 | https://github.com/ampaduchris/pasteproof/pull/19 |
+| 2026-12-18 | show-1 | Opus 5.5 | medium (requested; not machine-verified) | not timed | plugin validate passes; packaging tests 16 of 16; install by hand not done | 1 | https://github.com/ampaduchris/pasteproof/pull/20 |
 
 CI Python versions chosen in session 2.1: 3.11, 3.12, 3.13. Python 3.14 not included; wheel availability for every dependency not checked. Runner: ubuntu-24.04.
 
